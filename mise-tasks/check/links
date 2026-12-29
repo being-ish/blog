@@ -1,0 +1,4 @@
+#!/bin/sh
+#MISE description="src/*.md の外部リンク切れを lychee で検出する"
+
+lychee src/*.md

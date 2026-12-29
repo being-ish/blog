@@ -1,0 +1,10 @@
+#!/bin/sh
+#MISE description="本番と同じ /blog の下で wrangler dev から配信する"
+#MISE depends=["build"]
+set -e
+
+# zola serve は base_url のパスを捨てるため /blog の下の配信を確かめられない
+LOCAL_ORIGIN="http://localhost:8787"
+
+zola build --base-url "$LOCAL_ORIGIN/blog"
+pnpm exec wrangler dev

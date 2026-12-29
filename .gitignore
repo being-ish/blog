@@ -1,0 +1,6 @@
+public/
+/content/
+static/og/*.png
+
+.wrangler/
+node_modules/
