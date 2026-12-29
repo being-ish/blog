@@ -1,0 +1,5 @@
+/* Linkita はプロフィールのアバターをホバーで回す
+   会社のロゴには合わないので止める */
+.hover\:animate-spin:hover {
+  animation: none;
+}
