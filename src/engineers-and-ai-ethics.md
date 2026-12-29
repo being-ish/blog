@@ -76,7 +76,8 @@ AI に対して[暗黙的なバイアス](https://en.wikipedia.org/wiki/Implicit
 | 専門分野の知識を維持する           |                2 |
 | 研究の国際協力を促進する           |                2 |
 
-:::details 1 つの資料のみで出てきた項目群は多いので折りたたんでおく。
+<details>
+<summary>1 つの資料のみで出てきた項目群は多いので折りたたんでおく。</summary>
 
 - AI を人間の監督下に置く
 - データの品質を確保する
@@ -95,7 +96,7 @@ AI に対して[暗黙的なバイアス](https://en.wikipedia.org/wiki/Implicit
 - 品質保証を徹底する
 - 国際人権基準を遵守する
 
-:::
+</details>
 
 太字にしているものは過半数なので、より普遍的だと言える。
 
@@ -120,7 +121,8 @@ AI に対して[暗黙的なバイアス](https://en.wikipedia.org/wiki/Implicit
 | 知的財産権を侵害する       |                3 |
 | 人間の自律性を奪う         |                2 |
 
-:::details 1 つの資料のみで出てきた項目群は多いので折りたたんでおく。
+<details>
+<summary>1 つの資料のみで出てきた項目群は多いので折りたたんでおく。</summary>
 
 - AI を武器として使用する
 - 過度な依存を生む
@@ -132,4 +134,4 @@ AI に対して[暗黙的なバイアス](https://en.wikipedia.org/wiki/Implicit
 - バイアスを放置する
 - 品質を軽視する
 
-:::
+</details>

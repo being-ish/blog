@@ -12,7 +12,7 @@ authors = ["takagi-kensuke"]
 
 https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2024/04/tr_technology_radar_vol_30_en.pdf
 
-[Technology Radar についてはここにまとめている](https://zenn.dev/januswel/articles/d3b2c23bcbcd6f)。
+[Technology Radar についてはここにまとめている](@/what-is-technology-radar.md)。
 
 この記事では次のことがわかる。
 
@@ -23,8 +23,8 @@ https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2024/04/tr
 
 ## 過去まとめ
 
-- [Volume 29](https://zenn.dev/beingish/articles/edb33ee3775169)
-- [Volume 28](https://zenn.dev/beingish/articles/93d6a1a62ba100)
+- [Volume 29](@/technology-radar-vol-29.md)
+- [Volume 28](@/technology-radar-vol-28.md)
 
 ## 今号のテーマ
 
@@ -55,15 +55,15 @@ GitHub Copilot などを用いた個人へのアシスタントは定着して�
 
 [LLM を裏に抱えた ChatOps](https://www.thoughtworks.com/radar/techniques/llm-backed-chatops) によって既存のタスクだけでなく、新規のタスクも柔軟にこなせるようになるだろう。
 
-また、 [RAG](#retrieval-augmented-generation-%28rag%29) を用いて組織の知識を LLM が利用できるようにすることでチームが必要とする労力が減り、 ChatOps の精度も上がっていくだろう。
+また、 [RAG](#Retrieval-augmented_generation_(RAG)) を用いて組織の知識を LLM が利用できるようにすることでチームが必要とする労力が減り、 ChatOps の精度も上がっていくだろう。
 
 ### LLM 用アーキテクチャパターンの出現: Emerging architecture patterns for LLMs
 
 LLM をプロダクトに組み込むための様々な道具が実用段階に至っているよ、というテーマ。
 
-- [RAG](#retrieval-augmented-generation-%28rag%29)
-- [NeMo Guardrails](#nemo-guardrails---assess)
-- [Langfuse](#langfuse---assess)
+- [RAG](#Retrieval-augmented_generation_(RAG))
+- [NeMo Guardrails](#Nemo_Guardrails_-_Assess)
+- [Langfuse](#Langfuse_-_Assess)
 
 ### pull request を本来の CI に近づける: Dragging PRs closer to proper CI
 
@@ -94,7 +94,7 @@ pull request 上でレビューを必須とした開発プロセスでは、そ�
 
 このあたりの感覚については、 t_wada さんが日本語で継続的に発信してくださっているので一読すると良い。
 
-@[speakerdeck](f13e741b72bc4b8a9110bfc7172669fe)
+<iframe class="speakerdeck" src="https://speakerdeck.com/player/f13e741b72bc4b8a9110bfc7172669fe" title="Speaker Deck" allowfullscreen></iframe>
 
 [「コードレビューしている」とは「プルリクエストを使っている」ことである](https://www.thoughtworks.com/radar/techniques/peer-review-equals-pull-request)という記事があるように、まずコードレビューという言葉について、開発者への[リフレーミング](https://en.wikipedia.org/wiki/Cognitive_reframing)が必要だ。
 
@@ -108,7 +108,9 @@ LLM は文章の生成モデルであり知識を取り扱っているわけで�
 
 具体的な実現方法も様々あり、一般的なテクニックとなってきている。
 
-:::details チラ裏
+<details>
+<summary>チラ裏</summary>
+
 個人的に RAG は単語群間の相関をモデルの外から差し込むことで、利用者に都合の良いモデルへと変形させているという理解をしている。 LLM を道具として洗練させているだけ、という解釈だ。
 
 この方向の変化を押し進めると LLM が身体性を獲得できるかどうか ? という疑問がある。歩くには足を使うなどの、人間にとっての前提を知識として付与することで「共感」を学習できるのか ? といったあたりだ。そうすることで活用できる範囲が広がるだろう。
@@ -116,7 +118,8 @@ LLM は文章の生成モデルであり知識を取り扱っているわけで�
 生物としての制約や一般化した感覚などを RAG で後付けできるので、それで十分という可能性もある。
 
 いち生物としての感覚では、喜びや痛みなどがわからないと使えない場面はあるだろうし、それを獲得するには五感インターフェイスを与える必要がありそう、という肌感だがどうなるだろうか。
-:::
+
+</details>
 
 ### Hold
 
@@ -138,7 +141,7 @@ LLM の発展は目覚ましいものがあるが、「とりま使っとこ」�
 
 実際はわからないが、 ChatGPT レベルのモデルを作ろうとすると金銭的なコストが非常に高くなるらしい。理論の研究や学習用のコンピューティングリソースもだが、データを揃えるためのに専門家が大量に必要とのことで、人件費も馬鹿にならないと言われている。
 
-[RAG](#retrieval-augmented-generation-%28rag%29) や既存手法の利用を考えずに fine-tune するのはオススメできない。
+[RAG](#Retrieval-augmented_generation_(RAG)) や既存手法の利用を考えずに fine-tune するのはオススメできない。
 
 #### [SSR web アプリでの Web Components 利用: Web components for SSR web apps](https://www.thoughtworks.com/radar/techniques/web-components-for-ssr-web-apps)
 

@@ -119,13 +119,12 @@ https://www.informit.com/store/xunit-test-patterns-refactoring-test-code-9780132
 
 カタカナで書くとプレゼンターとなる。 Clean Architecture におけるインターフェイスアダプターのひとつで、アプリケーションのビジネスルールから各種データを受け取り、 UI が使用するデータを生成する責務を持つ。
 
-![Clean Architecture 概要図](/images/custom-hooks-as-presenter/clean-architecture.png =400x)
+<img src="/images/custom-hooks-as-presenter/clean-architecture.png" alt="Clean Architecture 概要図" width="400">
 
 > Presenter は、テスト可能なオブジェクトである。アプリケーションからデータを受け取り、プレゼンテーション用にフォーマットして、View が画面に移動できるようにする。
 
-:::message
-Robert C.Martin; 角征典; 高木正弘. Clean Architecture 達人に学ぶソフトウェアの構造と設計 (アスキードワンゴ) . 株式会社ドワンゴ. Kindle 版. 第 22 章より引用
-:::
+> [!NOTE]
+> Robert C.Martin; 角征典; 高木正弘. Clean Architecture 達人に学ぶソフトウェアの構造と設計 (アスキードワンゴ) . 株式会社ドワンゴ. Kindle 版. 第 22 章より引用
 
 https://asciidwango.jp/post/176293765750/clean-architecture
 
@@ -138,9 +137,8 @@ React の文脈では、表示用のロジックを記述した関数として�
 > GUI の振る舞いの大部分は、簡単にテストできる。Humble Object パターンを使えば、2 種類の振る舞いを Presenter と View の 2 つのクラスに分けられる。
 > View は、Humble Object である。こちらはテストが難しい。したがって、このオブジェクトのコードはできるだけシンプルに保っておく。GUI にデータを移動するが、そのデータを処理することはない。
 
-:::message
-Robert C.Martin; 角征典; 高木正弘. Clean Architecture 達人に学ぶソフトウェアの構造と設計 (アスキードワンゴ) . 株式会社ドワンゴ. Kindle 版. 第 23 章より引用
-:::
+> [!NOTE]
+> Robert C.Martin; 角征典; 高木正弘. Clean Architecture 達人に学ぶソフトウェアの構造と設計 (アスキードワンゴ) . 株式会社ドワンゴ. Kindle 版. 第 23 章より引用
 
 React の文脈における Humble Object はいわゆる Dumb Component や Presentational Component と呼ばれているものに相当する。次のような、 `props` の値をそのまま表示するコンポーネントのことだ。
 
@@ -154,9 +152,8 @@ const DumbComponent: React.FC = (props: Props) => {
 
 > we may benefit by using a Humble Object to move all of the controller and view-updating logic out of the framework-dependent object and into a testable object.
 
-:::message
-Meszaros, Gerard. xUnit Test Patterns: Refactoring Test Code (Addison-Wesley Signature Series (Fowler)). Pearson Education. Kindle 版. Chapter 26. より引用
-:::
+> [!NOTE]
+> Meszaros, Gerard. xUnit Test Patterns: Refactoring Test Code (Addison-Wesley Signature Series (Fowler)). Pearson Education. Kindle 版. Chapter 26. より引用
 
 ## Presenter をカスタム Hook として実装する
 

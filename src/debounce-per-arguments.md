@@ -9,7 +9,7 @@ authors = ["takagi-kensuke"]
 
 次のような関数を定義しておけばよい。
 
-```typescript:debounceBasedOnArgs.ts
+```typescript,name=debounceBasedOnArgs.ts
 import type { DebounceSettings, DebouncedFunc } from 'lodash';
 import debounce from 'lodash.debounce';
 import memoize from 'lodash.memoize';

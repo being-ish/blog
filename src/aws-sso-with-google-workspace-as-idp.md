@@ -7,21 +7,18 @@ tags = ["aws","sso","googleworkspace"]
 authors = ["takagi-kensuke"]
 +++
 
-:::message alert
-[AWS Organizations](https://aws.amazon.com/jp/organizations/) でいうところのマルチアカウント環境でしかこれはできない。いわゆる[シングルアカウント](https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/single-aws-account.html)ではそもそも設定項目が表示されない。検討している場合は早めに、対象アカウントがマルチアカウント環境下にあるかの確認と、そうでない場合はマルチアカウント環境への移行を実施すると良い。
-:::
+> [!IMPORTANT]
+> [AWS Organizations](https://aws.amazon.com/jp/organizations/) でいうところのマルチアカウント環境でしかこれはできない。いわゆる[シングルアカウント](https://docs.aws.amazon.com/whitepapers/latest/organizing-your-aws-environment/single-aws-account.html)ではそもそも設定項目が表示されない。検討している場合は早めに、対象アカウントがマルチアカウント環境下にあるかの確認と、そうでない場合はマルチアカウント環境への移行を実施すると良い。
 
-:::message alert
-2024/05 現在、やりかたは毎日のように改良されている。
+> [!WARNING]
+> 2024/05 現在、やりかたは毎日のように改良されている。
+>
+> 今回これで設定した方はこまめに AWS 公式情報のアップデートを確認した方が良い。
+>
+> 興味はあるが、諸事情でまだ採用が難しいというケースは [AWS re:Invent](https://reinvent.awsevents.com/) まで待つのも手だ。使いやすくなるようなアップデートも含めて re:Invent に合わせてくることが多いので、そのタイミングで見てみると良い。
 
-今回これで設定した方はこまめに AWS 公式情報のアップデートを確認した方が良い。
-
-興味はあるが、諸事情でまだ採用が難しいというケースは [AWS re:Invent](https://reinvent.awsevents.com/) まで待つのも手だ。使いやすくなるようなアップデートも含めて re:Invent に合わせてくることが多いので、そのタイミングで見てみると良い。
-:::
-
-:::message alert
-2024/05 現在、 Google Workspace のグループを AWS におけるグループとして同期する方法は正式にサポートされていない。手動もしくは [ssosync](https://github.com/awslabs/ssosync) を用いる必要がある。
-:::
+> [!IMPORTANT]
+> 2024/05 現在、 Google Workspace のグループを AWS におけるグループとして同期する方法は正式にサポートされていない。手動もしくは [ssosync](https://github.com/awslabs/ssosync) を用いる必要がある。
 
 # やりかた
 
@@ -37,10 +34,9 @@ https://docs.aws.amazon.com/singlesignon/latest/userguide/gs-gwp.html
 
 日本語版ドキュメントは古い可能性もあるので、使用する場合は必ず英語版との差異がないかを確認すること。英語版を機械的に日本語翻訳して参照してもよいが変な文章となることがあるので、英語版で意味を取りづらいときに参考とする程度が良いだろう。
 
-:::message
-2024/05 時点で設定を進めていくと、 Google のアプリランチャーから "AWS access portal" を開けという手順が出てくるが、その項目が表示されない。
-その場合はダッシュボードに表示されている "AWS access portal URL" を開くことで代用できる。チームメンバーが各自ブックマークなどすれば良いだろう。
-:::
+> [!TIP]
+> 2024/05 時点で設定を進めていくと、 Google のアプリランチャーから "AWS access portal" を開けという手順が出てくるが、その項目が表示されない。
+> その場合はダッシュボードに表示されている "AWS access portal URL" を開くことで代用できる。チームメンバーが各自ブックマークなどすれば良いだろう。
 
 ## 注意点
 
@@ -48,7 +44,7 @@ https://docs.aws.amazon.com/singlesignon/latest/userguide/gs-gwp.html
 
 見たほうが早い。 AWS access portal は次のように表示される。
 
-![AWS access portal 例](/images/aws-sso-with-google-workspace-as-idp/access-portal.png =480x)
+<img src="/images/aws-sso-with-google-workspace-as-idp/access-portal.png" alt="AWS access portal 例" width="480">
 
 上の例では次のような設定にしている。
 

@@ -42,15 +42,14 @@ ThoughtWorks 社が実務で使って得た知見をまとめ、各技術の現�
 
 Radar の名の通り、実際のレーダーを模して表現されている。次のような画面を見たことがある方もいるだろう。
 
-![レーダー](/images/radar.png =320x)
+<img src="/images/radar.png" alt="レーダー" width="320">
 
 レーダー上に 4 つの光点がある。これを blip と言う。 Technology Radar でも同様に blip がたくさんあり、それぞれが各技術に対応している。
 
 レーダーの中心からいくつか同心円がひかれている。これらは blip との距離を測るために使われる。 Technology Radar ではその距離に応じて 4 段階の状態を表している。
 
-:::message
-2026 年 4 月の vol. 34 から Hold が Caution に変更となった。単に[名前がその実態にあっていなかったので名前を修正](https://www.youtube.com/watch?v=Odng2BFNNQ4&list=PL8f-F_Zx8XA-mWFSMGFbXx4UYWZIjFxy4&index=3)した、ということのようだ。 33 以前の Hold という記述は Caution に読み替えると良い。
-:::
+> [!NOTE]
+> 2026 年 4 月の vol. 34 から Hold が Caution に変更となった。単に[名前がその実態にあっていなかったので名前を修正](https://www.youtube.com/watch?v=Odng2BFNNQ4&list=PL8f-F_Zx8XA-mWFSMGFbXx4UYWZIjFxy4&index=3)した、ということのようだ。 33 以前の Hold という記述は Caution に読み替えると良い。
 
 | 段階    | 説明                                                                       |
 | ------- | -------------------------------------------------------------------------- |

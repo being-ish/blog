@@ -19,7 +19,7 @@ authors = ["takagi-kensuke"]
 
 経験学習という理論がある。
 
-https://zenn.dev/beingish/articles/4eb8a47c96275f
+https://being-i.sh/blog/experiential-learning/
 
 その中に、人間の学習プロセスをモデル化した部分がある。
 

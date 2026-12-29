@@ -48,7 +48,7 @@ https://docs.anthropic.com/ja/docs/claude-code/hooks#stop
 
 スクリプトは次の通り。
 
-```sh:.claude/maintainability.sh
+```sh,name=.claude/maintainability.sh
 #!/bin/sh
 
 # https://docs.anthropic.com/ja/docs/claude-code/hooks#stop%E3%81%A8subagentstop%E5%85%A5%E5%8A%9B
@@ -105,7 +105,7 @@ fi
 
 docs/quality-gate.md には品質チェック用のプロンプトを書く。
 
-```markdown:docs/quality-gate.md
+```markdown,name=docs/quality-gate.md
 # Quality Gate
 
 - 関数の行数は 50 行まで
@@ -120,7 +120,7 @@ docs/quality-gate.md には品質チェック用のプロンプトを書く。
 
 docs/dev-guideline.md には開発時のガイドラインを書いておこう。
 
-```markdown:docs/dev-guideline.md
+```markdown,name=docs/dev-guideline.md
 ## コードスタイル
 
 - `interface`ではなく `type` で型定義する
@@ -144,7 +144,7 @@ docs/dev-guideline.md には開発時のガイドラインを書いておこう�
 
 で、次のように設定する。
 
-```json:.claude/settings.json
+```json,name=.claude/settings.json
 {
   "hooks": {
     "Stop": [

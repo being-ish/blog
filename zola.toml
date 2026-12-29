@@ -29,6 +29,7 @@ anchors = "safe"
 [markdown]
 external_links_target_blank = true
 bottom_footnotes = true
+github_alerts = true
 
 [markdown.highlighting]
 theme = "catppuccin-mocha"
@@ -46,7 +47,7 @@ page_info_on_paginator = [
 ]
 # ファビコンは templates/injects/head_end.html で会社のロゴにする
 disable_default_favicon = true
-mermaid = false
+mermaid = true
 
 [extra.profiles.being-ish]
 name = "being-ish"

@@ -31,7 +31,7 @@ https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigin
 
 next.config.ts などで次のように指定する。
 
-```ts:next.config.ts
+```ts,name=next.config.ts
 export default {
   allowedDevOrigins: ["192.168.xxx.yyy", "your.hostname"]
 }
@@ -47,7 +47,7 @@ export default {
 
 まず次を定義する。プロジェクトルート直下にある next.config.local.cjs を動的に読み込んで Next.js 設定として追加する関数だ。
 
-```ts:withLocalConfig.ts
+```ts,name=withLocalConfig.ts
 import type { NextConfig } from "next";
 import { join } from "path";
 import { existsSync } from "fs";
@@ -100,7 +100,7 @@ export async function withLocalConfig(config: NextConfig) {
 
 で、こう使う。
 
-```ts:next.config.ts
+```ts,name=next.config.ts
 import { withLocalConfig } from "@/utils/withLocalConfig";
 import type { NextConfig } from "next";
 
@@ -115,7 +115,7 @@ export default withLocalConfig(config);
 
 個人ごとで違うので Git 管理されないように .gitignore に追加しておく。
 
-```:.gitignore
+```txt,name=.gitignore
 next.config.local.cjs
 ```
 
@@ -123,7 +123,7 @@ next.config.local.cjs
 
 各メンバーはそれぞれ、次のように設定を書く。
 
-```js:next.config.local.cjs
+```js,name=next.config.local.cjs
 module.exports = {
   allowedDevOrigins: ["192.168.xxx.yyy", "your.hostname"],
 }
@@ -131,7 +131,7 @@ module.exports = {
 
 関数で書きたい場合は次のように。何か処理を挟みたいときに使うと良い。
 
-```js:next.config.local.cjs
+```js,name=next.config.local.cjs
 module.exports = () => {
   // なにか処理を書く
 

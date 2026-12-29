@@ -42,7 +42,7 @@ chmod 700 ~/.gnupg
 
 次の内容のファイルを作成する。
 
-```conf:~/.gnupg/gpg-agent.conf
+```conf,name=~/.gnupg/gpg-agent.conf
 pinentry-program /opt/homebrew/bin/pinentry-mac
 ```
 
@@ -88,7 +88,9 @@ gpg --full-generate-key
 7. パスフレーズを入力する
    - パスフレーズなしは推奨されていない
 
-:::details 参考: 実行ログ
+<details>
+<summary>参考: 実行ログ</summary>
+
 macOS Sonoma 上で HomeBrew でインストールした gpg コマンドによるログはこうなった。
 
 ```
@@ -146,7 +148,7 @@ uid                      NANASHINO Gonbee (git commit 署名用) <nanashino.gonb
 sub   cv25519 2024-03-25 [E] [有効期限: 2027-03-25]
 ```
 
-:::
+</details>
 
 次を打って、今作ったものが表示されるか確認する。
 

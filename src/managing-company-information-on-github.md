@@ -7,7 +7,7 @@ tags = ["git","company"]
 authors = ["takagi-kensuke"]
 +++
 
-[エンジニアが会社作るとこうなる](https://zenn.dev/beingish/articles/a7e4fe71b65ff5)シリーズ。
+[エンジニアが会社作るとこうなる](@/founding-a-company.md)シリーズ。
 
 現在、次の情報を GitHub にあげている。
 
@@ -30,7 +30,7 @@ authors = ["takagi-kensuke"]
 
 ### ルール
 
-- 記載者を明らかにするため、 [commit への署名](https://zenn.dev/beingish/articles/5beb088b807399)を必須とする
+- 記載者を明らかにするため、 [commit への署名](@/signing-git-commits-per-repository.md)を必須とする
 - 議論には [GitHub Discussions](https://docs.github.com/ja/discussions) を使う
   - 口頭でやりとりして記載していないことは議論対象とならないし、文書にも載らない
 - 変更する際は必ず Pull Request を作成する

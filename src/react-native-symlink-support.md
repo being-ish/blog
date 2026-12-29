@@ -19,4 +19,4 @@ https://reactnative.dev/blog/2023/12/06/0.73-debugging-improvements-stable-symli
 
 monorepo など依存の実体がプロジェクト内にない場合は [metro.config.js で `watchFolders` を定義](https://reactnative.dev/blog/2023/12/06/0.73-debugging-improvements-stable-symlinks#monorepo-workarounds)してやるとよい。
 
-https://zenn.dev/januswel/articles/53390b47320613
+https://being-i.sh/blog/react-native-in-monorepo/

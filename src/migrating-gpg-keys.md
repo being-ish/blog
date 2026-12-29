@@ -9,7 +9,7 @@ authors = ["takagi-kensuke"]
 
 次の補足。
 
-https://zenn.dev/beingish/articles/5beb088b807399
+https://being-i.sh/blog/signing-git-commits-per-repository/
 
 GPG 鍵は生成されたマシン内に暗号化の上、保存されている。そのため、別マシンに移すにはいくつかステップが必要となる。
 
@@ -17,13 +17,13 @@ gpg コマンドはちょっとマニュアルが見づらいのでここにま�
 
 # 1. 秘密鍵をエクスポートする
 
-[前回の一番最後](https://zenn.dev/beingish/articles/5beb088b807399#%E9%8D%B5%E3%82%92%E4%BF%9D%E7%AE%A1%E3%81%99%E3%82%8B)に記載しているのでそちらを参照。
+[前回の一番最後](@/signing-git-commits-per-repository.md#鍵を保管する)に記載しているのでそちらを参照。
 
 インポートしたいマシンにコピーする。
 
 # 2. 新マシンで GPG の設定をする
 
-[macOS のやり方だが、前回の記事に書いている](https://zenn.dev/beingish/articles/5beb088b807399#%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)。
+[macOS のやり方だが、前回の記事に書いている](@/signing-git-commits-per-repository.md#必要なソフトウェアをインストールする)。
 
 # 3. インポートする
 
@@ -47,13 +47,16 @@ gpg --list-secret-keys --keyid-format long
 
 https://unix.stackexchange.com/questions/407062/gpg-list-keys-command-outputs-uid-unknown-after-importing-private-key-onto
 
-:::details 信頼度とは
+<details>
+<summary>信頼度とは</summary>
+
 信頼度は 5 段階あり、信頼のチェインを形成する際の評価に用いられるらしい。
 
 https://www.gnupg.org/gph/en/manual/x334.html
 
 多分 Git commit 時に署名だけであれば信頼度設定は関係ないはず。
-:::
+
+</details>
 
 具体的なコマンドは次。 `<mail address>` は信頼度を変更したい鍵に設定したメールアドレス。
 
@@ -63,7 +66,9 @@ gpg --edit-key <mail address>
 
 対話形式で設定する。 `trust` と打ち込んで、 `5` を選択、 `y` で決定する。最後に `save` で保存。
 
-:::details 実際のログ
+<details>
+<summary>実際のログ</summary>
+
 手元のログを貼っておく。
 
 ```sh
@@ -99,7 +104,7 @@ gpg> save
 鍵は無変更なので更新は不要です。
 ```
 
-:::
+</details>
 
 次のコマンドで `uid` の右側に `究極` と表示されていることを確認。
 

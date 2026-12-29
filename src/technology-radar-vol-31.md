@@ -12,7 +12,7 @@ authors = ["takagi-kensuke"]
 
 https://www.thoughtworks.com/radar
 
-[Technology Radar についてはここにまとめている](https://zenn.dev/januswel/articles/d3b2c23bcbcd6f)。
+[Technology Radar についてはここにまとめている](@/what-is-technology-radar.md)。
 
 この記事では次のことがわかる。
 
@@ -23,9 +23,9 @@ https://www.thoughtworks.com/radar
 
 ## 過去まとめ
 
-- [Volume 30](https://zenn.dev/beingish/articles/554260542fced5)
-- [Volume 29](https://zenn.dev/beingish/articles/edb33ee3775169)
-- [Volume 28](https://zenn.dev/beingish/articles/93d6a1a62ba100)
+- [Volume 30](@/technology-radar-vol-30.md)
+- [Volume 29](@/technology-radar-vol-29.md)
+- [Volume 28](@/technology-radar-vol-28.md)
 
 ## 今号のテーマ
 
@@ -83,7 +83,7 @@ UI コンポーネントにおける、テストサイズ小での自動テス�
 
 コンポーネントのテストをテストサイズ小へ収めるために、どう書けばいいのかわからない場合は次が参考になるだろう。
 
-https://zenn.dev/beingish/articles/03ad6ff736a8cf
+https://being-i.sh/blog/custom-hooks-as-presenter/
 
 #### Continuous deployment: 継続的デプロイ
 
@@ -169,7 +169,7 @@ LLM の応答はハルシネーションが含まれていても一見妥当に�
 
 Slack で議論して決めたルールがドキュメントのどこにも載っておらずコードレビューで「実は…」というやりとりを経験した方もいるだろう。そういったことを防ぎ手戻りを少なくする可能性がある。
 
-[Unblocked](#unblocked---assess) も参照のこと。
+[Unblocked](#Unblocked_-_Assess) も参照のこと。
 
 ## Platforms
 
@@ -203,7 +203,7 @@ unblocked はコードベースや各ツールに散らばった情報を集約�
 
 https://getunblocked.com/
 
-[AI team assistant](#ai-team-assistants-チームアシスタント-ai---assess) も参照のこと。
+[AI team assistant](#AI_team_assistants:_チームアシスタント_AI_-_Assess) も参照のこと。
 
 ## Tools
 

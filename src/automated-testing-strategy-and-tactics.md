@@ -49,13 +49,16 @@ authors = ["takagi-kensuke"]
 
 存在する自動テストをすべてパスしていればプロダクトの目標を達成している、これが理想の状態だ。ただし現代で理想を実現するのは現実的に不可能なので、組織目標とコストを勘案しながら決めることになる。
 
-:::details 理想の実現が不可能な理由
+<details>
+<summary>理想の実現が不可能な理由</summary>
+
 最も大きいのは我々が自身のことを十分理解していない、ということだ。現状、プロダクトごとにユーザーリサーチが必要になる。これは求める品質が不明確であることの証左だ。人間がどのように変化するかも含めての理解が人類になければ、自動化は不可能だ。
 
 もちろんユーザーのことがわからなければ目標を定められない。目標がないものの自動テストは書けない。
 
 理想を実現するために必要なコストが莫大となることも現実的な課題だ。目標を達成しているかの検証を自動化するのはコストパフォーマンスが低い。
-:::
+
+</details>
 
 他の目標との兼ね合いもあるが、おおむね次に挙げる段階があるだろう。
 
@@ -96,7 +99,7 @@ https://www.shoeisha.co.jp/book/detail/9784798116839
 
 また、[クリーンアーキテクチャー](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)や [DDD](https://www.ogis-ri.co.jp/otc/hiroba/technical/DDDEssence/chap2.html#LayeredArchitecture) など複数の層構造を持つ設計論を採用する場合、最も自動テストが書きやすい。というのも、それらの設計論においてはまったく依存を持たない層となるため、必然、自動テストを書く難度が低くなる。次の図における最も内側の円の部分がここにあたる。
 
-![The Clean Architecture](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg =480x)
+<img src="https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg" alt="The Clean Architecture" width="480">
 
 コアドメインはテストカバレッジ 100% とすることを目指すと良い。ここで対象としている[カバレッジ基準](https://en.wikipedia.org/wiki/Code_coverage#Basic_coverage_criteria)はできれば分岐カバレッジや条件カバレッジとしたい。これが難しい場合、それはコアドメインではない可能性がある。
 
@@ -108,7 +111,7 @@ https://www.shoeisha.co.jp/book/detail/9784798116839
 
 こういった場合は[ハンブルオブジェクト](https://martinfowler.com/bliki/HumbleObject.html)という概念を用いて、描画ロジックを対象とした自動テストを書くと良い。実際の例として React におけるハンブルオブジェクトの活用は次で紹介している。
 
-https://zenn.dev/beingish/articles/03ad6ff736a8cf
+https://being-i.sh/blog/custom-hooks-as-presenter/
 
 また、見え方が意図通りかという課題はそのまま扱うことが難しい。これは UI コンポーネントとしてより小さな粒度で見た目を担保することで画面全体の品質を確保する。具体的にはデザインシステムを構築し、ビジュアルリグレッションテスティングなどを実装すると良い。
 

@@ -12,7 +12,7 @@ authors = ["takagi-kensuke"]
 
 https://www.thoughtworks.com/radar
 
-[Technology Radar についてはここにまとめている](https://zenn.dev/januswel/articles/d3b2c23bcbcd6f)。
+[Technology Radar についてはここにまとめている](@/what-is-technology-radar.md)。
 
 この記事では次のことがわかる。
 
@@ -23,10 +23,10 @@ https://www.thoughtworks.com/radar
 
 ## 過去まとめ
 
-- [Volume 31](https://zenn.dev/beingish/articles/b6f6ae477c7ea2)
-- [Volume 30](https://zenn.dev/beingish/articles/554260542fced5)
-- [Volume 29](https://zenn.dev/beingish/articles/edb33ee3775169)
-- [Volume 28](https://zenn.dev/beingish/articles/93d6a1a62ba100)
+- [Volume 31](@/technology-radar-vol-31.md)
+- [Volume 30](@/technology-radar-vol-30.md)
+- [Volume 29](@/technology-radar-vol-29.md)
+- [Volume 28](@/technology-radar-vol-28.md)
 
 ## 今号のテーマ
 
@@ -182,7 +182,7 @@ https://book.impress.co.jp/books/1118101029
 
 #### [Prompt engineering: プロンプトエンジニアリング](https://www.thoughtworks.com/radar/techniques/prompt-engineering) - Trial
 
-[reasoning model](#reasoning-models-推論モデル---assess) 、推論モデルが出てきたことで従来ハックの対象だったプロンプトがそうでなくなってきている、という blip 。
+[reasoning model](#Reasoning_models:_推論モデル_-_Assess) 、推論モデルが出てきたことで従来ハックの対象だったプロンプトがそうでなくなってきている、という blip 。
 
 必要な情報を与えれば CoT: Chain of Thought をあるていど自前でやってくれるようになった。このため few-shot prompting などでは望む結果が得られにくくなったり、推論に時間がかかるようになっている。
 
@@ -262,7 +262,7 @@ MCP でエージェントの役割規定や扱うデータの質向上を、 A2A
 
 想定通りの方向性での拡張だが、ネットワーク経由ということで立ち上がってくる問題としてセキュリティや倫理などがある。ただ、いずれ落ち着くところに落ち着く可能性が高い。
 
-今はどういったデータをお客さんが必要としているのかや [Data product thinking](#data-product-thinking-データを製品として考える) を適用しながらどうまとめるかに頭を悩ませるのが良いだろう。
+今はどういったデータをお客さんが必要としているのかや [Data product thinking](#Data_product_thinking:_データを製品として考える) を適用しながらどうまとめるかに頭を悩ませるのが良いだろう。
 
 #### [Reasoning models: 推論モデル](https://www.thoughtworks.com/radar/platforms/reasoning-models) - Assess
 
@@ -272,7 +272,7 @@ MCP でエージェントの役割規定や扱うデータの質向上を、 A2A
 
 ただ、一部文化圏では違和感がある教師データをトレーニングに使っている可能性もあるため、ズレが出たり論理が飛躍しているように感じることもあるだろう。日本語や日本文化における教師データでトレーニングできれば、より自然になる可能性があるだろう。
 
-reasoning model の登場によって [Prompt engineering](#prompt-engineering-プロンプトエンジニアリング---trial) のやり方も変わってきているので、改めて学び直すのもよいだろう。
+reasoning model の登場によって [Prompt engineering](#Prompt_engineering:_プロンプトエンジニアリング_-_Trial) のやり方も変わってきているので、改めて学び直すのもよいだろう。
 
 ## Tools
 
@@ -282,7 +282,7 @@ reasoning model の登場によって [Prompt engineering](#prompt-engineering-�
 
 dependabot より使い勝手の良い依存パッケージ更新サービス。依存パッケージのメンテナンスを省力化したい場合はまず見てみるとよいだろう。
 
-自動マージについても、 [AI-powered UI testing](#ai-powered-ui-testing-ai-を用いた-ui-テスト---assess) などで E2E のメンテナンスコストが下がってきているので取り入れやすくなってきている。
+自動マージについても、 [AI-powered UI testing](#AI-powered_UI_testing:_AI_を用いた_UI_テスト_-_Assess) などで E2E のメンテナンスコストが下がってきているので取り入れやすくなってきている。
 
 #### [uv](https://www.thoughtworks.com/radar/tools/uv)
 
@@ -302,7 +302,7 @@ Webpack の代替としての地位が揺るがなくなってきた。フレー
 
 #### [Claude Sonnet](https://www.thoughtworks.com/radar/tools/claude-sonnet) - Trial
 
-[reasoning model](#reasoning-models-推論モデル---assess) の性能の高さを示した印象が強いモデル。 Cursor や Cline の裏側で使ったりなど、実用性が高い。
+[reasoning model](#Reasoning_models:_推論モデル_-_Assess) の性能の高さを示した印象が強いモデル。 Cursor や Cline の裏側で使ったりなど、実用性が高い。
 
 #### [Cursor](https://www.thoughtworks.com/radar/tools/cursor) - Trial
 

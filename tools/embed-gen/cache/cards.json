@@ -18,14 +18,17 @@
   "https://app.e-oss.myna.go.jp/Application/ecOssTop/": {
     "url": "https://app.e-oss.myna.go.jp/Application/ecOssTop/",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:00.317Z",
-    "error": "fetch failed: getaddrinfo ENOTFOUND app.e-oss.myna.go.jp"
+    "fetchedAt": "2026-12-29T02:35:03.316Z",
+    "error": "fetch failed: getaddrinfo ENOTFOUND app.e-oss.myna.go.jp",
+    "manual": true
   },
   "https://apple.stackexchange.com/a/332770": {
     "url": "https://apple.stackexchange.com/a/332770",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:49.986Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:35:53.004Z",
+    "title": "macOS: Disable popup showing accented characters when holding down a key",
+    "siteName": "Ask Different",
+    "manual": true
   },
   "https://arxiv.org/abs/2404.18796": {
     "url": "https://arxiv.org/abs/2404.18796",
@@ -79,6 +82,36 @@
     "description": "Astro builds fast content sites, powerful web applications, dynamic server APIs, and everything in-between.",
     "siteName": "Astro",
     "image": "https://astro.build/og/astro.jpg"
+  },
+  "https://being-i.sh/blog/custom-hooks-as-presenter/": {
+    "url": "https://being-i.sh/blog/custom-hooks-as-presenter/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:34:57.260Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/experiential-learning/": {
+    "url": "https://being-i.sh/blog/experiential-learning/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:34:58.869Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/react-native-in-monorepo/": {
+    "url": "https://being-i.sh/blog/react-native-in-monorepo/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:19.313Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/shift-left-with-claude-code-hooks/": {
+    "url": "https://being-i.sh/blog/shift-left-with-claude-code-hooks/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:44.664Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/signing-git-commits-per-repository/": {
+    "url": "https://being-i.sh/blog/signing-git-commits-per-repository/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:14.748Z",
+    "error": "HTTP 404 "
   },
   "https://book.impress.co.jp/books/1118101029": {
     "url": "https://book.impress.co.jp/books/1118101029",
@@ -291,7 +324,7 @@
   "https://docs.google.com/spreadsheets/d/1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY": {
     "url": "https://docs.google.com/spreadsheets/d/1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:54.953Z",
+    "fetchedAt": "2026-12-29T02:35:57.847Z",
     "error": "HTTP 410 "
   },
   "https://docs.pydantic.dev": {
@@ -854,9 +887,11 @@
   },
   "https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864": {
     "url": "https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:42.332Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "test && commit || revert",
+    "siteName": "Medium",
+    "manual": true
   },
   "https://mem0.ai/": {
     "url": "https://mem0.ai/",
@@ -922,8 +957,9 @@
   "https://nextjs.org/learn/dashboard-app/partial-prerendering": {
     "url": "https://nextjs.org/learn/dashboard-app/partial-prerendering",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:52.488Z",
-    "error": "HTTP 404 "
+    "fetchedAt": "2026-12-29T02:35:55.489Z",
+    "error": "HTTP 404 ",
+    "manual": true
   },
   "https://openfeature.dev/": {
     "url": "https://openfeature.dev/",
@@ -945,8 +981,9 @@
   "https://orpc.unnoq.com/": {
     "url": "https://orpc.unnoq.com/",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:46.592Z",
-    "error": "fetch failed: getaddrinfo ENOTFOUND orpc.unnoq.com"
+    "fetchedAt": "2026-12-29T02:35:49.574Z",
+    "error": "fetch failed: getaddrinfo ENOTFOUND orpc.unnoq.com",
+    "manual": true
   },
   "https://playwright.dev/": {
     "url": "https://playwright.dev/",
@@ -1032,9 +1069,11 @@
   },
   "https://stackoverflow.com/a/9525744": {
     "url": "https://stackoverflow.com/a/9525744",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:17.268Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Renaming a branch in GitHub",
+    "siteName": "Stack Overflow",
+    "manual": true
   },
   "https://support.1password.com/mac-universal-autofill/": {
     "url": "https://support.1password.com/mac-universal-autofill/",
@@ -1064,9 +1103,11 @@
   },
   "https://unix.stackexchange.com/questions/407062/gpg-list-keys-command-outputs-uid-unknown-after-importing-private-key-onto": {
     "url": "https://unix.stackexchange.com/questions/407062/gpg-list-keys-command-outputs-uid-unknown-after-importing-private-key-onto",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:12.462Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "gpg --list-keys command outputs uid [ unknown ] after importing private key into a clean install",
+    "siteName": "Unix & Linux Stack Exchange",
+    "manual": true
   },
   "https://vercel.com/changelog/cve-2025-48068": {
     "url": "https://vercel.com/changelog/cve-2025-48068",
@@ -1090,8 +1131,9 @@
   "https://www.1password.community/discussions/1password/cmd--backquote-open-quick-access-even-if-shortcut-is-map-to-an-other-key-combina/93062": {
     "url": "https://www.1password.community/discussions/1password/cmd--backquote-open-quick-access-even-if-shortcut-is-map-to-an-other-key-combina/93062",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:19.336Z",
-    "error": "HTTP 404 "
+    "fetchedAt": "2026-12-29T02:35:22.284Z",
+    "error": "HTTP 404 ",
+    "manual": true
   },
   "https://www.anthropic.com/research/bloom": {
     "url": "https://www.anthropic.com/research/bloom",
@@ -1126,9 +1168,12 @@
   },
   "https://www.chusho.meti.go.jp/keiei/chiiki/nintei.html": {
     "url": "https://www.chusho.meti.go.jp/keiei/chiiki/nintei.html",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:00.779Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "産業競争力強化法に基づく認定を受けた市区町村別の創業支援等事業計画の概要",
+    "description": "市区町村が創業支援等事業者と連携して策定する「創業支援等事業計画」の認定状況を、都道府県別にまとめたページ。",
+    "siteName": "中小企業庁",
+    "manual": true
   },
   "https://www.codium.ai/": {
     "url": "https://www.codium.ai/",
@@ -1142,9 +1187,12 @@
   },
   "https://www.figma.com/ja-jp/community/plugin/1339202278007297015/ai-design-reviewer-detect-ui-ux-accessibility-copy-issues": {
     "url": "https://www.figma.com/ja-jp/community/plugin/1339202278007297015/ai-design-reviewer-detect-ui-ux-accessibility-copy-issues",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:45.277Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "AI Design Reviewer: UI/UX, Accessibility, Design System Linter + Prototypes",
+    "description": "From Apple's Siri team, onBeacon is your AI design partner. Get expert-level design reviews in minutes, not weeks—powered by behavioral science, GPT-5, and Claude Sonnet/Opus.",
+    "siteName": "Figma",
+    "manual": true
   },
   "https://www.getdbt.com/": {
     "url": "https://www.getdbt.com/",
@@ -1158,14 +1206,16 @@
   "https://www.gnupg.org/gph/en/manual/x334.html": {
     "url": "https://www.gnupg.org/gph/en/manual/x334.html",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:13.603Z",
-    "error": "HTTP 404 Not Found"
+    "fetchedAt": "2026-12-29T02:35:16.346Z",
+    "error": "HTTP 404 Not Found",
+    "manual": true
   },
   "https://www.hankoyalohas.com/SHOP/COM-3SET-AKN.html": {
     "url": "https://www.hankoyalohas.com/SHOP/COM-3SET-AKN.html",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:11.535Z",
-    "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.hankoyalohas.com:443, timeout: 10000ms)"
+    "fetchedAt": "2026-12-29T02:35:14.072Z",
+    "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.hankoyalohas.com:443, timeout: 10000ms)",
+    "manual": true
   },
   "https://www.houjin-bangou.nta.go.jp/": {
     "url": "https://www.houjin-bangou.nta.go.jp/",
@@ -1191,8 +1241,9 @@
   "https://www.kraftful.com/": {
     "url": "https://www.kraftful.com/",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:23.373Z",
-    "error": "fetch failed: ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR 0013AB0A02000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 80\n"
+    "fetchedAt": "2026-12-29T02:35:26.092Z",
+    "error": "fetch failed: ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR 0013AB0A02000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 80\n",
+    "manual": true
   },
   "https://www.lambdatest.com/kane-ai": {
     "url": "https://www.lambdatest.com/kane-ai",
@@ -1214,9 +1265,12 @@
   },
   "https://www.nta.go.jp/publication/pamph/shohi/cross/touroku.pdf": {
     "url": "https://www.nta.go.jp/publication/pamph/shohi/cross/touroku.pdf",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:00.006Z",
-    "error": "unexpected content-type: application/pdf"
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "登録国外事業者名簿",
+    "description": "令和5年9月30日現在",
+    "siteName": "国税庁",
+    "manual": true
   },
   "https://www.oreilly.co.jp/books/9784873113890/": {
     "url": "https://www.oreilly.co.jp/books/9784873113890/",
@@ -1228,9 +1282,12 @@
   },
   "https://www.oreilly.com/library/view/continuous-deployment/9781098146719/": {
     "url": "https://www.oreilly.com/library/view/continuous-deployment/9781098146719/",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:32.164Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Continuous Deployment",
+    "description": "Methods of delivering software are constantly evolving in order to increase speed to market without sacrificing reliability and stability.",
+    "siteName": "O'Reilly",
+    "manual": true
   },
   "https://www.publickey1.jp/blog/24/post_302.html": {
     "url": "https://www.publickey1.jp/blog/24/post_302.html",
@@ -1248,21 +1305,30 @@
   },
   "https://www.researchgate.net/publication/235701029_Experiential_Learning_Experience_As_The_Source_Of_Learning_And_Development": {
     "url": "https://www.researchgate.net/publication/235701029_Experiential_Learning_Experience_As_The_Source_Of_Learning_And_Development",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:08:59.051Z",
-    "error": "HTTP 403 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Experiential Learning: Experience As The Source Of Learning And Development",
+    "description": "David A. Kolb, January 1984, Prentice-Hall",
+    "siteName": "ResearchGate",
+    "manual": true
   },
   "https://www.shoeisha.co.jp/book/detail/9784798116839": {
     "url": "https://www.shoeisha.co.jp/book/detail/9784798116839",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:08:54.062Z",
-    "error": "HTTP 403 Forbidden"
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "レガシーコード改善ガイド",
+    "description": "保守開発のためのリファクタリング！",
+    "siteName": "翔泳社の本",
+    "manual": true
   },
   "https://www.shoeisha.co.jp/book/detail/9784798169521": {
     "url": "https://www.shoeisha.co.jp/book/detail/9784798169521",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:41.390Z",
-    "error": "HTTP 403 Forbidden"
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "This is Lean 「リソース」にとらわれずチームを変える新時代のリーン・マネジメント",
+    "description": "組織・チームを真の効率化へと導くにはどうすればよいか？",
+    "siteName": "翔泳社の本",
+    "manual": true
   },
   "https://www.starburst.io/": {
     "url": "https://www.starburst.io/",
@@ -1276,8 +1342,9 @@
   "https://www.systeminit.com/": {
     "url": "https://www.systeminit.com/",
     "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:30.469Z",
-    "error": "fetch failed: getaddrinfo ENOTFOUND www.systeminit.com"
+    "fetchedAt": "2026-12-29T02:35:33.328Z",
+    "error": "fetch failed: getaddrinfo ENOTFOUND www.systeminit.com",
+    "manual": true
   },
   "https://www.tabnine.com/": {
     "url": "https://www.tabnine.com/",
@@ -1291,21 +1358,30 @@
   },
   "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/04/tr_technology_radar_vol_28_en.pdf": {
     "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/04/tr_technology_radar_vol_28_en.pdf",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:20.190Z",
-    "error": "unexpected content-type: application/pdf"
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Technology Radar Volume 28",
+    "description": "An opinionated guide to technology frontiers",
+    "siteName": "Thoughtworks",
+    "manual": true
   },
   "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/09/tr_technology_radar_vol_29_en.pdf": {
     "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/09/tr_technology_radar_vol_29_en.pdf",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:21.487Z",
-    "error": "unexpected content-type: application/pdf"
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Technology Radar Volume 29",
+    "description": "An opinionated guide to today’s technology landscape",
+    "siteName": "Thoughtworks",
+    "manual": true
   },
   "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2024/04/tr_technology_radar_vol_30_en.pdf": {
     "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2024/04/tr_technology_radar_vol_30_en.pdf",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:09:26.697Z",
-    "error": "unexpected content-type: application/pdf"
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Technology Radar Volume 30",
+    "description": "An opinionated guide to today’s technology landscape",
+    "siteName": "Thoughtworks",
+    "manual": true
   },
   "https://www.thoughtworks.com/insights/e-books/modern-data-engineering-playbook/data-as-a-product": {
     "url": "https://www.thoughtworks.com/insights/e-books/modern-data-engineering-playbook/data-as-a-product",
@@ -1375,47 +1451,6 @@
     "description": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
     "siteName": "wiz.io",
     "image": "https://www.wiz.io/_next/static/immutable/media/social_share_image.0laakpxcv7kyu.jpg"
-  },
-  "https://zenn.dev/beingish/articles/03ad6ff736a8cf": {
-    "url": "https://zenn.dev/beingish/articles/03ad6ff736a8cf",
-    "status": "ok",
-    "fetchedAt": "2026-12-29T02:02:43.419Z",
-    "title": "Custom Hooks as Presenter という考え方",
-    "siteName": "Zenn",
-    "image": "https://res.cloudinary.com/zenn/image/upload/s--3uwbj7e---/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Custom%2520Hooks%2520as%2520Presenter%2520%25E3%2581%25A8%25E3%2581%2584%25E3%2581%2586%25E8%2580%2583%25E3%2581%2588%25E6%2596%25B9%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:januswel%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwNzcxOWM2YzMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520being-ish%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hPWVhXdlBhLXJBNGJEd1V3Vnhfb0c2UmJnZUFQYnpNVllKMk1MPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  "https://zenn.dev/beingish/articles/0a3f09449cb869": {
-    "url": "https://zenn.dev/beingish/articles/0a3f09449cb869",
-    "status": "ok",
-    "fetchedAt": "2026-12-29T02:04:48.262Z",
-    "title": "Claude Code Hooks を使ってコードレビューや品質向上をシフトレフトする",
-    "siteName": "Zenn",
-    "image": "https://res.cloudinary.com/zenn/image/upload/s--Rq9fE8SB--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520Hooks%2520%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%25A6%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2589%25E3%2583%25AC%25E3%2583%2593%25E3%2583%25A5%25E3%2583%25BC%25E3%2582%2584%25E5%2593%2581%25E8%25B3%25AA%25E5%2590%2591%25E4%25B8%258A%25E3%2582%2592%25E3%2582%25B7%25E3%2583%2595%25E3%2583%2588%25E3%2583%25AC%25E3%2583%2595%25E3%2583%2588%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:januswel%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwNzcxOWM2YzMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520being-ish%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hPWVhXdlBhLXJBNGJEd1V3Vnhfb0c2UmJnZUFQYnpNVllKMk1MPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  "https://zenn.dev/beingish/articles/4eb8a47c96275f": {
-    "url": "https://zenn.dev/beingish/articles/4eb8a47c96275f",
-    "status": "ok",
-    "fetchedAt": "2026-12-29T02:02:50.381Z",
-    "title": "経験学習プロセスをまとめた論文を読みやすくした",
-    "siteName": "Zenn",
-    "image": "https://res.cloudinary.com/zenn/image/upload/s--YO9K5ohS--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%25B5%258C%25E9%25A8%2593%25E5%25AD%25A6%25E7%25BF%2592%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25BB%25E3%2582%25B9%25E3%2582%2592%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%259F%25E8%25AB%2596%25E6%2596%2587%25E3%2582%2592%25E8%25AA%25AD%25E3%2581%25BF%25E3%2582%2584%25E3%2581%2599%25E3%2581%258F%25E3%2581%2597%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:januswel%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwNzcxOWM2YzMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520being-ish%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hPWVhXdlBhLXJBNGJEd1V3Vnhfb0c2UmJnZUFQYnpNVllKMk1MPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  "https://zenn.dev/beingish/articles/5beb088b807399": {
-    "url": "https://zenn.dev/beingish/articles/5beb088b807399",
-    "status": "ok",
-    "fetchedAt": "2026-12-29T02:03:17.483Z",
-    "title": "特定のリポジトリーで Git commit 時に署名するための設定",
-    "siteName": "Zenn",
-    "image": "https://res.cloudinary.com/zenn/image/upload/s--S97xowYi--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E7%2589%25B9%25E5%25AE%259A%25E3%2581%25AE%25E3%2583%25AA%25E3%2583%259D%25E3%2582%25B8%25E3%2583%2588%25E3%2583%25AA%25E3%2583%25BC%25E3%2581%25A7%2520Git%2520commit%2520%25E6%2599%2582%25E3%2581%25AB%25E7%25BD%25B2%25E5%2590%258D%25E3%2581%2599%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AE%25E8%25A8%25AD%25E5%25AE%259A%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:januswel%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwNzcxOWM2YzMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520being-ish%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hPWVhXdlBhLXJBNGJEd1V3Vnhfb0c2UmJnZUFQYnpNVllKMk1MPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-  },
-  "https://zenn.dev/januswel/articles/53390b47320613": {
-    "url": "https://zenn.dev/januswel/articles/53390b47320613",
-    "status": "ok",
-    "fetchedAt": "2026-12-29T02:03:28.363Z",
-    "finalUrl": "https://zenn.dev/beingish/articles/53390b47320613?redirected=1",
-    "title": "monorepo で React Native without framework を使う",
-    "siteName": "Zenn",
-    "image": "https://res.cloudinary.com/zenn/image/upload/s--Zgz_OcST--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:monorepo%2520%25E3%2581%25A7%2520React%2520Native%2520without%2520framework%2520%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%2586%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:januswel%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2EwNzcxOWM2YzMuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BE%2520being-ish%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2hPWVhXdlBhLXJBNGJEd1V3Vnhfb0c2UmJnZUFQYnpNVllKMk1MPXM5Ni1j%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
   },
   "https://zenn.dev/koduki/articles/45f65a5318f019": {
     "url": "https://zenn.dev/koduki/articles/45f65a5318f019",

@@ -12,7 +12,7 @@ authors = ["takagi-kensuke"]
 
 https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/04/tr_technology_radar_vol_28_en.pdf
 
-[Technology Radar についてはここにまとめている](https://zenn.dev/januswel/articles/d3b2c23bcbcd6f)。
+[Technology Radar についてはここにまとめている](@/what-is-technology-radar.md)。
 
 この記事では次のことがわかる。
 

@@ -14,7 +14,7 @@ https://www.thoughtworks.com/radar
 
 [Preview は YouTube で公開されている](https://www.youtube.com/playlist?list=PL8f-F_Zx8XA-vXnI68nNmstFGW1CzuB3I)。
 
-[Technology Radar についてはここにまとめている](https://zenn.dev/januswel/articles/d3b2c23bcbcd6f)。
+[Technology Radar についてはここにまとめている](@/what-is-technology-radar.md)。
 
 この記事では次のことがわかる。
 
@@ -25,11 +25,11 @@ https://www.thoughtworks.com/radar
 
 ## 過去まとめ
 
-- [Volume 32](https://zenn.dev/beingish/articles/7c67200c5a6ea9)
-- [Volume 31](https://zenn.dev/beingish/articles/b6f6ae477c7ea2)
-- [Volume 30](https://zenn.dev/beingish/articles/554260542fced5)
-- [Volume 29](https://zenn.dev/beingish/articles/edb33ee3775169)
-- [Volume 28](https://zenn.dev/beingish/articles/93d6a1a62ba100)
+- [Volume 32](@/technology-radar-vol-32.md)
+- [Volume 31](@/technology-radar-vol-31.md)
+- [Volume 30](@/technology-radar-vol-30.md)
+- [Volume 29](@/technology-radar-vol-29.md)
+- [Volume 28](@/technology-radar-vol-28.md)
 
 ## 今号のテーマ
 
@@ -158,7 +158,7 @@ https://www.shoeisha.co.jp/book/detail/9784798169521
 
 生成させた際によくある、コピペコードやその場限りのコードについては内部品質指標を最初から指示しておくというのが良いかもと思ったが、最初から正解は出てこない。レビューまでを自動化することであるていどなんとかなるが、 1 回のイテレーションが長くて実用に耐えない。
 
-https://zenn.dev/beingish/articles/0a3f09449cb869
+https://being-i.sh/blog/shift-left-with-claude-code-hooks/
 
 で、このポストの方法は今動かない。 code agent の変更に追従するコストも高いので、ここらへんを都度変更、チューニングしていくのも難しい。いや、できるが、今後このへんを全部 agent がやってくれる未来がくるとして、専門性を高める時間を厚めにしたほうが生存戦略として筋が良いのではないか？と思い頑張ってレビューしていくという手法に落ち着いた。
 

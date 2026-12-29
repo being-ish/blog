@@ -12,7 +12,7 @@ authors = ["takagi-kensuke"]
 
 https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/09/tr_technology_radar_vol_29_en.pdf
 
-[Technology Radar についてはここにまとめている](https://zenn.dev/januswel/articles/d3b2c23bcbcd6f)。
+[Technology Radar についてはここにまとめている](@/what-is-technology-radar.md)。
 
 この記事では次のことがわかる。
 
@@ -23,7 +23,7 @@ https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/09/tr
 
 ## 過去まとめ
 
-- [Volume 28](https://zenn.dev/beingish/articles/93d6a1a62ba100)
+- [Volume 28](@/technology-radar-vol-28.md)
 
 ## 今号のテーマ
 

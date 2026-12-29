@@ -8,18 +8,16 @@ tags = ["codingagent","LLM","codereview","geminicli","claudecode"]
 authors = ["takagi-kensuke"]
 +++
 
-:::message
-次を変更した。
+> [!NOTE]
+> 次を変更した。
+>
+> - Gemini 3.5 Flash を使い、 sycophancy 少ない指摘を受け取れるように
+> - Gemini CLI への使用可能なツールの許可をポリシーで書くようにし、 warning が出ないように
+> - Gemini CLI へのオプション指定を Skills で完結させ、個人設定によらないように
+> - Claude への使用可能なツールの許可を Skills frontmatter で明示するように
 
-- Gemini 3.5 Flash を使い、 sycophancy 少ない指摘を受け取れるように
-- Gemini CLI への使用可能なツールの許可をポリシーで書くようにし、 warning が出ないように
-- Gemini CLI へのオプション指定を Skills で完結させ、個人設定によらないように
-- Claude への使用可能なツールの許可を Skills frontmatter で明示するように
-  :::
-
-:::message alert
-2026/05/20 現在、 `global` ロケーションでないと Gemini 3.5 Flash を使えないようだ。所属する組織がコードを国内のみにしか送ってはならない方針の場合は使えない。日本ロケーションで使えるようになるまで待つべし。
-:::
+> [!WARNING]
+> 2026/05/20 現在、 `global` ロケーションでないと Gemini 3.5 Flash を使えないようだ。所属する組織がコードを国内のみにしか送ってはならない方針の場合は使えない。日本ロケーションで使えるようになるまで待つべし。
 
 LLM をコードレビュアーとして使う際、注意点がある。次は LLM as a Judge 、つまり LLM を評価に使った際、観測されたバイアスの一覧だ。
 
@@ -70,7 +68,7 @@ Self-Enhancement を避けるには別ファミリーのモデルを使えば良
 
 先に結果を。
 
-```markdown:/.claude/skills/review-gemini/SKILL.md
+```markdown,name=/.claude/skills/review-gemini/SKILL.md
 ---
 name: review-gemini
 description: Gemini CLI でコードレビューを行う。
@@ -112,7 +110,7 @@ Gemini CLI にコードレビューを依頼する。 Self-Enhancement バイア
 
 `--policy` に指定しているファイルは次。
 
-```toml:/.claude/skills/review-gemini/references/policy.toml
+```toml,name=/.claude/skills/review-gemini/references/policy.toml
 # review-gemini スキル用ポリシー: git 系シェルコマンドのみ許可
 [[rule]]
 toolName = "run_shell_command"
@@ -124,7 +122,7 @@ priority = 100
 
 プロンプト例は次のように。
 
-```markdown:/.claude/skills/review-gemini/references/review-prompt.md
+```markdown,name=/.claude/skills/review-gemini/references/review-prompt.md
 コードとドキュメントの変更についてレビューしてください。すべての変更に対して懐疑的に見てください。
 
 ## 対象範囲
@@ -198,7 +196,7 @@ Google Workspace で発行しているアカウントだとデフォルトで 16
 
 ここではマシン全体で使用可能とする設定を入れる。プロジェクトに限定したい場合はプロジェクトルート直下に設定を置くと良いだろう。
 
-```sh:~/.env
+```sh,name=~/.env
 GOOGLE_CLOUD_PROJECT=<PROJECT_ID>
 GOOGLE_GENAI_USE_VERTEXAI=true
 ```
