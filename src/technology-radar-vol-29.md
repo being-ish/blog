@@ -185,7 +185,7 @@ CDK のセキュリティチェッカー。 HIPAA や PCI DSS のルールセッ
 
 https://getdx.com/products/devex360
 
-開発者体験を可視化する SaaS 。アンケートベースなので定性的なことも含めて評価できるらしい。 [Gallup Q12](https://store.gallup.com/p/ja-jp/13870/%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%83%E3%83%97%E3%81%AEq%3Csup%3E12%3C%2Fsup%3E%E5%BE%93%E6%A5%AD%E5%93%A1%E3%82%A8%E3%83%B3%E3%82%B2%E3%83%BC%E3%82%B8%E3%83%A1%E3%83%B3%E3%83%88%E8%AA%BF%E6%9F%BB) は従業員エンゲージメントを測定するためのものだったが、開発者に特化したものも出てきた。
+開発者体験を可視化する SaaS 。アンケートベースなので定性的なことも含めて評価できるらしい。 [Gallup Q12](https://www.gallup.com/q12-employee-engagement-survey/) は従業員エンゲージメントを測定するためのものだったが、開発者に特化したものも出てきた。
 
 #### mob - Trial
 

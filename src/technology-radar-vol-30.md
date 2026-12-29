@@ -43,7 +43,7 @@ https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2024/04/tr
 
 https://zenn.dev/koduki/articles/45f65a5318f019
 
-なお、各社ごとにライセンスが異なるとユーザーもとっつきづらくなるため、 [PolyForm Project](https://polyformproject.org/licenses/) ではこういった類のライセンスの制約をわかりやすく表現する手段を提供している。
+なお、各社ごとにライセンスが異なるとユーザーもとっつきづらくなるため、 [PolyForm Project](https://polyformproject.org/licenses) ではこういった類のライセンスの制約をわかりやすく表現する手段を提供している。
 
 このテーマについては各自の立場や目的に照らして考えるべきだ。
 
@@ -185,7 +185,7 @@ SaaS などが発生する特定のイベントのデータ形式を標準化し
 
 https://cloudevents.io/
 
-[https://github.com/cloudevents/spec/blob/v1.0.2/cloudevents/spec.md](仕様)はとても小さいので見てみるとよいだろう。
+[仕様](https://github.com/cloudevents/spec/blob/v1.0.2/cloudevents/spec.md)はとても小さいので見てみるとよいだろう。
 
 [様々なサービスが対応しているようだ](https://cloudevents.io/#:~:text=the%20CloudEvents%20project!-,CloudEvents%20Adopters,-Adobe%20I/O)。
 
