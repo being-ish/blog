@@ -1366,11 +1366,9 @@
     "url": "https://www.tabnine.com/",
     "status": "ok",
     "fetchedAt": "2026-12-29T02:03:59.150Z",
-    "finalUrl": "https://www.tricentis.com/products?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect",
-    "title": "Ship AI-generated code with confidence",
-    "description": "AI writes code faster than teams can test it. Tricentis deploys a team of specialized AI agents, governed by AI Workspace, to test, validate, and release at AI speed.",
-    "siteName": "Tricentis",
-    "image": "https://be.tricentis.com/media-assets/2026/03/Product_platforms-share-image.webp"
+    "title": "Tabnine",
+    "siteName": "Tabnine",
+    "manual": true
   },
   "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/04/tr_technology_radar_vol_28_en.pdf": {
     "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/04/tr_technology_radar_vol_28_en.pdf",

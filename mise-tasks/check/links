@@ -1,4 +1,5 @@
 #!/bin/sh
-#MISE description="src/*.md の外部リンク切れを lychee で検出する"
+#MISE description="src/*.md の外部リンク切れと画像の欠落を lychee で検出する"
 
-lychee src/*.md
+# lychee は root-dir に絶対パスを求めるので、設定ファイルでなくここで渡す
+lychee --root-dir "$PWD/static" src/*.md

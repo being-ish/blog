@@ -1,17 +1,37 @@
-# 外部デッドリンク検出の設定。check:links タスクから自動で読まれる。
+# リンク切れの検出の設定で、check:links のタスクが読む
 
-scheme = ["http", "https"]
+# file は、記事の画像が static/ にあるかを確かめるために含める
+scheme = ["http", "https", "file"]
 exclude_all_private = true
 
-# ヘッドレスだと弾かれる・遅いサイト対策
-user_agent = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+user_agent = "Mozilla/5.0 (compatible; being-ish-blog-link-checker/1.0; +https://being-i.sh/blog/)"
 timeout = 30
 max_retries = 2
 
-# Cloudflare の対話型人間確認で HTTP からは 403 になるが、人間確認済みで生きている。
-# 将来ページ自体が消えても検出できない点に留意し、たまに手で見る。
+# 403 と 429 は相手が自動のアクセスを断った応答で、リンクが切れたことを意味しない
+# ページが消えて 403 を返す場合は検出できないので、ときどき手で確かめる
+accept = ["100..=103", "200..=299", "403", "429"]
+
 exclude = [
+  # Zola の内部リンクで、zola build が検査する
+  '^file://.*/src/@/',
+
+  # 人間かどうかの確認を挟むので、自動のアクセスでは確かめられない
   'papers\.ssrn\.com',
   'perplexity\.ai',
   'medium\.com',
+
+  # 切れているが、公開当時の記述として本文に残すと決めた
+  '^https://app\.e-oss\.myna\.go\.jp/',
+  '^https://www\.systeminit\.com/$',
+  '^https://orpc\.unnoq\.com/$',
+  '^https://nextjs\.org/learn/dashboard-app/partial-prerendering$',
+  '^https://www\.gnupg\.org/gph/en/manual/x334\.html$',
+  '^https://www\.1password\.community/discussions/1password/cmd--backquote-open-quick-access-even-if-shortcut-is-map-to-an-other-key-combina/93062$',
+  '^https://www\.hankoyalohas\.com/SHOP/COM-3SET-AKN\.html$',
+  '^https://www\.kraftful\.com/$',
+  '^https://www\.tabnine\.com/$',
+
+  # 読者がプロジェクトの ID を埋める手順の URL で、検査できない
+  '^https://console\.cloud\.google\.com/apis/library/aiplatform\.googleapis\.com\?project=',
 ]

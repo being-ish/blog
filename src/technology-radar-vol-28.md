@@ -93,7 +93,7 @@ Slack などチャットツールに対して外部サービスからメッセ�
 
 かくいう自分も個人の Slack ワークスペースに「漏れてるから削除したほうがいいよ」というメッセージを投稿されたことがある。親切な方からの忠告だったのだが驚いてしまい、変な汗が出た。
 
-これは意識や気持ちの問題ではあるのだが、怠惰でありたいのが人情というものだ。幸い、 [secretlint には Slack 用のルールもある](https://github.com/secretlint/secretlint/tree/master/packages/%40secretlint/secretlint-rule-slack)ので、機械的にチェックして `git commit` できない状態を作るのが良い。次の記事で設定方法を書いているので参考に。
+これは意識や気持ちの問題ではあるのだが、怠惰でありたいのが人情というものだ。幸い、 [secretlint には Slack 用のルールもある](https://github.com/secretlint/secretlint/blob/main/docs/rules/slack.md)ので、機械的にチェックして `git commit` できない状態を作るのが良い。次の記事で設定方法を書いているので参考に。
 
 https://dev.classmethod.jp/articles/dont-allow-commiting-secrets-by-secretlint/
 
