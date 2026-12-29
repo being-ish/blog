@@ -1,0 +1,42 @@
+{
+  "https://twitter.com/dall_develop/status/1719196579062763644?s=61": {
+    "url": "https://twitter.com/dall_develop/status/1719196579062763644?s=61",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:26.241Z",
+    "html": "<blockquote class=\"twitter-tweet\" data-lang=\"ja\" data-dnt=\"true\"><p lang=\"ja\" dir=\"ltr\">&gt; 一連の手続きは煩雑すぎ、時間的なコストが大きすぎると感じた。<br><br>死ぬほどわかる<br><br>登録免許税のところは特定創業支援を受けたら半額になるので、その記載があった方が親切かも<a href=\"https://x.com/janus_wel?ref_src=twsrc%5Etfw\">@janus_wel</a> <a href=\"https://t.co/7Ah0La9gDt\">https://t.co/7Ah0La9gDt</a></p>&mdash; 橋田至@エンジニア (@dall_develop) <a href=\"https://x.com/dall_develop/status/1719196579062763644?ref_src=twsrc%5Etfw\">2023年10月31日</a></blockquote>\n\n",
+    "authorName": "橋田至@エンジニア",
+    "authorUrl": "https://x.com/dall_develop"
+  },
+  "https://x.com/OpenAIDevs/status/1904957755829481737": {
+    "url": "https://x.com/OpenAIDevs/status/1904957755829481737",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:27.964Z",
+    "html": "<blockquote class=\"twitter-tweet\" data-lang=\"ja\" data-dnt=\"true\"><p lang=\"en\" dir=\"ltr\">MCP 🤝 OpenAI Agents SDK<br><br>You can now connect your Model Context Protocol servers to Agents: <a href=\"https://t.co/6jvLt10Qh7\">https://t.co/6jvLt10Qh7</a> <br><br>We’re also working on MCP support for the OpenAI API and ChatGPT desktop app—we’ll share some more news in the coming months.</p>&mdash; OpenAI Developers (@OpenAIDevs) <a href=\"https://x.com/OpenAIDevs/status/1904957755829481737?ref_src=twsrc%5Etfw\">2025年3月26日</a></blockquote>\n\n",
+    "authorName": "OpenAI Developers",
+    "authorUrl": "https://x.com/OpenAIDevs"
+  },
+  "https://x.com/janus_wel/status/1884233866665447693": {
+    "url": "https://x.com/janus_wel/status/1884233866665447693",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:27.407Z",
+    "html": "<blockquote class=\"twitter-tweet\" data-lang=\"ja\" data-dnt=\"true\"><p lang=\"ja\" dir=\"ltr\">Devin や CLINE を見ていての感想としては、過去繰り返されたホームページビルダーを使うべきかという議論と同じだな、と思っていて「自分が中身を触らずに理想のものを作って運用できるのであれば使えば良い」でしかない</p>&mdash; やぬすさん / TAKAGI Kensuke (@janus_wel) <a href=\"https://x.com/janus_wel/status/1884233866665447693?ref_src=twsrc%5Etfw\">2025年1月28日</a></blockquote>\n\n",
+    "authorName": "やぬすさん / TAKAGI Kensuke",
+    "authorUrl": "https://x.com/janus_wel"
+  },
+  "https://x.com/janus_wel/status/1957255642743504919?s=20": {
+    "url": "https://x.com/janus_wel/status/1957255642743504919?s=20",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:28.501Z",
+    "html": "<blockquote class=\"twitter-tweet\" data-lang=\"ja\" data-dnt=\"true\"><p lang=\"ja\" dir=\"ltr\">coding agent がでろでろ吐き出すものを整頓できる、というのがひとつのスキルな気がするな<br>そもそも整頓が必要なものを出すな、という感覚で指示として保守性メトリクスを含めたりしてたけど、 organic でやるときだってまず書いてみて修正してを繰り返すので、スキルとして必要という認識になった</p>&mdash; やぬすさん / TAKAGI Kensuke (@janus_wel) <a href=\"https://x.com/janus_wel/status/1957255642743504919?ref_src=twsrc%5Etfw\">2025年8月18日</a></blockquote>\n\n",
+    "authorName": "やぬすさん / TAKAGI Kensuke",
+    "authorUrl": "https://x.com/janus_wel"
+  },
+  "https://x.com/t_wada/status/1922110843270885789": {
+    "url": "https://x.com/t_wada/status/1922110843270885789",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:26.822Z",
+    "html": "<blockquote class=\"twitter-tweet\" data-lang=\"ja\" data-dnt=\"true\"><p lang=\"ja\" dir=\"ltr\">エージェント型AIを定額使い放題になって感じたのは「Agentic Coding とは Reconciliation Loop である」ということ。望ましい状態を宣言的に定義し、評価関数を与える。エージェントはその状態に収束するよう自律的に働く。理想状態の定義と評価関数の設計が重要。 <a href=\"https://t.co/9XRUyqF4vk\">https://t.co/9XRUyqF4vk</a></p>&mdash; Takuto Wada (@t_wada) <a href=\"https://x.com/t_wada/status/1922110843270885789?ref_src=twsrc%5Etfw\">2025年5月13日</a></blockquote>\n\n",
+    "authorName": "Takuto Wada",
+    "authorUrl": "https://x.com/t_wada"
+  }
+}

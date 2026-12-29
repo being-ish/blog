@@ -1,0 +1,68 @@
+/* Linkita は GitHub 形式の alert、コードブロックのファイル名、埋め込みの iframe のスタイルを持たない */
+
+:root {
+  --alert-note-color: #448aff;
+  --alert-tip-color: #1a7f37;
+  --alert-important-color: #8250df;
+  --alert-warning-color: #ff9100;
+  --alert-caution-color: #cf222e;
+}
+
+.markdown-alert-note {
+  --alert-color: var(--alert-note-color);
+}
+
+.markdown-alert-tip {
+  --alert-color: var(--alert-tip-color);
+}
+
+.markdown-alert-important {
+  --alert-color: var(--alert-important-color);
+}
+
+.markdown-alert-caution {
+  --alert-color: var(--alert-caution-color);
+}
+
+.markdown-alert-warning {
+  --alert-color: var(--alert-warning-color);
+}
+
+.prose blockquote[class^="markdown-alert-"] {
+  border-inline-start: 4px solid var(--alert-color);
+  border-radius: 0.25rem;
+  background: color-mix(in srgb, var(--alert-color) 10%, transparent);
+  padding: 0.75rem 1rem;
+  font-style: normal;
+  font-weight: inherit;
+}
+
+/* Linkita の引用は段落の前後に引用符を足すので、alert では消す */
+.prose blockquote[class^="markdown-alert-"] p::before,
+.prose blockquote[class^="markdown-alert-"] p::after {
+  content: none;
+}
+
+.prose blockquote[class^="markdown-alert-"] > :first-child {
+  margin-top: 0;
+}
+
+.prose blockquote[class^="markdown-alert-"] > :last-child {
+  margin-bottom: 0;
+}
+
+.prose pre > code[data-name]::before {
+  display: block;
+  margin-bottom: 0.75rem;
+  border-bottom: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+  padding-bottom: 0.5rem;
+  content: attr(data-name);
+  font-size: 0.85em;
+  opacity: 0.8;
+}
+
+.prose iframe.speakerdeck {
+  border: 0;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}

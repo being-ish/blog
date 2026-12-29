@@ -1,0 +1,16 @@
+{
+  "name": "being-ish-blog",
+  "compatibility_date": "2026-06-01",
+  // 会社サイトの Worker が being-i.sh/* を受けるので、より具体的なパターンで /blog だけを受ける
+  // "being-i.sh/blog*" は /blog2 にも一致するため 2 つに分ける
+  "routes": [
+    { "pattern": "being-i.sh/blog", "zone_name": "being-i.sh" },
+    { "pattern": "being-i.sh/blog/*", "zone_name": "being-i.sh" }
+  ],
+  "assets": {
+    "directory": "./public",
+    "base_path": "/blog",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

@@ -1,0 +1,1487 @@
+{
+  "https://about.codecov.io/security-update/": {
+    "url": "https://about.codecov.io/security-update/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:36.279Z",
+    "title": "Bash Uploader Security Update - Codecov",
+    "siteName": "Codecov",
+    "image": "https://about.codecov.io/wp-content/uploads/2022/04/0433_SocialCard_LinkedIn-100-1.jpg"
+  },
+  "https://agents.md/": {
+    "url": "https://agents.md/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:48.711Z",
+    "title": "AGENTS.md",
+    "description": "AGENTS.md is a simple, open format for guiding coding agents. Think of it as a README for agents.",
+    "image": "https://agents.md/og.png"
+  },
+  "https://app.e-oss.myna.go.jp/Application/ecOssTop/": {
+    "url": "https://app.e-oss.myna.go.jp/Application/ecOssTop/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:03.316Z",
+    "error": "fetch failed: getaddrinfo ENOTFOUND app.e-oss.myna.go.jp",
+    "manual": true
+  },
+  "https://apple.stackexchange.com/a/332770": {
+    "url": "https://apple.stackexchange.com/a/332770",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:35:53.004Z",
+    "title": "macOS: Disable popup showing accented characters when holding down a key",
+    "siteName": "Ask Different",
+    "manual": true
+  },
+  "https://arxiv.org/abs/2404.18796": {
+    "url": "https://arxiv.org/abs/2404.18796",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:49.960Z",
+    "title": "Replacing Judges with Juries: Evaluating LLM Generations with a Panel of Diverse Models",
+    "description": "As Large Language Models (LLMs) have become more advanced, they have outpaced our abilities to accurately evaluate their quality. Not only is finding data to adequately probe particular model properties difficult, but evaluating the correctness of a model's freeform generation alone is a challenge. To address this, many evaluations now rely on using LLMs themselves as judges to score the quality of outputs from other LLMs. Evaluations most commonly use a single large model like GPT4. While this method has grown in popularity, it is costly, has been shown to introduce intramodel bias, and in this work, we find that very large models are often unnecessary. We propose instead to evaluate models using a Panel of LLm evaluators (PoLL). Across three distinct judge settings and spanning six different datasets, we find that using a PoLL composed of a larger number of smaller models outperforms a single large judge, exhibits less intra-model bias due to its composition of disjoint model families, and does so while being over seven times less expensive.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://arxiv.org/abs/2410.02736": {
+    "url": "https://arxiv.org/abs/2410.02736",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:56.293Z",
+    "title": "Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge",
+    "description": "LLM-as-a-Judge has been widely utilized as an evaluation method in various benchmarks and served as supervised rewards in model training. However, despite their excellence in many domains, potential issues are under-explored, undermining their reliability and the scope of their utility. Therefore, we identify 12 key potential biases and propose a new automated bias quantification framework-CALM-which systematically quantifies and analyzes each type of bias in LLM-as-a-Judge by using automated and principle-guided modification. Our experiments cover multiple popular language models, and the results indicate that while advanced models have achieved commendable overall performance, significant biases persist in certain specific tasks. Empirical results suggest that there remains room for improvement in the reliability of LLM-as-a-Judge. Moreover, we also discuss the explicit and implicit influence of these biases and give some suggestions for the reliable application of LLM-as-a-Judge. Our work highlights the need for stakeholders to address these issues and remind users to exercise caution in LLM-as-a-Judge applications.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://arxiv.org/abs/2502.01534": {
+    "url": "https://arxiv.org/abs/2502.01534",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:49.602Z",
+    "title": "Preference Leakage: A Contamination Problem in LLM-as-a-judge",
+    "description": "Large Language Models (LLMs) as judges and LLM-based data synthesis have emerged as two fundamental LLM-driven data annotation methods in model development. While their combination significantly enhances the efficiency of model training and evaluation, little attention has been given to the potential contamination brought by this new model development paradigm. In this work, we expose preference leakage, a contamination problem in LLM-as-a-judge caused by the relatedness between the synthetic data generators and LLM-based evaluators. To study this issue, we first define three common relatednesses between the data generator LLM and the judge LLM: being the same model, having an inheritance relationship, and belonging to the same model family. Through extensive experiments, we empirically confirm the bias of judges towards their related student models caused by preference leakage across multiple LLM baselines and benchmarks. Further analysis suggests that preference leakage is a pervasive and real-world problem that is harder to detect compared to previously identified biases in LLM-as-a-judge scenarios. All of these findings imply that preference leakage is a widespread and challenging problem in the area of LLM-as-a-judge. We release all codes and data at: https://github.com/David-Li0406/Preference-Leakage.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://arxiv.org/abs/2504.19413": {
+    "url": "https://arxiv.org/abs/2504.19413",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:13.060Z",
+    "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+    "description": "Large Language Models (LLMs) have demonstrated remarkable prowess in generating contextually coherent responses, yet their fixed context windows pose fundamental challenges for maintaining consistency over prolonged multi-session dialogues. We introduce Mem0, a scalable memory-centric architecture that addresses this issue by dynamically extracting, consolidating, and retrieving salient information from ongoing conversations. Building on this foundation, we further propose an enhanced variant that leverages graph-based memory representations to capture complex relational structures among conversational elements. Through comprehensive evaluations on LOCOMO benchmark, we systematically compare our approaches against six baseline categories: (i) established memory-augmented systems, (ii) retrieval-augmented generation (RAG) with varying chunk sizes and k-values, (iii) a full-context approach that processes the entire conversation history, (iv) an open-source memory solution, (v) a proprietary model system, and (vi) a dedicated memory management platform. Empirical results show that our methods consistently outperform all existing memory systems across four question categories: single-hop, temporal, multi-hop, and open-domain. Notably, Mem0 achieves 26% relative improvements in the LLM-as-a-Judge metric over OpenAI, while Mem0 with graph memory achieves around 2% higher overall score than the base configuration. Beyond accuracy gains, we also markedly reduce computational overhead compared to full-context method. In particular, Mem0 attains a 91% lower p95 latency and saves more than 90% token cost, offering a compelling balance between advanced reasoning capabilities and practical deployment constraints. Our findings highlight critical role of structured, persistent memory mechanisms for long-term conversational coherence, paving the way for more reliable and efficient LLM-driven AI agents.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://asciidwango.jp/post/176293765750/clean-architecture": {
+    "url": "https://asciidwango.jp/post/176293765750/clean-architecture",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:03.044Z",
+    "title": "Clean Architecture - asciidwango",
+    "description": "Clean Architecture ソフトウェアアーキテクチャのルールは、1946年にAlan Turingが最初のマシンコードを書いたときから何も変わっていない。1つだけ変わったのは、当時の我々はそのルールを知らなかったが、今は知っているということだ。そのルールこそが、本書に書かれているすべてだ！ Robert C. Martin 著 角 征典、髙木正弘...",
+    "image": "https://64.media.tumblr.com/avatar_c63524fcb991_128.pnj"
+  },
+  "https://astro.build/": {
+    "url": "https://astro.build/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:13.521Z",
+    "title": "Astro",
+    "description": "Astro builds fast content sites, powerful web applications, dynamic server APIs, and everything in-between.",
+    "siteName": "Astro",
+    "image": "https://astro.build/og/astro.jpg"
+  },
+  "https://being-i.sh/blog/custom-hooks-as-presenter/": {
+    "url": "https://being-i.sh/blog/custom-hooks-as-presenter/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:34:57.260Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/experiential-learning/": {
+    "url": "https://being-i.sh/blog/experiential-learning/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:34:58.869Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/react-native-in-monorepo/": {
+    "url": "https://being-i.sh/blog/react-native-in-monorepo/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:19.313Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/shift-left-with-claude-code-hooks/": {
+    "url": "https://being-i.sh/blog/shift-left-with-claude-code-hooks/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:44.664Z",
+    "error": "HTTP 404 "
+  },
+  "https://being-i.sh/blog/signing-git-commits-per-repository/": {
+    "url": "https://being-i.sh/blog/signing-git-commits-per-repository/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:14.748Z",
+    "error": "HTTP 404 "
+  },
+  "https://book.impress.co.jp/books/1118101029": {
+    "url": "https://book.impress.co.jp/books/1118101029",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:34.617Z",
+    "title": "LeanとDevOpsの科学［Accelerate］ テクノロジーの戦略的活用が組織変革を加速する - インプレスブックス",
+    "description": "組織パフォーマンス改善のエッセンス！",
+    "siteName": "インプレスブックス",
+    "image": "https://img.ips.co.jp/ij/18/1118101029/1118101029-520x.jpg"
+  },
+  "https://bookplus.nikkei.com/atcl/catalog/19/P89640/": {
+    "url": "https://bookplus.nikkei.com/atcl/catalog/19/P89640/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:33.930Z",
+    "title": "モブプログラミング・ベストプラクティス ソフトウェアの品質と生産性をチームで高める",
+    "siteName": "日経BOOKプラス",
+    "image": "https://bookplus.nikkei.com/atcl/catalog/19/P89640/P89640_common_pc.jpg"
+  },
+  "https://clickhouse.com/": {
+    "url": "https://clickhouse.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:56.941Z",
+    "title": "ClickHouse | Built for Data-Intensive Workloads",
+    "description": "ClickHouse is the open, composable platform for data-intensive workloads, from real-time analytics and transactions to observability, security, and AI engineering.",
+    "siteName": "ClickHouse",
+    "image": "https://clickhouse.com/_next/image?url=%2Fopengraph-image.jpg&w=1200&h=630&q=75"
+  },
+  "https://cloudevents.io/": {
+    "url": "https://cloudevents.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:45.855Z",
+    "title": "CloudEvents"
+  },
+  "https://cocoapods.org/": {
+    "url": "https://cocoapods.org/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:23.045Z",
+    "title": "CocoaPods.org",
+    "description": "The Dependency Manager for iOS & Mac projects."
+  },
+  "https://codeium.com/": {
+    "url": "https://codeium.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:57.581Z",
+    "finalUrl": "https://devin.ai/desktop",
+    "title": "Devin Desktop | Devin",
+    "description": "Manage any agent, locally or in the cloud, from one command center. Plan, review, and ship with a team of agents.",
+    "siteName": "Devin",
+    "image": "https://devin.ai/assets/images/desktop/og-desktop.png"
+  },
+  "https://conan.io/": {
+    "url": "https://conan.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:03.998Z",
+    "title": "Conan — Homepage - Conan 2.0: C and C++ Open Source Package Manager",
+    "description": "Conan is an open source, decentralized and multi-platform package manager for C and C++ that allows you to create and share all your native binaries."
+  },
+  "https://console.cloud.google.com/apis/library/aiplatform.googleapis.com?project=<PROJECT_ID>": {
+    "url": "https://console.cloud.google.com/apis/library/aiplatform.googleapis.com?project=<PROJECT_ID>",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:00.186Z",
+    "finalUrl": "https://console.cloud.google.com/apis/library/aiplatform.googleapis.com?project=%3CPROJECT_ID%3E",
+    "title": "Google Cloud console"
+  },
+  "https://dev.classmethod.jp/articles/dont-allow-commiting-secrets-by-secretlint/": {
+    "url": "https://dev.classmethod.jp/articles/dont-allow-commiting-secrets-by-secretlint/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:36.898Z",
+    "title": "secretlint を使って機密情報を git commit できない環境を作る | DevelopersIO",
+    "description": "AWS アクセスキーなど、機密情報の git commit を防ぐ secretlint の紹介記事です",
+    "siteName": "クラスメソッド発「やってみた」系技術メディア | DevelopersIO",
+    "image": "https://devio2023-media.developers.io/wp-content/uploads/2021/05/8823428add162ea6925215296ff8c67f.png"
+  },
+  "https://developer.chrome.com/docs/capabilities/web-apis/webtransport?hl=ja": {
+    "url": "https://developer.chrome.com/docs/capabilities/web-apis/webtransport?hl=ja",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:03.583Z",
+    "title": "WebTransport の使用方法  |  Capabilities  |  Chrome for Developers",
+    "description": "WebTransport API は、低レイテンシの双方向クライアント サーバー メッセージングを提供します。ユースケースと、実装の将来に関するフィードバックの提供方法について説明します。",
+    "siteName": "Chrome for Developers"
+  },
+  "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/": {
+    "url": "https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:42.395Z",
+    "title": "Announcing the Agent2Agent Protocol (A2A)- Google Developers Blog",
+    "description": "Explore A2A, Google's new open protocol empowering developers to build interoperable AI solutions.",
+    "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Agent2Agent-Interoperability.2e16d0ba.fill-1200x600.png"
+  },
+  "https://difftastic.wilfred.me.uk/": {
+    "url": "https://difftastic.wilfred.me.uk/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:25.419Z",
+    "title": "Difftastic, a structural diff tool that understands syntax",
+    "description": "Difftastic, a structural diff tool that understands syntax"
+  },
+  "https://docling-project.github.io/docling/": {
+    "url": "https://docling-project.github.io/docling/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:03.801Z",
+    "title": "Documentation - Docling"
+  },
+  "https://docs.anthropic.com/ja/docs/claude-code/hooks#stop": {
+    "url": "https://docs.anthropic.com/ja/docs/claude-code/hooks#stop",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:31.607Z",
+    "finalUrl": "https://code.claude.com/docs/ja/hooks",
+    "title": "フックリファレンス - Claude Code Docs",
+    "description": "Claude Code のフック イベント、設定スキーマ、JSON 入出力形式、終了コード、非同期フック、HTTP フック、プロンプト フック、MCP ツール フックのリファレンス。",
+    "siteName": "Claude Code Docs",
+    "image": "https://claude-code.mintlify.site/docs/_mintlify/api/og/v2?division=%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9&title=%E3%83%95%E3%83%83%E3%82%AF%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9&description=Claude+Code+%E3%81%AE%E3%83%95%E3%83%83%E3%82%AF+%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E3%80%81%E8%A8%AD%E5%AE%9A%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%9E%E3%80%81JSON+%E5%85%A5%E5%87%BA%E5%8A%9B%E5%BD%A2%E5%BC%8F%E3%80%81%E7%B5%82%E4%BA%86%E3%82%B3%E3%83%BC%E3%83%89%E3%80%81%E9%9D%9E%E5%90%8C%E6%9C%9F%E3%83%95%E3%83%83%E3%82%AF%E3%80%81HTTP+%E3%83%95%E3%83%83%E3%82%AF%E3%80%81%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88+%E3%83%95%E3%83%83%E3%82%AF%E3%80%81MCP+%E3%83%84%E3%83%BC%E3%83%AB+%E3%83%95%E3%83%83%E3%82%AF%E3%81%AE%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9%E3%80%82&theme=530a8be943feaed760f06a08&signature=79cc00486af909a0ef565d1d642377428960303410da22ac24e95fa280295f40"
+  },
+  "https://docs.anthropic.com/ja/docs/claude-code/terminal-config#option%2Benter%E3%81%AE%E8%A8%AD%E5%AE%9A%EF%BC%88vs-code%E3%80%81iterm2%E3%81%BE%E3%81%9F%E3%81%AFmacos-terminal-app%EF%BC%89%EF%BC%9A": {
+    "url": "https://docs.anthropic.com/ja/docs/claude-code/terminal-config#option%2Benter%E3%81%AE%E8%A8%AD%E5%AE%9A%EF%BC%88vs-code%E3%80%81iterm2%E3%81%BE%E3%81%9F%E3%81%AFmacos-terminal-app%EF%BC%89%EF%BC%9A",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:55.330Z",
+    "finalUrl": "https://code.claude.com/docs/ja/terminal-config",
+    "title": "Claude Code 用にターミナルを設定する - Claude Code Docs",
+    "description": "Shift+Enter で改行を挿入する、Claude の処理完了時にターミナルベルを鳴らす、tmux を設定する、カラーテーマを合わせる、Claude Code CLI で Vim モードを有効にする方法を説明します。",
+    "siteName": "Claude Code Docs",
+    "image": "https://claude-code.mintlify.site/docs/_mintlify/api/og/v2?division=%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9&title=Claude+Code+%E7%94%A8%E3%81%AB%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B&description=Shift%2BEnter+%E3%81%A7%E6%94%B9%E8%A1%8C%E3%82%92%E6%8C%BF%E5%85%A5%E3%81%99%E3%82%8B%E3%80%81Claude+%E3%81%AE%E5%87%A6%E7%90%86%E5%AE%8C%E4%BA%86%E6%99%82%E3%81%AB%E3%82%BF%E3%83%BC%E3%83%9F%E3%83%8A%E3%83%AB%E3%83%99%E3%83%AB%E3%82%92%E9%B3%B4%E3%82%89%E3%81%99%E3%80%81tmux+%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B%E3%80%81%E3%82%AB%E3%83%A9%E3%83%BC%E3%83%86%E3%83%BC%E3%83%9E%E3%82%92%E5%90%88%E3%82%8F%E3%81%9B%E3%82%8B%E3%80%81Claude+Code+CLI+%E3%81%A7+Vim+%E3%83%A2%E3%83%BC%E3%83%89%E3%82%92%E6%9C%89%E5%8A%B9%E3%81%AB%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95%E3%82%92%E8%AA%AC%E6%98%8E%E3%81%97%E3%81%BE%E3%81%99%E3%80%82&theme=530a8be943feaed760f06a08&signature=194479c914515e29b8060c44d475898e396f9b31471e5109f98eb318c95f07f2"
+  },
+  "https://docs.astro.build/ja/concepts/islands/": {
+    "url": "https://docs.astro.build/ja/concepts/islands/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:19.873Z",
+    "title": "アイランドアーキテクチャ",
+    "description": "Astroのアイランドアーキテクチャがサイトを高速に保つ仕組みを学びます。",
+    "siteName": "Docs",
+    "image": "https://docs.astro.build/open-graph/ja/concepts/islands.webp"
+  },
+  "https://docs.aws.amazon.com/singlesignon/latest/userguide/gs-gwp.html": {
+    "url": "https://docs.aws.amazon.com/singlesignon/latest/userguide/gs-gwp.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:49.380Z",
+    "title": "Configure SAML and SCIM with Google Workspace and IAM Identity Center - AWS IAM Identity Center",
+    "description": "Learn how to set up Google Workspace and IAM Identity Center."
+  },
+  "https://docs.cloud.google.com/sdk/docs/install-sdk?hl=ja": {
+    "url": "https://docs.cloud.google.com/sdk/docs/install-sdk?hl=ja",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:59.209Z",
+    "title": "クイックスタート: Google Cloud CLI をインストールする  |  Google Cloud SDK  |  Google Cloud Documentation",
+    "description": "Google Cloud CLI をインストールして基本的な gcloud CLI コマンドを実行する方法を学習します。",
+    "siteName": "Google Cloud Documentation",
+    "image": "https://docs.cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png?hl=ja"
+  },
+  "https://docs.getunleash.io/topics/feature-flags/feature-flag-best-practices": {
+    "url": "https://docs.getunleash.io/topics/feature-flags/feature-flag-best-practices",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:56.323Z",
+    "finalUrl": "https://docs.getunleash.io/guides/feature-flag-best-practices",
+    "title": "11 best practices for building and scaling feature flag systems",
+    "description": "11 principles for building a feature flag system that scales: reliability, security, performance, and developer experience, from the team behind Unleash.",
+    "siteName": "Unleash Documentation",
+    "image": "https://docs.getunleash.io/api/fern-docs/og?slug=guides%2Ffeature-flag-best-practices"
+  },
+  "https://docs.github.com/ja/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account": {
+    "url": "https://docs.github.com/ja/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:32.466Z",
+    "title": "GitHub アカウントへの GPG キーの追加 - GitHubドキュメント",
+    "description": "新しい (または既存の) GPG キーを使用するように GitHub にアカウントを構成するには、アカウントにキーを追加する必要もあります。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/authentication.png"
+  },
+  "https://docs.github.com/ja/authentication/managing-commit-signature-verification/generating-a-new-gpg-key": {
+    "url": "https://docs.github.com/ja/authentication/managing-commit-signature-verification/generating-a-new-gpg-key",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:32.019Z",
+    "title": "新しい GPG キーを生成する - GitHubドキュメント",
+    "description": "既存の GPG キーがない場合は、新しい GPG キーを生成してコミットおよびタグの署名に使用できます。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/authentication.png"
+  },
+  "https://docs.github.com/ja/copilot": {
+    "url": "https://docs.github.com/ja/copilot",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:56.440Z",
+    "title": "GitHub Copilot ドキュメント - GitHubドキュメント",
+    "description": "GitHub Copilotを使用して生産性を向上させ、コードの作業を支援できます。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/copilot.png"
+  },
+  "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch": {
+    "url": "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:28.883Z",
+    "title": "ブランチの名前を変更する - GitHubドキュメント",
+    "description": "リポジトリにあるブランチの名前を変更できます。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/repositories.png"
+  },
+  "https://docs.gitlab.com/user/application_security/dast/": {
+    "url": "https://docs.gitlab.com/user/application_security/dast/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:38.498Z",
+    "title": "Dynamic application security testing | GitLab Docs",
+    "description": "Automated penetration testing, vulnerability detection, web application scanning, security assessment, and CI/CD integration.",
+    "siteName": "GitLab Docs"
+  },
+  "https://docs.google.com/spreadsheets/d/1RbJqCt7faEqOVgPR4QANrIBOE8vSb36EWKJkwq1u8gk/edit?usp=sharing": {
+    "url": "https://docs.google.com/spreadsheets/d/1RbJqCt7faEqOVgPR4QANrIBOE8vSb36EWKJkwq1u8gk/edit?usp=sharing",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:14.557Z",
+    "title": "稼働表テンプレート",
+    "siteName": "Google Docs",
+    "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyJFGEo-2qpCdty5yp_NAVrqRwzH4k1um-8ZqExktCA146qnjkheJDWYMYmVzXZoPArd_DWOOPJtgqwqpUtFcWx9lHkLXY5W5LICda47Wq0T9_aZclOd=w1200-h630-p"
+  },
+  "https://docs.google.com/spreadsheets/d/1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU": {
+    "url": "https://docs.google.com/spreadsheets/d/1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T03:32:51.999Z",
+    "finalUrl": "https://docs.google.com/spreadsheets/d/1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU/edit",
+    "title": "being-ish technology radar",
+    "siteName": "Google Docs",
+    "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyKe0LzyKvdC2mddGVRvl8Mn21rMui0h_3LmAfEcRdO3SmxNSUBK8aLWgrlaYhfXjNQpHRsY8E6GxcWgqJPdBIlcBCimYZnHCf6gqbzhn1cFSQM2FTg=w1200-h630-p"
+  },
+  "https://docs.pydantic.dev": {
+    "url": "https://docs.pydantic.dev",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:58.703Z",
+    "finalUrl": "https://pydantic.dev/docs/",
+    "title": "Pydantic Docs",
+    "description": "Documentation for the Pydantic stack. Validate data with Pydantic Validation, build production AI agents with Pydantic AI, and monitor LLM calls, agent behavior, and costs with Pydantic Logfire.",
+    "siteName": "Pydantic Docs",
+    "image": "https://pydantic.dev/docs/og/index.png"
+  },
+  "https://dovetail.com/": {
+    "url": "https://dovetail.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:51.431Z",
+    "title": "Dovetail | Customer Context Layer",
+    "description": "Dovetail One is the customer context layer for every team and AI agent. It ingests, organizes, and analyzes customer feedback, then serves cited context.",
+    "siteName": "Dovetail",
+    "image": "https://dovetail.com/media-src/General_-_Social_Meta.png"
+  },
+  "https://en.wikipedia.org/wiki/Ajax_(programming)": {
+    "url": "https://en.wikipedia.org/wiki/Ajax_(programming)",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:17.165Z",
+    "title": "Ajax (programming) - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/JSP_model_2_architecture": {
+    "url": "https://en.wikipedia.org/wiki/JSP_model_2_architecture",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:16.742Z",
+    "title": "JSP model 2 architecture - Wikipedia",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/JSP_Model_2.svg/1280px-JSP_Model_2.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+  },
+  "https://en.wikipedia.org/wiki/Jekyll_(software)": {
+    "url": "https://en.wikipedia.org/wiki/Jekyll_(software)",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:17.933Z",
+    "title": "Jekyll (software) - Wikipedia",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Jekyll_%28software%29_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller": {
+    "url": "https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:16.248Z",
+    "title": "Model–view–controller - Wikipedia",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/1280px-MVC-Process.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+  },
+  "https://en.wikipedia.org/wiki/Pinball": {
+    "url": "https://en.wikipedia.org/wiki/Pinball",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:38.289Z",
+    "title": "Pinball - Wikipedia",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/A_rebuilt_Terminator_2_pinball_machine_by_Wayne_Patrick_Finn_Melbourne_Australia._38.jpg/960px-A_rebuilt_Terminator_2_pinball_machine_by_Wayne_Patrick_Finn_Melbourne_Australia._38.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail"
+  },
+  "https://en.wikipedia.org/wiki/Shadow_IT": {
+    "url": "https://en.wikipedia.org/wiki/Shadow_IT",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:31.416Z",
+    "title": "Shadow IT - Wikipedia"
+  },
+  "https://en.wikipedia.org/wiki/Supply_chain_attack#Ethereum_Smart_Contract_and_NPM_Library_typosquat_attack": {
+    "url": "https://en.wikipedia.org/wiki/Supply_chain_attack#Ethereum_Smart_Contract_and_NPM_Library_typosquat_attack",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:29.726Z",
+    "finalUrl": "https://en.wikipedia.org/wiki/Supply_chain_attack",
+    "title": "Supply chain attack - Wikipedia"
+  },
+  "https://fastify.dev/": {
+    "url": "https://fastify.dev/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:06.859Z",
+    "title": "Fastify — Fast and low overhead web framework, for Node.js",
+    "description": "Fastify is a web framework highly focused on providing the best developer experience with the least overhead and a powerful plugin architecture.",
+    "siteName": "Fastify",
+    "image": "https://fastify.dev/og-image.png"
+  },
+  "https://findy-code.io/events/l0n8Zbc9CD6tR": {
+    "url": "https://findy-code.io/events/l0n8Zbc9CD6tR",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:35.657Z",
+    "title": "コード品質はどうなる？生成AIとの最適な協働とは？ ~コード×AI疑問解消会~",
+    "description": "エンジニア・PdM・SEなど、IT職種のハイクラス転職ならFindy。スカウト・求人検索・専任アドバイザーへの相談から、自分に合う方法を選んで転職活動を進められます。AIによるキャリアや強みの分析で、あなたの経験や志向に合う企業との出会いを支援します。",
+    "siteName": "ハイクラス向けのIT転職サービスFindy – AI分析と人の両面からより良いマッチングへ",
+    "image": "https://storage.findy-code.io/storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6NTcyMzcsInB1ciI6ImJsb2JfaWQifX0=--59f71d332083112160c1e0acb4e82618cf4eceab/Frame%20125.png"
+  },
+  "https://focus.finops.org/": {
+    "url": "https://focus.finops.org/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:02.075Z",
+    "title": "FOCUS™ - FinOps Open Cost & Usage Specification",
+    "description": "An open specification for generating consistent technology billing datasets to reduce complexity for FinOps Practitioners and support data-driven decision-making. Supported by the FinOps Foundation.",
+    "image": "https://focus.finops.org/wp-content/uploads/2025/12/Homepage-Meta-v2.png"
+  },
+  "https://gbiz-id.go.jp/top/": {
+    "url": "https://gbiz-id.go.jp/top/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:16.489Z",
+    "title": "GビズID | Home",
+    "description": "GビズIDは、１つのID・パスワードで様々な法人向け行政サービスにログインできるサービスです。順次、利用できる行政サービスを拡大していきます。"
+  },
+  "https://getdx.com/products/devex360": {
+    "url": "https://getdx.com/products/devex360",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:53.898Z",
+    "finalUrl": "https://getdx.com/",
+    "title": "DX: Developer Intelligence Platform",
+    "description": "Designed by leading researchers, DX helps organizations measure developer productivity, improve with data, and navigate the shift to AI-augmented engineering.",
+    "image": "https://getdx.com/img/shared/ogimage.png"
+  },
+  "https://getsops.io/": {
+    "url": "https://getsops.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:20.893Z",
+    "title": "SOPS: Secrets OPerationS",
+    "description": "Simple And Flexible Tool For Managing Secrets",
+    "siteName": "SOPS: Secrets OPerationS"
+  },
+  "https://getunblocked.com/": {
+    "url": "https://getunblocked.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:18.260Z",
+    "title": "Context for agentic software development | Unblocked",
+    "description": "Unblocked gives AI agents trusted context across code, conversations, issues, docs, and production systems so they can complete work correctly.",
+    "siteName": "Unblocked",
+    "image": "https://getunblocked.com/public/unblocked-preview-thumbnails/unblocked-share-default.jpg"
+  },
+  "https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA-Git-%E3%83%95%E3%83%83%E3%82%AF": {
+    "url": "https://git-scm.com/book/ja/v2/Git-%E3%81%AE%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%9E%E3%82%A4%E3%82%BA-Git-%E3%83%95%E3%83%83%E3%82%AF",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:46.180Z",
+    "title": "Git - Git フック"
+  },
+  "https://github.com/GoogleContainerTools/kaniko": {
+    "url": "https://github.com/GoogleContainerTools/kaniko",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:05.186Z",
+    "title": "GitHub - GoogleContainerTools/kaniko: Build Container Images In Kubernetes",
+    "description": "Build Container Images In Kubernetes. Contribute to GoogleContainerTools/kaniko development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/c68ecd4e676ca2dbabbb982bb35ddf1f712c3c7cad9fff860c1700240bec0751/GoogleContainerTools/kaniko"
+  },
+  "https://github.com/LMCache/LMCache": {
+    "url": "https://github.com/LMCache/LMCache",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:11.881Z",
+    "title": "GitHub - LMCache/LMCache: LMCache: Supercharge Your LLM with the Fastest KV Cache Layer",
+    "description": "LMCache: Supercharge Your LLM with the Fastest KV Cache Layer - LMCache/LMCache",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/4d465507402ff3ab796bda97cc422d8f5964b320374a2857d511e8fa044344e6/LMCache/LMCache"
+  },
+  "https://github.com/MobSF/Mobile-Security-Framework-MobSF": {
+    "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:55.885Z",
+    "title": "GitHub - MobSF/Mobile-Security-Framework-MobSF: Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.",
+    "description": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static a...",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/30102273/ec45ab80-b46b-11e9-9f7f-6db13d2e8507"
+  },
+  "https://github.com/NVIDIA-NeMo/Guardrails": {
+    "url": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:57.519Z",
+    "title": "GitHub - NVIDIA-NeMo/Guardrails: NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+    "description": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications. - NVIDIA-NeMo/Guardrails",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/f46241c01d0d6997b07bb09807cba6fafc84bcd332593c42c00dade9fa2b514a/NVIDIA-NeMo/Guardrails"
+  },
+  "https://github.com/NVIDIA/NeMo-Guardrails": {
+    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:11.358Z",
+    "finalUrl": "https://github.com/NVIDIA-NeMo/Guardrails",
+    "title": "GitHub - NVIDIA-NeMo/Guardrails: NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications.",
+    "description": "NeMo Guardrails is an open-source library for applying programmable safety and security controls to LLM and agentic applications. - NVIDIA-NeMo/Guardrails",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/f46241c01d0d6997b07bb09807cba6fafc84bcd332593c42c00dade9fa2b514a/NVIDIA-NeMo/Guardrails"
+  },
+  "https://github.com/abiosoft/colima": {
+    "url": "https://github.com/abiosoft/colima",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:43.050Z",
+    "title": "GitHub - abiosoft/colima: Container runtimes on macOS (and Linux) with minimal setup",
+    "description": "Container runtimes on macOS (and Linux) with minimal setup - abiosoft/colima",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/403020531/b4f924d8-8ca4-42b9-b9f5-c68b5bf59e19"
+  },
+  "https://github.com/agno-agi/agno": {
+    "url": "https://github.com/agno-agi/agno",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:10.261Z",
+    "title": "GitHub - agno-agi/agno: The proactive agent platform",
+    "description": "The proactive agent platform. Contribute to agno-agi/agno development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/30ba46c754012aaa2ce66a1af88122746a762d2e1597941f60fec059ff796816/agno-agi/agno"
+  },
+  "https://github.com/assistant-ui/assistant-ui": {
+    "url": "https://github.com/assistant-ui/assistant-ui",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:11.022Z",
+    "title": "GitHub - assistant-ui/assistant-ui: Typescript/React Library for AI Chat 💬🚀",
+    "description": "Typescript/React Library for AI Chat 💬🚀. Contribute to assistant-ui/assistant-ui development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/a008a2496e1fbeebb56305558810bf49d095853c8250b903f282a538c0ff77db/assistant-ui/assistant-ui"
+  },
+  "https://github.com/astral-sh/ruff": {
+    "url": "https://github.com/astral-sh/ruff",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:50.841Z",
+    "title": "GitHub - astral-sh/ruff: An extremely fast Python linter and code formatter, written in Rust.",
+    "description": "An extremely fast Python linter and code formatter, written in Rust. - astral-sh/ruff",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/9e4ad21a508dac7fdc3120ea2e1c09af2b33385ff77f8b626e0c840efadec0b3/astral-sh/ruff"
+  },
+  "https://github.com/cdklabs/cdk-nag": {
+    "url": "https://github.com/cdklabs/cdk-nag",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:52.758Z",
+    "title": "GitHub - cdklabs/cdk-nag: Check CDK applications for best practices using a combination of available rule packs",
+    "description": "Check CDK applications for best practices using a combination of available rule packs - cdklabs/cdk-nag",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/393fc85e58059ede3ff8d8574936cde6445a05011744620e4e0ece3bf1e15be6/cdklabs/cdk-nag"
+  },
+  "https://github.com/chanhx/crabviz": {
+    "url": "https://github.com/chanhx/crabviz",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:14.300Z",
+    "title": "GitHub - chanhx/crabviz: Generate interactive call graphs for various languages",
+    "description": "Generate interactive call graphs for various languages - chanhx/crabviz",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/d2c4e8e2e4d2dc80a060ec99ca2a4449e096097e3e71ed872a18a123bacba958/chanhx/crabviz"
+  },
+  "https://github.com/colinhacks/zod/blob/main/packages/zod/src/v4/mini/external.ts": {
+    "url": "https://github.com/colinhacks/zod/blob/main/packages/zod/src/v4/mini/external.ts",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:20.676Z",
+    "title": "zod/packages/zod/src/v4/mini/external.ts at main · colinhacks/zod",
+    "description": "TypeScript-first schema validation with static type inference - colinhacks/zod",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/bc6d19ba40ab295002c837109cfd8fa2e834e7b84995797479af9bfa5bb74c57/colinhacks/zod"
+  },
+  "https://github.com/colinhacks/zod/tree/main/packages/zod/src/v4/classic": {
+    "url": "https://github.com/colinhacks/zod/tree/main/packages/zod/src/v4/classic",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:21.378Z",
+    "title": "zod/packages/zod/src/v4/classic at main · colinhacks/zod",
+    "description": "TypeScript-first schema validation with static type inference - colinhacks/zod",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/bc6d19ba40ab295002c837109cfd8fa2e834e7b84995797479af9bfa5bb74c57/colinhacks/zod"
+  },
+  "https://github.com/e2b-dev/E2B": {
+    "url": "https://github.com/e2b-dev/E2B",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:04.990Z",
+    "title": "GitHub - e2b-dev/E2B: Open-source, secure environment with real-world tools for enterprise-grade agents.",
+    "description": "Open-source, secure environment with real-world tools for enterprise-grade agents. - e2b-dev/E2B",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/609539715/8ee2285e-5f8b-42ff-8347-43338e175a77"
+  },
+  "https://github.com/google-gemini/gemini-cli#-installation": {
+    "url": "https://github.com/google-gemini/gemini-cli#-installation",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:57.702Z",
+    "finalUrl": "https://github.com/google-gemini/gemini-cli",
+    "title": "GitHub - google-gemini/gemini-cli: An open-source AI agent that brings the power of Gemini directly into your terminal.",
+    "description": "An open-source AI agent that brings the power of Gemini directly into your terminal. - google-gemini/gemini-cli",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/968197216/8522a757-5632-4fa4-8d01-fcc121390cb1"
+  },
+  "https://github.com/illuin-tech/colpali": {
+    "url": "https://github.com/illuin-tech/colpali",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:25.049Z",
+    "title": "GitHub - illuin-tech/colpali: The code used to train and run inference with the ColVision models, e.g. ColPali, ColQwen2, and ColSmol.",
+    "description": "The code used to train and run inference with the ColVision models, e.g. ColPali, ColQwen2, and ColSmol. - illuin-tech/colpali",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/ebd8c51e9f3fb22028f59faaeb9feb8a5bbf5badf9a0c7dd9ac363ca35068427/illuin-tech/colpali"
+  },
+  "https://github.com/januswel/test-tag-sample": {
+    "url": "https://github.com/januswel/test-tag-sample",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:47.038Z",
+    "title": "GitHub - januswel/test-tag-sample",
+    "description": "Contribute to januswel/test-tag-sample development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/410fa53c7447f17df66f25ea9a15ad34c9b28c3d4b2f526c154dcb70236c016b/januswel/test-tag-sample"
+  },
+  "https://github.com/langchain-ai/langgraph": {
+    "url": "https://github.com/langchain-ai/langgraph",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:07.683Z",
+    "title": "GitHub - langchain-ai/langgraph: Build resilient agents.",
+    "description": "Build resilient agents. Contribute to langchain-ai/langgraph development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/676672661/720ffe04-4b2e-49f6-9206-81cf743c90d3"
+  },
+  "https://github.com/langfuse/langfuse": {
+    "url": "https://github.com/langfuse/langfuse",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:16.942Z",
+    "title": "GitHub - langfuse/langfuse: 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or...",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/642497346/37008ff8-bc1e-45da-a24a-1cbe381a0c4e"
+  },
+  "https://github.com/microsoft/markitdown": {
+    "url": "https://github.com/microsoft/markitdown",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:44.613Z",
+    "title": "GitHub - microsoft/markitdown: Python tool for converting files and office documents to Markdown.",
+    "description": "Python tool for converting files and office documents to Markdown. - microsoft/markitdown",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/7c56cab27de6d9c30662a19443fe70f1ef81458220ab98795b45b96325e9c0b4/microsoft/markitdown"
+  },
+  "https://github.com/microsoft/presidio": {
+    "url": "https://github.com/microsoft/presidio",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:45.762Z",
+    "finalUrl": "https://github.com/data-privacy-stack/presidio",
+    "title": "GitHub - data-privacy-stack/presidio: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines.",
+    "description": "An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines...",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/d2e0725541d12b5954c4bbaf1c44c60fa3eb4413a59d16fa4bd7b63e0e3c73c2/data-privacy-stack/presidio"
+  },
+  "https://github.com/pgvector/pgvector": {
+    "url": "https://github.com/pgvector/pgvector",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:24.213Z",
+    "title": "GitHub - pgvector/pgvector: Open-source vector similarity search for Postgres",
+    "description": "Open-source vector similarity search for Postgres. Contribute to pgvector/pgvector development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/643b696529daa720104153f3a2080eb276971c72d131056f13424925b2552f48/pgvector/pgvector"
+  },
+  "https://github.com/qdrant/qdrant": {
+    "url": "https://github.com/qdrant/qdrant",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:17.756Z",
+    "title": "GitHub - qdrant/qdrant: Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/ - qdrant/qdrant",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/268163609/56a9ef00-965c-4e2b-968f-a55ce68f6b78"
+  },
+  "https://github.com/rebuy-de/aws-nuke": {
+    "url": "https://github.com/rebuy-de/aws-nuke",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:09.722Z",
+    "title": "GitHub - rebuy-de/aws-nuke: Nuke a whole AWS account and delete all its resources.",
+    "description": "Nuke a whole AWS account and delete all its resources. - rebuy-de/aws-nuke",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/64a4efce80bf5a0101557db9a84879d23c2265a873acd009fa8e538c8f57e7d7/rebuy-de/aws-nuke"
+  },
+  "https://github.com/remotemobprogramming/mob": {
+    "url": "https://github.com/remotemobprogramming/mob",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:54.950Z",
+    "title": "GitHub - remotemobprogramming/mob: Tool for smooth git handover.",
+    "description": "Tool for smooth git handover. Contribute to remotemobprogramming/mob development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/149731937/fea149c3-2346-4bac-ae00-e2ddc3287754"
+  },
+  "https://github.com/sweetpad-dev/sweetpad": {
+    "url": "https://github.com/sweetpad-dev/sweetpad",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:06.436Z",
+    "title": "GitHub - sweetpad-dev/sweetpad: xcodebuild for humans and agents: build, run, debug, and test iOS, macOS, tvOS, watchOS, and visionOS apps from your terminal.",
+    "description": "xcodebuild for humans and agents: build, run, debug, and test iOS, macOS, tvOS, watchOS, and visionOS apps from your terminal. - sweetpad-dev/sweetpad",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/8a14ee83dd643551c4e4b722247af9d9f79fd5844500d1aa5c49542002be13f3/sweetpad-dev/sweetpad"
+  },
+  "https://github.com/tauri-apps/tauri": {
+    "url": "https://github.com/tauri-apps/tauri",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:09.431Z",
+    "title": "GitHub - tauri-apps/tauri: Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
+    "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend. - tauri-apps/tauri",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/196701619/97dffd87-95e5-4b11-873c-ff3fa8c50875"
+  },
+  "https://github.com/tenable/terrascan": {
+    "url": "https://github.com/tenable/terrascan",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:06.736Z",
+    "title": "GitHub - tenable/terrascan: Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure.",
+    "description": "Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure. - tenable/terrascan",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/103084166/55b663b7-8052-4042-9ed9-f4802bd34545"
+  },
+  "https://github.com/terrastruct/d2": {
+    "url": "https://github.com/terrastruct/d2",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:43.725Z",
+    "finalUrl": "https://github.com/d2lang/d2",
+    "title": "GitHub - d2lang/d2: D2 is a modern diagram scripting language that turns text to diagrams.",
+    "description": "D2 is a modern diagram scripting language that turns text to diagrams. - d2lang/d2",
+    "siteName": "GitHub",
+    "image": "https://repository-images.githubusercontent.com/533087958/9449b2c9-1509-476d-8d26-48d8c98380c3"
+  },
+  "https://github.com/thoughtworks/build-your-own-radar": {
+    "url": "https://github.com/thoughtworks/build-your-own-radar",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:25.396Z",
+    "title": "GitHub - thoughtworks/build-your-own-radar: A library that generates an interactive radar, inspired by https://thoughtworks.com/radar/.",
+    "description": "A library that generates an interactive radar, inspired by https://thoughtworks.com/radar/. - thoughtworks/build-your-own-radar",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/7109c43b53dad4f7712db56c199901712a5834f6013efec14f71bea1c912d8a8/thoughtworks/build-your-own-radar"
+  },
+  "https://github.com/upstash/context7": {
+    "url": "https://github.com/upstash/context7",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:00.626Z",
+    "title": "GitHub - upstash/context7: Context7 Platform -- Up-to-date docs for AI agents",
+    "description": "Context7 Platform -- Up-to-date docs for AI agents - upstash/context7",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/5662952d70c1a236d727b7b7f3cf7329ad2d0751bd10778668b92123467f2806/upstash/context7"
+  },
+  "https://github.com/usebruno/bruno": {
+    "url": "https://github.com/usebruno/bruno",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:08.025Z",
+    "title": "GitHub - usebruno/bruno: Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)",
+    "description": "Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia) - usebruno/bruno",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/8f736d7189d3087d14685de780ea31b35f42913b3fc9fd2a09420d20bd8cee49/usebruno/bruno"
+  },
+  "https://github.com/vllm-project/vllm": {
+    "url": "https://github.com/vllm-project/vllm",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:08.604Z",
+    "title": "GitHub - vllm-project/vllm: A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/313739c4b4c5aa14196933bd17354b5ed57314ddf9c2bda04f9adf06b7da939c/vllm-project/vllm"
+  },
+  "https://go.snyk.io/jp.html": {
+    "url": "https://go.snyk.io/jp.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:51.712Z",
+    "title": "【公式】Snyk株式会社のウェブサイトです",
+    "description": "世界最大規模の脆弱性データベースを有する Snyk（スニーク） は、次世代の脆弱性管理ツールを提供しています。圧倒的に早いスキャンスピードと誤検知の低さによるリスク低減、コードからコンテナ・IaC に亘る包括的な管理が可能で、SDLC 全体のセキュリティを向上。経済産業省の 「ソフトウェア管理に向けたSBOM（Software Bill of Materials）の導入に関する手引」でもSBOM に関するツールとして紹介されています。"
+  },
+  "https://i2key.hateblo.jp/entry/2017/05/15/082655": {
+    "url": "https://i2key.hateblo.jp/entry/2017/05/15/082655",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:46.814Z",
+    "title": "フロー効率性とリソース効率性について（QCDのトレードオフなんて本当は無かったんだ） - @i2key のBlog",
+    "description": "最新版 本ポストをXP祭り2017で発表したので、補足を含め要点のみを抽出してリライトしております。 i2key.hateblo.jp 本ポストはプロダクト開発における特定の文脈によるものなのですべてがそうだとは言っていませんのであしからず。バイモーダル戦略でいうところのSoE領域*1であり、学びによる改善サイクルをガンガン回していくようなモデル・フェーズを対象としております。TPSやLEANを現場で実践してる方々には今更なお話かと思いますが、DevOpsやアジャイル、リーンスタートアップを実践していく上で何周かしてまた原点の理解すると深みがますというかようやく、「ちょっとだけリーンわかる」よ…",
+    "siteName": "@i2key のBlog",
+    "image": "https://cdn.image.st-hatena.com/image/scale/1d118d35a1d35c27ec9b3efc222bd1b78f61eb56/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fi2key%2F20170514%2F20170514231222.jpg"
+  },
+  "https://ikesyo.hatenablog.com/entry/2020/12/18/141737": {
+    "url": "https://ikesyo.hatenablog.com/entry/2020/12/18/141737",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:25.315Z",
+    "title": "Reactコンポーネントの定義にFCではなくVFCを使う - いけだや技術ノート",
+    "description": "[RFC] React 18 and types-only breaking changes · Issue #46691 · DefinitelyTyped/DefinitelyTyped [@types/react] add VoidFunctionComponent type which does not accept \"children\" by awmottaz · Pull Request #46643 · DefinitelyTyped/DefinitelyTyped https://react-typescript-cheatsheet.netlify.app/docs/basi…",
+    "siteName": "いけだや技術ノート",
+    "image": "https://ogimage.blog.st-hatena.com/12704346814673854626/26006613666808733/1608268784"
+  },
+  "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%B8%E3%83%B3%E3%82%B0": {
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%B8%E3%83%B3%E3%82%B0",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:28.903Z",
+    "title": "ファジング - Wikipedia"
+  },
+  "https://k9scli.io/": {
+    "url": "https://k9scli.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:20.505Z",
+    "title": "K9s - Manage Your Kubernetes Clusters In Style",
+    "description": "K9s provides a terminal UI to interact with your Kubernetes clusters. The aim of this project is to make it easier to navigate, observe and manage your Kuber..."
+  },
+  "https://karabiner-elements.pqrs.org/": {
+    "url": "https://karabiner-elements.pqrs.org/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:55.843Z",
+    "title": "Karabiner-Elements",
+    "description": "Karabiner-Elements A powerful and stable keyboard customizer for macOS. Download v17.0.0 Toggle Dropdown Download v17.0.0 For macOS 27 Golden Gate For macOS 26…",
+    "siteName": "Karabiner-Elements",
+    "image": "https://karabiner-elements.pqrs.org/images/logo.png"
+  },
+  "https://karpenter.sh/": {
+    "url": "https://karpenter.sh/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:05.771Z",
+    "title": "Karpenter",
+    "description": "Just-in-time Nodes for Any Kubernetes Cluster",
+    "image": "https://karpenter.sh/banner.png"
+  },
+  "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications": {
+    "url": "https://kentcdodds.com/blog/the-testing-trophy-and-testing-classifications",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:48.650Z",
+    "title": "The Testing Trophy and Testing Classifications",
+    "description": "How to interpret the testing trophy for optimal clarity",
+    "image": "https://kentcdodds.com/resources/og-image?tpl=social-preview&params=eyJ0aXRsZSI6IlRoZSBUZXN0aW5nIFRyb3BoeSBhbmQgVGVzdGluZyBDbGFzc2lmaWNhdGlvbnMiLCJwcmVUaXRsZSI6IkNoZWNrIG91dCB0aGlzIGFydGljbGUiLCJ1cmwiOiJrZW50Y2RvZGRzLmNvbS9ibG9nL3RoZS10ZXN0aW5nLXRyb3BoeS1hbmQtdGVzdGluZy1jbGFzc2lmaWNhdGlvbnMiLCJmZWF0dXJlZEltYWdlIjoidW5zcGxhc2gvcGhvdG8tMTUyNzg3MTQ1NDc3Ny0wMzJlYzNmNzVlZGMiLCJmZWF0dXJlZEltYWdlU3R5bGUiOiJwb3J0cmFpdCJ9&v=1&sig=8aa2dd0f57d7a8f840de9b5d6749ad70f830ca0744481ec5a8b10d1368f6f63b"
+  },
+  "https://kray.jp/blog/dont-have-to-use-react-fc-and-react-vfc/": {
+    "url": "https://kray.jp/blog/dont-have-to-use-react-fc-and-react-vfc/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:24.666Z",
+    "finalUrl": "https://kray-blog.docbase.io/posts/3735752",
+    "title": "【検証】React.FCとReact.VFCはべつに使わなくていい説",
+    "description": "こんにちは、クレイの正岡です。  コロナ禍が始まってから小学生時代以来のゲーム生活を送っています。ゲームボーイと呼んでください。  さて、今回は React × Typescript でコードを...",
+    "siteName": "DocBase",
+    "image": "https://image.docbase.io/uploads/4afc4045-4220-4fb1-807a-0db790e3decd-99999x630r.png"
+  },
+  "https://langfuse.com/": {
+    "url": "https://langfuse.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:01.490Z",
+    "title": "Langfuse: Open Source Agent Evals & Observability",
+    "description": "Trace, evaluate, and improve AI agents with one open platform. Use production data to understand behavior, collaborate on fixes, and ship better quality at lower cost and latency.",
+    "image": "https://langfuse.com/api/og?title=Langfuse+%E2%80%93+Open+Source+Agent+Evals+%26+Observability&description=Trace%2C+evaluate%2C+and+improve+AI+agents+with+one+open+platform.+Use+production+data+to+understand+behavior%2C+collaborate+on+fixes%2C+and+ship+better+quality+at+lower+cost+and+latency."
+  },
+  "https://linearb.io/": {
+    "url": "https://linearb.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:12.988Z",
+    "title": "LinearB | Drive productivity with engineering context",
+    "description": "LinearB accelerates every step of the SDLC, with guardrails and scale built in, from an agent cutting the cost of a code change to a board-ready AI ROI report on demand.",
+    "siteName": "LinearB",
+    "image": "https://assets.linearb.io/image/upload/v1794328517/agentic-studio-og-1200x630-logo.png"
+  },
+  "https://maestro.mobile.dev/": {
+    "url": "https://maestro.mobile.dev/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:08.798Z",
+    "finalUrl": "https://docs.maestro.dev/",
+    "title": "Maestro documentation | Maestro Docs",
+    "description": "Overview of Maestro documentation with links to guides, tutorials, and community resources.",
+    "image": "https://docs.maestro.dev/~gitbook/ogimage/IIMjwKjJnXPLCcR9j2tb"
+  },
+  "https://martinfowler.com/articles/agile-threat-modelling.html": {
+    "url": "https://martinfowler.com/articles/agile-threat-modelling.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:31.029Z",
+    "title": "Threat Modeling Guide for Software Teams",
+    "description": "Threat modeling is a risk based approach to cyber security requirements analysis.",
+    "siteName": "martinfowler.com",
+    "image": "https://martinfowler.com/articles/agile-threat-modelling/card.png"
+  },
+  "https://martinfowler.com/articles/continuousIntegration.html": {
+    "url": "https://martinfowler.com/articles/continuousIntegration.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:45.921Z",
+    "title": "Continuous Integration",
+    "description": "Every developer integrates their work into mainline at least every day.",
+    "siteName": "martinfowler.com",
+    "image": "https://martinfowler.com/articles/continuousIntegration/card.png"
+  },
+  "https://martinfowler.com/articles/feature-toggles.html": {
+    "url": "https://martinfowler.com/articles/feature-toggles.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:54.267Z",
+    "title": "Feature Toggles (aka Feature Flags)",
+    "description": "Feature Flags can be categorized into several buckets; manage each appropriately. Smart implementation can help constrain complexity.",
+    "siteName": "martinfowler.com",
+    "image": "https://martinfowler.com/articles/feature-toggles/overview-diagram.png"
+  },
+  "https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864": {
+    "url": "https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "test && commit || revert",
+    "siteName": "Medium",
+    "manual": true
+  },
+  "https://mem0.ai/": {
+    "url": "https://mem0.ai/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:12.594Z",
+    "title": "Mem0: AI Memory Layer for Agents | Persistent User Context",
+    "description": "Mem0 is the memory and context layer for AI agents. It remembers each user across sessions and returns only what the next response needs. Free to start.",
+    "image": "https://framerusercontent.com/assets/SA6k0ySXJfaEAN8wOQGHz3eQI.png"
+  },
+  "https://mermaid.js.org/": {
+    "url": "https://mermaid.js.org/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:49.404Z",
+    "title": "Mermaid",
+    "description": "Text to SVG or ASCII diagrams — in Markdown, browsers, Node.js, web workers, and terminals.",
+    "image": "https://mermaid.js.org/mermaid-logo-horizontal.png"
+  },
+  "https://news.microsoft.com/ja-jp/2023/09/12/230912-copilot-copyright-commitment-ai-legal-concerns/": {
+    "url": "https://news.microsoft.com/ja-jp/2023/09/12/230912-copilot-copyright-commitment-ai-legal-concerns/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:16.072Z",
+    "title": "マイクロソフト、お客様向けの Copilot Copyright Commitment を発表 - News Center Japan",
+    "description": "マイクロソフトの AI 支援 Copilot 機能は、私たちの働き方を変え、お客様をより効率的にし、新たなレベルの創造性を解き放っています。この革新的なツールは、新たな可能性への扉を開く一方で、新たな疑問も投げかけています。",
+    "siteName": "News Center Japan",
+    "image": "https://news.microsoft.com/wp-content/uploads/prod/sites/47/2023/09/2309121.jpg"
+  },
+  "https://next.dndkit.com/react/guides/multiple-sortable-lists": {
+    "url": "https://next.dndkit.com/react/guides/multiple-sortable-lists",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:35.317Z",
+    "finalUrl": "https://dndkit.com/react/guides/multiple-sortable-lists/",
+    "title": "Multiple Sortable Lists - React | dnd kit",
+    "description": "Learn how to build kanban boards, trello-like interfaces, and multi-column layouts with sortable drag and drop across multiple lists.",
+    "siteName": "dnd kit",
+    "image": "https://dndkit.com/og/react/guides/multiple-sortable-lists.png"
+  },
+  "https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins": {
+    "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:23.492Z",
+    "title": "allowedDevOrigins",
+    "description": "Use `allowedDevOrigins` to configure additional origins that can request the dev server.",
+    "image": "https://nextjs.org/api/og?title=allowedDevOrigins&section=next.config.js&sig=c8b607b8df59e19d"
+  },
+  "https://nextjs.org/docs/app/building-your-application/rendering/server-components#streaming": {
+    "url": "https://nextjs.org/docs/app/building-your-application/rendering/server-components#streaming",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:20.348Z",
+    "finalUrl": "https://nextjs.org/docs/app/getting-started/server-and-client-components",
+    "title": "Server and Client Components",
+    "description": "Learn how you can use React Server and Client Components to render parts of your application on the server or the client.",
+    "image": "https://nextjs.org/api/og?title=Server+and+Client+Components&section=Getting+Started&sig=c18b06cf9af56440"
+  },
+  "https://nextjs.org/docs/pages/building-your-application/data-fetching/incremental-static-regeneration": {
+    "url": "https://nextjs.org/docs/pages/building-your-application/data-fetching/incremental-static-regeneration",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:19.329Z",
+    "finalUrl": "https://nextjs.org/docs/pages/guides/incremental-static-regeneration",
+    "title": "How to implement Incremental Static Regeneration (ISR)",
+    "description": "Learn how to create or update static pages at runtime with Incremental Static Regeneration.",
+    "image": "https://nextjs.org/api/og?title=How+to+implement+Incremental+Static+Regeneration+%28ISR%29&section=Guides&sig=58bd422f29dd6a4a"
+  },
+  "https://nextjs.org/learn/dashboard-app/partial-prerendering": {
+    "url": "https://nextjs.org/learn/dashboard-app/partial-prerendering",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:55.489Z",
+    "error": "HTTP 404 ",
+    "manual": true
+  },
+  "https://openfeature.dev/": {
+    "url": "https://openfeature.dev/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:52.933Z",
+    "title": "OpenFeature",
+    "description": "OpenFeature is an open specification that provides a vendor-agnostic, community-driven API for feature flagging that works with your favorite feature flag management tool or in-house solution.",
+    "image": "https://openfeature.dev/img/opengraph.jpg"
+  },
+  "https://orca.security/": {
+    "url": "https://orca.security/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:44.381Z",
+    "title": "Industry-Leading Cloud Security Solution | Orca Security",
+    "description": "Orca Security provides agentless, workload-deep, context-aware cloud infrastructure security and compliance through our comprehensive cloud security solution all in a single platform.",
+    "siteName": "Orca Security",
+    "image": "https://orca.security/wp-content/uploads/2025/01/default-background-dark.png?resize=808,455"
+  },
+  "https://orpc.unnoq.com/": {
+    "url": "https://orpc.unnoq.com/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:49.574Z",
+    "error": "fetch failed: getaddrinfo ENOTFOUND orpc.unnoq.com",
+    "manual": true
+  },
+  "https://playwright.dev/": {
+    "url": "https://playwright.dev/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:59.575Z",
+    "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
+    "description": "Web automation and testing for apps, scripts, and AI agents",
+    "image": "https://repository-images.githubusercontent.com/221981891/8c5c6942-c91f-4df1-825f-4cf474056bd7"
+  },
+  "https://pnpm.io/": {
+    "url": "https://pnpm.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:58.022Z",
+    "title": "Fast, disk space efficient package manager | pnpm",
+    "description": "Fast, disk space efficient package manager",
+    "siteName": "pnpm",
+    "image": "https://pnpm.io/img/ogimage.png"
+  },
+  "https://pop.com/": {
+    "url": "https://pop.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:07.227Z",
+    "title": "Pop — Screen sharing for remote teams",
+    "description": "Work together like you’re in the same room. Supports Mac, Windows, Linux, iOS, Android, Safari, Firefox & Chrome.",
+    "image": "https://pop.com/assets/img/unfurl.png"
+  },
+  "https://qa.tech/": {
+    "url": "https://qa.tech/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:36.836Z",
+    "title": "AI Testing Tool for E2E & Regression – Web, Mobile, API, PRs",
+    "description": "Ship faster and catch bugs before your users do. QA.tech is the AI testing platform that automates your E2E and regression testing in minutes.",
+    "siteName": "QA.tech",
+    "image": "https://qa.tech/og/home.png"
+  },
+  "https://qiita.com/shimpeiws/items/f0bf909079b939b354e3": {
+    "url": "https://qiita.com/shimpeiws/items/f0bf909079b939b354e3",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:18.714Z",
+    "title": "ReactでSSR(サーバサイドレンダリング)している話 - Qiita",
+    "description": "この記事はAkatsuki Advent Calendar 2016の7日目の記事です。 こんにちは、 @shimpeiws です。 アカツキのライブエクスペリエンス事業部で、Webエンジニアをしています。 今日は最近開発しているプロダクト、Wowful(現在β公開中)のア...",
+    "siteName": "Qiita",
+    "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjk2MzclMkZwcm9maWxlLWltYWdlcyUyRjE1NjEyMDYzMDI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTRjOWU4ZmZkYzE3ZGJhN2VkMGEzY2FjNWFlNTY5YTEx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2c1b1f65bdeaa94c3810e330965cb2fa?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UmVhY3QlRTMlODElQTdTU1IlMjglRTMlODIlQjUlRTMlODMlQkMlRTMlODMlOTAlRTMlODIlQjUlRTMlODIlQTQlRTMlODMlODklRTMlODMlQUMlRTMlODMlQjMlRTMlODMlODAlRTMlODMlQUElRTMlODMlQjMlRTMlODIlQjAlMjklRTMlODElOTclRTMlODElQTYlRTMlODElODQlRTMlODIlOEIlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01MzFjZjkxZjE4YmRkYzY3ZGI3M2I0NmVlOGI5ZDFlNA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGltcGVpd3MmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz04ZDczNGJmNTUyOTUzZmJlY2U3YjdmMjkzMDczNjgwZg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=bd506b1b581d5098cb2f1fed25a89173"
+  },
+  "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU%2Fedit%3Fgid%3D0%23gid%3D0": {
+    "url": "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU%2Fedit%3Fgid%3D0%23gid%3D0",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T03:32:49.968Z",
+    "title": "Being-ish technology radar",
+    "siteName": "Thoughtworks",
+    "manual": true
+  },
+  "https://reactnative.dev/blog/2023/06/21/0.72-metro-package-exports-symlinks": {
+    "url": "https://reactnative.dev/blog/2023/06/21/0.72-metro-package-exports-symlinks",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:26.465Z",
+    "title": "React Native 0.72 - Symlink Support, Better Errors, and more · React Native",
+    "description": "Today we’re releasing 0.72!",
+    "image": "https://reactnative.dev/img/logo-share.png"
+  },
+  "https://reactnative.dev/blog/2023/12/06/0.73-debugging-improvements-stable-symlinks": {
+    "url": "https://reactnative.dev/blog/2023/12/06/0.73-debugging-improvements-stable-symlinks",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:27.337Z",
+    "title": "React Native 0.73 - Debugging Improvements, Stable Symlink Support, and more · React Native",
+    "description": "Today we're releasing React Native 0.73! This release adds improvements to debugging with Hermes, stable symlink support, Android 14 support, and new experimental features. We are also deprecating legacy debugging features, and are releasing the next pillar of the New Architecture: Bridgeless Mode!",
+    "image": "https://reactnative.dev/img/logo-share.png"
+  },
+  "https://rspack.dev/": {
+    "url": "https://rspack.dev/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:26.202Z",
+    "finalUrl": "https://rspack.rs/",
+    "title": "Rspack",
+    "description": "Fast Rust-based bundler for the web with a modernized webpack API",
+    "image": "https://assets.rspack.rs/rspack/rspack-og-image.png"
+  },
+  "https://shop.ohmsha.co.jp/shopdetail/000000004967/": {
+    "url": "https://shop.ohmsha.co.jp/shopdetail/000000004967/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:44.400Z",
+    "title": "�ƥ��ȶ�ư��ȯ-Ohmsha",
+    "description": "Kent Beck �������� ��͡���",
+    "siteName": "Ohmsha",
+    "image": "https://makeshop-multi-images.akamaized.net/ohmsha/itemimages/000000004967.gif"
+  },
+  "https://stackoverflow.com/a/9525744": {
+    "url": "https://stackoverflow.com/a/9525744",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Renaming a branch in GitHub",
+    "siteName": "Stack Overflow",
+    "manual": true
+  },
+  "https://support.1password.com/mac-universal-autofill/": {
+    "url": "https://support.1password.com/mac-universal-autofill/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:33.599Z",
+    "title": "Use Universal Autofill in apps and browsers on your Mac | 1Password Support",
+    "description": "Learn how to set up and use Universal Autofill to fill usernames and passwords in your apps and browsers.",
+    "siteName": "1Password",
+    "image": "https://support.1password.com/img/meta-og-image.png"
+  },
+  "https://testcontainers.com/": {
+    "url": "https://testcontainers.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:27.600Z",
+    "title": "Testcontainers",
+    "description": "Testcontainers is an opensource library for providing lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.",
+    "siteName": "Testcontainers",
+    "image": "https://testcontainers.com//images/share-image.png"
+  },
+  "https://trino.io/": {
+    "url": "https://trino.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:40.093Z",
+    "title": "Distributed SQL query engine for big data",
+    "description": "Trino is a high performance, distributed SQL query engine for big data.",
+    "image": "https://trino.io/assets/trino-og.png"
+  },
+  "https://unix.stackexchange.com/questions/407062/gpg-list-keys-command-outputs-uid-unknown-after-importing-private-key-onto": {
+    "url": "https://unix.stackexchange.com/questions/407062/gpg-list-keys-command-outputs-uid-unknown-after-importing-private-key-onto",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "gpg --list-keys command outputs uid [ unknown ] after importing private key into a clean install",
+    "siteName": "Unix & Linux Stack Exchange",
+    "manual": true
+  },
+  "https://vercel.com/changelog/cve-2025-48068": {
+    "url": "https://vercel.com/changelog/cve-2025-48068",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:22.903Z",
+    "title": "CVE-2025-48068 - Vercel",
+    "description": "A low-severity vulnerability in the Next.js dev server has been addressed. It affects versions 13.0.0 through 14.2.29, and 15.0.0 through 15.2.1 when using the App Router and involves Cross-site WebSocket hijacking (CSWSH) to perform the exploit.",
+    "siteName": "Vercel",
+    "image": "https://vercel.com/api/dynamic-og?title=CVE-2025-48068&format=changelog"
+  },
+  "https://vulcan.io/blog/ai-hallucinations-package-risk?nab=0": {
+    "url": "https://vulcan.io/blog/ai-hallucinations-package-risk?nab=0",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:41.838Z",
+    "finalUrl": "https://www.tenable.com/blog/cybersecurity-snapshot-new-guide-details-how-to-use-ai-securely-as-cert-honcho-tells-cisos-to?nab=0",
+    "title": "Cybersecurity Snapshot: New Guide Details How To Use AI Securely, as CERT Honcho Tells CISOs To Sharpen AI Security Skills Pronto",
+    "description": "Cyber agencies from multiple countries published a joint guide on using artificial intelligence safely. Meanwhile, CERT’s director says AI is the top skill for CISOs to have in 2024. Plus, the UK’s NCSC forecasts how AI will supercharge cyberattacks. And a global survey shows cyber pros weighing pros and cons of AI. And much more!",
+    "siteName": "Tenable®",
+    "image": "https://www.tenable.com/sites/default/files/styles/640x360/public/images/articles/New%20Guide%20Details%20How%20To%20Use%20AI%20Securely%2C%20as%20CERT%20Honcho%20Tells%20CISOs%20To%20Sharpen%20AI%20Security%20Skills%20Pronto.jpg?itok=FED-ZdYQ"
+  },
+  "https://www.1password.community/discussions/1password/cmd--backquote-open-quick-access-even-if-shortcut-is-map-to-an-other-key-combina/93062": {
+    "url": "https://www.1password.community/discussions/1password/cmd--backquote-open-quick-access-even-if-shortcut-is-map-to-an-other-key-combina/93062",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:22.284Z",
+    "error": "HTTP 404 ",
+    "manual": true
+  },
+  "https://www.anthropic.com/research/bloom": {
+    "url": "https://www.anthropic.com/research/bloom",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:57.087Z",
+    "title": "Introducing Bloom: Automated behavioral evals",
+    "description": "Bloom is an open-source agentic framework that auto-generates behavioral evaluations, tested across 16 frontier models.",
+    "image": "https://assets.claude.com/5ede2bed8737831a8fcffffd69494e14993e34ea.jpg"
+  },
+  "https://www.augmentcode.com/": {
+    "url": "https://www.augmentcode.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:03.396Z",
+    "title": "Augment Code: Agentic software development at organizational scale",
+    "description": "Your engineers have agents. Your organization doesn't. Cosmos is the platform that closes the gap.",
+    "image": "https://www.augmentcode.com/api/og?title=Augment+Code%3A+Agentic+software+development+at+organizational+scale"
+  },
+  "https://www.cargo-lambda.info/": {
+    "url": "https://www.cargo-lambda.info/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:10.274Z",
+    "title": "Cargo Lambda | Rust functions on AWS Lambda made simple",
+    "description": "Rust functions on AWS Lambda made simple"
+  },
+  "https://www.chromatic.com/": {
+    "url": "https://www.chromatic.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:22.645Z",
+    "title": "Turn agents into UI experts",
+    "description": "Chromatic grounds agents in your components and makes them fix what fails before your team signs off to merge.",
+    "image": "https://www.chromatic.com/marketing/open-graph/og-home-2026-v2.png"
+  },
+  "https://www.chusho.meti.go.jp/keiei/chiiki/nintei.html": {
+    "url": "https://www.chusho.meti.go.jp/keiei/chiiki/nintei.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "産業競争力強化法に基づく認定を受けた市区町村別の創業支援等事業計画の概要",
+    "description": "市区町村が創業支援等事業者と連携して策定する「創業支援等事業計画」の認定状況を、都道府県別にまとめたページ。",
+    "siteName": "中小企業庁",
+    "manual": true
+  },
+  "https://www.codium.ai/": {
+    "url": "https://www.codium.ai/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:12.277Z",
+    "finalUrl": "https://www.qodo.ai/",
+    "title": "Qodo | AI Agents for Code, Review & Workflows",
+    "description": "Qodo is the AI code review platform with high-precision PR review, full codebase context, enforceable rules, and local review inside your coding agents.",
+    "siteName": "Qodo",
+    "image": "https://www.qodo.ai/wp-content/uploads/2025/06/social-share-new.webp"
+  },
+  "https://www.figma.com/ja-jp/community/plugin/1339202278007297015/ai-design-reviewer-detect-ui-ux-accessibility-copy-issues": {
+    "url": "https://www.figma.com/ja-jp/community/plugin/1339202278007297015/ai-design-reviewer-detect-ui-ux-accessibility-copy-issues",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "AI Design Reviewer: UI/UX, Accessibility, Design System Linter + Prototypes",
+    "description": "From Apple's Siri team, onBeacon is your AI design partner. Get expert-level design reviews in minutes, not weeks—powered by behavioral science, GPT-5, and Claude Sonnet/Opus.",
+    "siteName": "Figma",
+    "manual": true
+  },
+  "https://www.getdbt.com/": {
+    "url": "https://www.getdbt.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:48.879Z",
+    "title": "Deliver trusted data with dbt | dbt Labs",
+    "description": "dbt Labs empowers data teams to build reliable, governed data pipelines—accelerating analytics and AI initiatives with speed and confidence.",
+    "siteName": "dbt Labs",
+    "image": "https://www.getdbt.com/img/site-meta/facebook.png"
+  },
+  "https://www.gnupg.org/gph/en/manual/x334.html": {
+    "url": "https://www.gnupg.org/gph/en/manual/x334.html",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:16.346Z",
+    "error": "HTTP 404 Not Found",
+    "manual": true
+  },
+  "https://www.hankoyalohas.com/SHOP/COM-3SET-AKN.html": {
+    "url": "https://www.hankoyalohas.com/SHOP/COM-3SET-AKN.html",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:14.072Z",
+    "error": "fetch failed: UND_ERR_CONNECT_TIMEOUT Connect Timeout Error (attempted address: www.hankoyalohas.com:443, timeout: 10000ms)",
+    "manual": true
+  },
+  "https://www.houjin-bangou.nta.go.jp/": {
+    "url": "https://www.houjin-bangou.nta.go.jp/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:04.520Z",
+    "title": "国税庁法人番号公表サイト",
+    "description": "このサイトでは、法人番号の指定を受けた者の1.商号又は名称、2.本店又は主たる事務所の所在地、3.法人番号（基本３情報）を公表しています。また、「基本３情報ダウンロード」画面より、データをダウンロードすることができます。"
+  },
+  "https://www.informit.com/store/xunit-test-patterns-refactoring-test-code-9780132800051": {
+    "url": "https://www.informit.com/store/xunit-test-patterns-refactoring-test-code-9780132800051",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:01.695Z",
+    "title": "xUnit Test Patterns: Refactoring Test Code | InformIT",
+    "description": "This is the eBook version of the printed book. Automated testing is a cornerstone of agile development. An effective testing strategy will deliver new functionality more aggressively, accelerate user feedback, and improve quality. However, for many developers, creating effective automated tests is a unique and unfamiliar challenge.xUnit Test Patterns is the definitive guide to writing automated tests using xUnit, the most popular unit testing framework in use today."
+  },
+  "https://www.invoice-kohyo.nta.go.jp/": {
+    "url": "https://www.invoice-kohyo.nta.go.jp/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:03.958Z",
+    "title": "国税庁インボイス制度適格請求書発行事業者公表サイト",
+    "description": "このサイトでは、適格請求書発行事業者の登録を受けている事業者の情報を公表しています。"
+  },
+  "https://www.kraftful.com/": {
+    "url": "https://www.kraftful.com/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:26.092Z",
+    "error": "fetch failed: ERR_SSL_TLSV1_ALERT_INTERNAL_ERROR 0013AB0A02000000:error:0A000438:SSL routines:ssl3_read_bytes:tlsv1 alert internal error:../deps/openssl/openssl/ssl/record/rec_layer_s3.c:918:SSL alert number 80\n",
+    "manual": true
+  },
+  "https://www.lambdatest.com/kane-ai": {
+    "url": "https://www.lambdatest.com/kane-ai",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:38.080Z",
+    "finalUrl": "https://www.testmuai.com/kane-ai/",
+    "title": "KaneAI: The End-to-End Testing Agent for Web & Mobile",
+    "description": "KaneAI by TestMu AI is a GenAI-native end-to-end testing agent for autonomous, agentic QA. Author, run, and evolve tests in natural language, no code, on web and mobile.",
+    "siteName": "TestMu AI (Formerly LambdaTest)",
+    "image": "https://assets.testmuai.com/resources/images/meta/kane-ai-og.webp"
+  },
+  "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/": {
+    "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:33.111Z",
+    "title": "The Impact of Generative AI on Critical Thinking: Self-Reported Reductions in Cognitive Effort and Confidence Effects From a Survey of Knowledge Workers - Microsoft Research",
+    "description": "The rise of Generative AI (GenAI) in knowledge workflows raises questions about its impact on critical thinking skills and practices. We survey 319 knowledge workers to investigate 1) when and how they perceive the enaction of critical thinking when using GenAI, and 2) when and why GenAI affects their effort to do so. Participants shared […]",
+    "siteName": "Microsoft Research"
+  },
+  "https://www.nta.go.jp/publication/pamph/shohi/cross/touroku.pdf": {
+    "url": "https://www.nta.go.jp/publication/pamph/shohi/cross/touroku.pdf",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "登録国外事業者名簿",
+    "description": "令和5年9月30日現在",
+    "siteName": "国税庁",
+    "manual": true
+  },
+  "https://www.oreilly.co.jp/books/9784873113890/": {
+    "url": "https://www.oreilly.co.jp/books/9784873113890/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:21.249Z",
+    "title": "ThoughtWorksアンソロジー",
+    "description": "マーティン・ファウラーが所属することでも知られるThoughtWorks社は、アジャイルコミュニティへの貢献で世界に知られています。本書は14人のThoughtWorkerが綴ったエッセイ集です。DSL、プログラミング言語、多言語プログラミング、オブジェクト指向設計、マネージメント、メトリクス、SOA、ドメインアノテーション、ビルド、デプロイ、テストといった、ソフトウェアのライフサイクル全般にわたる広範囲かつ興味深いテーマが目白押しです。ThoughtWorkerの知見に触れることができる一冊です。\n\n翻訳者によるサポートページ\nオージス総研の本\n\n和書（日本語翻訳版）のサンプル\n● 「推薦の言葉」「賞賛の声」「まえがき」のPDF（500KB）",
+    "image": "https://www.oreilly.co.jp/books/images/picture_large978-4-87311-389-0.jpeg"
+  },
+  "https://www.oreilly.com/library/view/continuous-deployment/9781098146719/": {
+    "url": "https://www.oreilly.com/library/view/continuous-deployment/9781098146719/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Continuous Deployment",
+    "description": "Methods of delivering software are constantly evolving in order to increase speed to market without sacrificing reliability and stability.",
+    "siteName": "O'Reilly",
+    "manual": true
+  },
+  "https://www.publickey1.jp/blog/24/post_302.html": {
+    "url": "https://www.publickey1.jp/blog/24/post_302.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:36.323Z",
+    "title": "技術的負債を抱えたレガシーコード。変なメソッド名と入り組んだロジック、リファクタリングするならどちらが先？（後編）",
+    "description": "ソフトウェアの品質をテーマに研究をしている名古屋大学 森崎研究室は、ソフトウェアの技術的負債をなんらかの形で数値化する手法の研究の一環として、コードの読みにくさの原因となる要因などを分析した研究結果を発表するイベントをオンラインで開催しまし...",
+    "image": "https://www.publickey1.jp/2024/legacycode08.png"
+  },
+  "https://www.reddit.com/r/ClaudeAI/comments/1ksy9mo/anybody_have_the_new_claude_code_vscode/": {
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ksy9mo/anybody_have_the_new_claude_code_vscode/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:54.342Z",
+    "title": "Reddit"
+  },
+  "https://www.researchgate.net/publication/235701029_Experiential_Learning_Experience_As_The_Source_Of_Learning_And_Development": {
+    "url": "https://www.researchgate.net/publication/235701029_Experiential_Learning_Experience_As_The_Source_Of_Learning_And_Development",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Experiential Learning: Experience As The Source Of Learning And Development",
+    "description": "David A. Kolb, January 1984, Prentice-Hall",
+    "siteName": "ResearchGate",
+    "manual": true
+  },
+  "https://www.shoeisha.co.jp/book/detail/9784798116839": {
+    "url": "https://www.shoeisha.co.jp/book/detail/9784798116839",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "レガシーコード改善ガイド",
+    "description": "保守開発のためのリファクタリング！",
+    "siteName": "翔泳社の本",
+    "manual": true
+  },
+  "https://www.shoeisha.co.jp/book/detail/9784798169521": {
+    "url": "https://www.shoeisha.co.jp/book/detail/9784798169521",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "This is Lean 「リソース」にとらわれずチームを変える新時代のリーン・マネジメント",
+    "description": "組織・チームを真の効率化へと導くにはどうすればよいか？",
+    "siteName": "翔泳社の本",
+    "manual": true
+  },
+  "https://www.starburst.io/": {
+    "url": "https://www.starburst.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:40.768Z",
+    "title": "Enterprise Intelligence Platform | Starburst",
+    "description": "Starburst is the enterprise intelligence platform connecting governed enterprise data to AI agents and trusted answers, without unnecessary data movement.",
+    "siteName": "Starburst",
+    "image": "https://www.starburst.io/wp-content/uploads/2026/09/brand-starburst-feature-image.png"
+  },
+  "https://www.systeminit.com/": {
+    "url": "https://www.systeminit.com/",
+    "status": "failed",
+    "fetchedAt": "2026-12-29T02:35:33.328Z",
+    "error": "fetch failed: getaddrinfo ENOTFOUND www.systeminit.com",
+    "manual": true
+  },
+  "https://www.tabnine.com/": {
+    "url": "https://www.tabnine.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:59.150Z",
+    "finalUrl": "https://www.tricentis.com/products?utm_source=www.tabnine.com&utm_medium=referral&utm_campaign=redirect",
+    "title": "Ship AI-generated code with confidence",
+    "description": "AI writes code faster than teams can test it. Tricentis deploys a team of specialized AI agents, governed by AI Workspace, to test, validate, and release at AI speed.",
+    "siteName": "Tricentis",
+    "image": "https://be.tricentis.com/media-assets/2026/03/Product_platforms-share-image.webp"
+  },
+  "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/04/tr_technology_radar_vol_28_en.pdf": {
+    "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/04/tr_technology_radar_vol_28_en.pdf",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Technology Radar Volume 28",
+    "description": "An opinionated guide to technology frontiers",
+    "siteName": "Thoughtworks",
+    "manual": true
+  },
+  "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/09/tr_technology_radar_vol_29_en.pdf": {
+    "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2023/09/tr_technology_radar_vol_29_en.pdf",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Technology Radar Volume 29",
+    "description": "An opinionated guide to today’s technology landscape",
+    "siteName": "Thoughtworks",
+    "manual": true
+  },
+  "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2024/04/tr_technology_radar_vol_30_en.pdf": {
+    "url": "https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2024/04/tr_technology_radar_vol_30_en.pdf",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:53:00.000Z",
+    "title": "Technology Radar Volume 30",
+    "description": "An opinionated guide to today’s technology landscape",
+    "siteName": "Thoughtworks",
+    "manual": true
+  },
+  "https://www.thoughtworks.com/insights/e-books/modern-data-engineering-playbook/data-as-a-product": {
+    "url": "https://www.thoughtworks.com/insights/e-books/modern-data-engineering-playbook/data-as-a-product",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:28.137Z",
+    "title": "Shifting mindsets: why you should treat data as a product",
+    "description": "In this chapter of the Thoughtworks Modern Data Engineering Playbook, we explore how to unlock the full potential of data by managing data as a product. Read on.",
+    "siteName": "Thoughtworks",
+    "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/what-we-do/sl_meta_modern_data_engineering_playbook.jpg"
+  },
+  "https://www.thoughtworks.com/radar": {
+    "url": "https://www.thoughtworks.com/radar",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:14.732Z",
+    "title": "Technology Radar | Guide to technology landscape",
+    "description": "The Technology Radar is an opinionated guide to today's technology landscape. Read the latest here.",
+    "siteName": "Thoughtworks",
+    "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/insights/radar/in_meta_tr35.jpg"
+  },
+  "https://www.thoughtworks.com/radar/byor": {
+    "url": "https://www.thoughtworks.com/radar/byor",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:22.278Z",
+    "title": "Build your Own Radar | Thoughtworks",
+    "description": "Learn how to use our radar creation exercise to have a conversation across all organizational levels and review your entire technology portfolio. Find out more.",
+    "siteName": "Thoughtworks",
+    "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/insights/radar/in_meta_tr34_meta.jpg"
+  },
+  "https://www.thoughtworks.com/radar/faq-and-more": {
+    "url": "https://www.thoughtworks.com/radar/faq-and-more",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:05:21.913Z",
+    "finalUrl": "https://www.thoughtworks.com/radar/faq",
+    "title": "FAQs",
+    "description": "FAQs",
+    "siteName": "Thoughtworks",
+    "image": "https://www.thoughtworks.com/content/dam/thoughtworks/images/photography/meta/insights/radar/in_meta_tr35.jpg"
+  },
+  "https://www.usebruno.com/": {
+    "url": "https://www.usebruno.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:19.954Z",
+    "title": "Bruno - The Git-Native API Client",
+    "description": "Bruno is the Git-native API client for REST, GraphQL, gRPC and Websocket. A local and open-source solution to Postman. Fast, developer-first, and no cloud syncing.",
+    "image": "https://www.usebruno.com/og/home.png"
+  },
+  "https://www.utp.or.jp/book/b553616.html": {
+    "url": "https://www.utp.or.jp/book/b553616.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:02:53.913Z",
+    "title": "経営学習論　増補新装版 - 東京大学出版会",
+    "description": "経営学習論　増補新装版詳細をご覧いただけます。",
+    "image": "https://www.utp.or.jp/ogpimage/553616"
+  },
+  "https://www.w3.org/TR/vc-data-model/": {
+    "url": "https://www.w3.org/TR/vc-data-model/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:39.342Z",
+    "title": "Verifiable Credentials Data Model v2.0",
+    "description": "A verifiable credential is a specific way to express a set of claims\nmade by an issuer, such as a driver's license or an education certificate. This\nspecification describes the extensible data model for verifiable credentials,\nhow they can be secured from tampering, and a three-party ecosystem for\nthe exchange of these credentials that is composed of issuers, holders,\nand verifiers. This document also covers a variety of security, privacy,\ninternationalization, and accessibility considerations for ecosystems that\nuse the technologies described in this specification."
+  },
+  "https://www.wiz.io/": {
+    "url": "https://www.wiz.io/",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:45.423Z",
+    "title": "Wiz: AI Cybersecurity for All Your Cloud and AI Applications",
+    "description": "Wiz connects code, cloud, and runtime into one agentic cybersecurity platform. Prevent risk, detect threats, and start secure – across every cloud and AI layer.",
+    "siteName": "wiz.io",
+    "image": "https://www.wiz.io/_next/static/immutable/media/social_share_image.0laakpxcv7kyu.jpg"
+  },
+  "https://zenn.dev/koduki/articles/45f65a5318f019": {
+    "url": "https://zenn.dev/koduki/articles/45f65a5318f019",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:04:00.821Z",
+    "title": "なぜ脱OSSが増えているのか？",
+    "siteName": "Zenn",
+    "image": "https://res.cloudinary.com/zenn/image/upload/s--mFVRu5c6--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2581%25AA%25E3%2581%259C%25E8%2584%25B1OSS%25E3%2581%258C%25E5%25A2%2597%25E3%2581%2588%25E3%2581%25A6%25E3%2581%2584%25E3%2582%258B%25E3%2581%25AE%25E3%2581%258B%25EF%25BC%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:koduki%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzM0NmExZDBlNTQuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+  },
+  "https://zod.dev/packages/mini": {
+    "url": "https://zod.dev/packages/mini",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:19.643Z",
+    "title": "Zod Mini | Zod",
+    "description": "Zod Mini - a tree-shakable Zod",
+    "siteName": "Zod",
+    "image": "https://zod.dev/og.png?title=Zod%20Mini&description=Zod%20Mini%20-%20a%20tree-shakable%20Zod&path=zod.dev%2Fpackages%2Fmini"
+  },
+  "https://zod.dev/packages/mini?id=when-not-to-use-zod-mini": {
+    "url": "https://zod.dev/packages/mini?id=when-not-to-use-zod-mini",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T02:03:21.761Z",
+    "title": "Zod Mini | Zod",
+    "description": "Zod Mini - a tree-shakable Zod",
+    "siteName": "Zod",
+    "image": "https://zod.dev/og.png?title=Zod%20Mini&description=Zod%20Mini%20-%20a%20tree-shakable%20Zod&path=zod.dev%2Fpackages%2Fmini"
+  }
+}
