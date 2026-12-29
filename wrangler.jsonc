@@ -7,8 +7,8 @@
     { "pattern": "being-i.sh/blog", "zone_name": "being-i.sh" },
     { "pattern": "being-i.sh/blog/*", "zone_name": "being-i.sh" }
   ],
-  // 経路を指定すると既定で無効になるので、PR の内容を開けるよう明示する
   "preview_urls": true,
+  "previews": { },
   "assets": {
     "directory": "./public",
     "base_path": "/blog",
