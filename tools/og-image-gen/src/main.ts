@@ -1,5 +1,5 @@
 import { Resvg } from "@resvg/resvg-js";
-import { globSync, mkdirSync, readFileSync, writeFileSync } from "fs";
+import { existsSync, globSync, mkdirSync, readFileSync, statSync, writeFileSync } from "fs";
 import { basename, join, resolve } from "path";
 import satori from "satori";
 import { parse } from "smol-toml";
@@ -17,6 +17,11 @@ const baseDir = resolve(import.meta.dirname, "../../..");
 const contentDir = join(baseDir, "content");
 const outputDir = join(baseDir, "static/og");
 const fontPath = join(import.meta.dirname, "../fonts/NotoSansJP-Bold.ttf");
+const siteConfigPath = join(baseDir, "zola.toml");
+const logoPath = join(baseDir, "static/logo.svg");
+// satori と resvg のバージョンが変わると描画が変わりうる
+const lockfilePath = join(baseDir, "pnpm-lock.yaml");
+const SOURCE_PATHS_OF_EVERY_IMAGE = [siteConfigPath, logoPath, fontPath, lockfilePath, import.meta.filename];
 
 interface Profile {
   name?: string;
@@ -27,14 +32,21 @@ interface SiteConfig {
   extra?: { profiles?: Record<string, Profile> };
 }
 
+interface OgImage {
+  headline: string;
+  byline: string;
+  outputPath: string;
+  sourcePaths: string[];
+}
+
 interface FrontMatter {
   title?: string;
   taxonomies?: { authors?: string[] };
 }
 
 const fontData = readFileSync(fontPath);
-const siteConfig = parse(readFileSync(join(baseDir, "zola.toml"), "utf-8")) as unknown as SiteConfig;
-const logoDataUri = `data:image/svg+xml;base64,${readFileSync(join(baseDir, "static/logo.svg")).toString("base64")}`;
+const siteConfig = parse(readFileSync(siteConfigPath, "utf-8")) as unknown as SiteConfig;
+const logoDataUri = `data:image/svg+xml;base64,${readFileSync(logoPath).toString("base64")}`;
 
 function parseFrontMatter(content: string): FrontMatter | null {
   const match = content.match(/^\+\+\+\s*\n([\s\S]*?)\n\+\+\+/);
@@ -48,6 +60,13 @@ function authorNames(frontMatter: FrontMatter): string[] {
 
 function text(children: string, style: Record<string, unknown>) {
   return { type: "div", props: { style: { display: "flex", fontWeight: FONT_WEIGHT, ...style }, children } };
+}
+
+function isUpToDate(outputPath: string, sourcePaths: string[]): boolean {
+  if (!existsSync(outputPath)) return false;
+  const outputModifiedAt = statSync(outputPath).mtimeMs;
+  // 同じ時刻に入力が変わった場合を取りこぼさないよう、時刻が同じなら作り直す
+  return sourcePaths.every((sourcePath) => statSync(sourcePath).mtimeMs < outputModifiedAt);
 }
 
 async function generateOgImage(headline: string, byline: string, outputPath: string) {
@@ -99,10 +118,15 @@ async function generateOgImage(headline: string, byline: string, outputPath: str
   console.log(`Generated: ${outputPath}`);
 }
 
-async function main() {
-  mkdirSync(outputDir, { recursive: true });
-
-  await generateOgImage(siteConfig.title, "", join(outputDir, `${DEFAULT_IMAGE_NAME}.png`));
+function listOgImages(): OgImage[] {
+  const images: OgImage[] = [
+    {
+      headline: siteConfig.title,
+      byline: "",
+      outputPath: join(outputDir, `${DEFAULT_IMAGE_NAME}.png`),
+      sourcePaths: SOURCE_PATHS_OF_EVERY_IMAGE,
+    },
+  ];
 
   for (const file of globSync(join(contentDir, "**/*.md"))) {
     const slug = basename(file, ".md");
@@ -111,8 +135,27 @@ async function main() {
     const frontMatter = parseFrontMatter(readFileSync(file, "utf-8"));
     if (!frontMatter?.title) continue;
 
-    await generateOgImage(frontMatter.title, authorNames(frontMatter).join(", "), join(outputDir, `${slug}.png`));
+    images.push({
+      headline: frontMatter.title,
+      byline: authorNames(frontMatter).join(", "),
+      outputPath: join(outputDir, `${slug}.png`),
+      sourcePaths: [file, ...SOURCE_PATHS_OF_EVERY_IMAGE],
+    });
   }
+  return images;
+}
+
+async function main() {
+  mkdirSync(outputDir, { recursive: true });
+
+  const images = listOgImages();
+  let generatedCount = 0;
+  for (const image of images) {
+    if (isUpToDate(image.outputPath, image.sourcePaths)) continue;
+    await generateOgImage(image.headline, image.byline, image.outputPath);
+    generatedCount++;
+  }
+  console.log(`Generated ${generatedCount} image(s), ${images.length - generatedCount} up to date`);
 }
 
 main().catch((err) => {
