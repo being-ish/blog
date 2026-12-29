@@ -11,6 +11,7 @@ const TEXT_COLOR = "#18181b";
 const MUTED_TEXT_COLOR = "#52525b";
 const BACKGROUND_COLOR = "#fafafa";
 const DEFAULT_IMAGE_NAME = "default";
+const ZOLA_SECTION_FILE_SLUG = "_index";
 const FONT_WEIGHT = 700;
 
 const baseDir = resolve(import.meta.dirname, "../../..");
@@ -128,18 +129,18 @@ function listOgImages(): OgImage[] {
     },
   ];
 
-  for (const file of globSync(join(contentDir, "**/*.md"))) {
-    const slug = basename(file, ".md");
-    if (slug === "_index") continue;
+  for (const contentPath of globSync(join(contentDir, "**/*.md"))) {
+    const slug = basename(contentPath, ".md");
+    if (slug === ZOLA_SECTION_FILE_SLUG) continue;
 
-    const frontMatter = parseFrontMatter(readFileSync(file, "utf-8"));
+    const frontMatter = parseFrontMatter(readFileSync(contentPath, "utf-8"));
     if (!frontMatter?.title) continue;
 
     images.push({
       headline: frontMatter.title,
       byline: authorNames(frontMatter).join(", "),
       outputPath: join(outputDir, `${slug}.png`),
-      sourcePaths: [file, ...SOURCE_PATHS_OF_EVERY_IMAGE],
+      sourcePaths: [contentPath, ...SOURCE_PATHS_OF_EVERY_IMAGE],
     });
   }
   return images;

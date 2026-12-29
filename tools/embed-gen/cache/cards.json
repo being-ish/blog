@@ -179,13 +179,6 @@
     "title": "Conan — Homepage - Conan 2.0: C and C++ Open Source Package Manager",
     "description": "Conan is an open source, decentralized and multi-platform package manager for C and C++ that allows you to create and share all your native binaries."
   },
-  "https://console.cloud.google.com/apis/library/aiplatform.googleapis.com?project=<PROJECT_ID>": {
-    "url": "https://console.cloud.google.com/apis/library/aiplatform.googleapis.com?project=<PROJECT_ID>",
-    "status": "ok",
-    "fetchedAt": "2026-12-29T02:03:00.186Z",
-    "finalUrl": "https://console.cloud.google.com/apis/library/aiplatform.googleapis.com?project=%3CPROJECT_ID%3E",
-    "title": "Google Cloud console"
-  },
   "https://dev.classmethod.jp/articles/dont-allow-commiting-secrets-by-secretlint/": {
     "url": "https://dev.classmethod.jp/articles/dont-allow-commiting-secrets-by-secretlint/",
     "status": "ok",
