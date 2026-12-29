@@ -85,33 +85,43 @@
   },
   "https://being-i.sh/blog/custom-hooks-as-presenter/": {
     "url": "https://being-i.sh/blog/custom-hooks-as-presenter/",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:34:57.260Z",
-    "error": "HTTP 404 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T05:58:15.577Z",
+    "title": "Custom Hooks as Presenter という考え方",
+    "siteName": "being-ish blog",
+    "image": "https://being-i.sh/blog/og/custom-hooks-as-presenter.png"
   },
   "https://being-i.sh/blog/experiential-learning/": {
     "url": "https://being-i.sh/blog/experiential-learning/",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:34:58.869Z",
-    "error": "HTTP 404 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T05:58:17.134Z",
+    "title": "経験学習プロセスをまとめた論文を読みやすくした",
+    "siteName": "being-ish blog",
+    "image": "https://being-i.sh/blog/og/experiential-learning.png"
   },
   "https://being-i.sh/blog/react-native-in-monorepo/": {
     "url": "https://being-i.sh/blog/react-native-in-monorepo/",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:35:19.313Z",
-    "error": "HTTP 404 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T05:58:19.361Z",
+    "title": "monorepo で React Native without framework を使う",
+    "siteName": "being-ish blog",
+    "image": "https://being-i.sh/blog/og/react-native-in-monorepo.png"
   },
   "https://being-i.sh/blog/shift-left-with-claude-code-hooks/": {
     "url": "https://being-i.sh/blog/shift-left-with-claude-code-hooks/",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:35:44.664Z",
-    "error": "HTTP 404 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T05:58:20.598Z",
+    "title": "Claude Code Hooks を使ってコードレビューや品質向上をシフトレフトする",
+    "siteName": "being-ish blog",
+    "image": "https://being-i.sh/blog/og/shift-left-with-claude-code-hooks.png"
   },
   "https://being-i.sh/blog/signing-git-commits-per-repository/": {
     "url": "https://being-i.sh/blog/signing-git-commits-per-repository/",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:35:14.748Z",
-    "error": "HTTP 404 "
+    "status": "ok",
+    "fetchedAt": "2026-12-29T05:58:18.257Z",
+    "title": "特定のリポジトリーで Git commit 時に署名するための設定",
+    "siteName": "being-ish blog",
+    "image": "https://being-i.sh/blog/og/signing-git-commits-per-repository.png"
   },
   "https://book.impress.co.jp/books/1118101029": {
     "url": "https://book.impress.co.jp/books/1118101029",
