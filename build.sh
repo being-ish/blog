@@ -13,4 +13,11 @@ if [ -n "$CI" ]; then
   mise install --locked
 fi
 
-mise run build
+PRODUCTION_BRANCH="main"
+
+# プレビューの URL はビルド時に決まらないので、ホスト名のない base_url でどのホストでも動くようにする
+if [ -n "$WORKERS_CI_BRANCH" ] && [ "$WORKERS_CI_BRANCH" != "$PRODUCTION_BRANCH" ]; then
+  mise run build --base-url /blog
+else
+  mise run build
+fi

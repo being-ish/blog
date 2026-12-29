@@ -1,8 +1,9 @@
 #!/bin/sh
 #MISE description="埋め込みのキャッシュを取得し、OG 画像を生成し、zola build を実行する"
+#USAGE flag "--base-url <url>" help="zola.toml の base_url の代わりに使う"
 set -e
 
 pnpm install --frozen-lockfile
 pnpm --filter embed-gen run fetch
 pnpm --filter og-image-gen run generate
-zola build
+zola build ${usage_base_url:+--base-url "$usage_base_url"}
