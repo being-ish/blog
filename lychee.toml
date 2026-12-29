@@ -31,7 +31,4 @@ exclude = [
   '^https://www\.hankoyalohas\.com/SHOP/COM-3SET-AKN\.html$',
   '^https://www\.kraftful\.com/$',
   '^https://www\.tabnine\.com/$',
-
-  # 読者がプロジェクトの ID を埋める手順の URL で、検査できない
-  '^https://console\.cloud\.google\.com/apis/library/aiplatform\.googleapis\.com\?project=',
 ]

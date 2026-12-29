@@ -176,7 +176,9 @@ https://docs.cloud.google.com/sdk/docs/install-sdk?hl=ja
 
 Google Cloud プロジェクトの ID を確認し、次を開く。
 
+```
 https://console.cloud.google.com/apis/library/aiplatform.googleapis.com?project=<PROJECT_ID>
+```
 
 ここで Agent Platform API を「有効化」しておく。認証のために必要。
 
