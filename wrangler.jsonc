@@ -1,5 +1,5 @@
 {
-  "name": "being-ish-blog",
+  "name": "blog",
   "compatibility_date": "2026-06-01",
   // 会社サイトの Worker が being-i.sh/* を受けるので、より具体的なパターンで /blog だけを受ける
   // "being-i.sh/blog*" は /blog2 にも一致するため 2 つに分ける
@@ -7,6 +7,8 @@
     { "pattern": "being-i.sh/blog", "zone_name": "being-i.sh" },
     { "pattern": "being-i.sh/blog/*", "zone_name": "being-i.sh" }
   ],
+  // 経路を指定すると既定で無効になるので、PR の内容を開けるよう明示する
+  "preview_urls": true,
   "assets": {
     "directory": "./public",
     "base_path": "/blog",
