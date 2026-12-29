@@ -321,11 +321,14 @@
     "siteName": "Google Docs",
     "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyJFGEo-2qpCdty5yp_NAVrqRwzH4k1um-8ZqExktCA146qnjkheJDWYMYmVzXZoPArd_DWOOPJtgqwqpUtFcWx9lHkLXY5W5LICda47Wq0T9_aZclOd=w1200-h630-p"
   },
-  "https://docs.google.com/spreadsheets/d/1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY": {
-    "url": "https://docs.google.com/spreadsheets/d/1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY",
-    "status": "failed",
-    "fetchedAt": "2026-12-29T02:35:57.847Z",
-    "error": "HTTP 410 "
+  "https://docs.google.com/spreadsheets/d/1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU": {
+    "url": "https://docs.google.com/spreadsheets/d/1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU",
+    "status": "ok",
+    "fetchedAt": "2026-12-29T03:32:51.999Z",
+    "finalUrl": "https://docs.google.com/spreadsheets/d/1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU/edit",
+    "title": "being-ish technology radar",
+    "siteName": "Google Docs",
+    "image": "https://lh7-us.googleusercontent.com/docs/AHkbwyKe0LzyKvdC2mddGVRvl8Mn21rMui0h_3LmAfEcRdO3SmxNSUBK8aLWgrlaYhfXjNQpHRsY8E6GxcWgqJPdBIlcBCimYZnHCf6gqbzhn1cFSQM2FTg=w1200-h630-p"
   },
   "https://docs.pydantic.dev": {
     "url": "https://docs.pydantic.dev",
@@ -1028,10 +1031,13 @@
     "siteName": "Qiita",
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjk2MzclMkZwcm9maWxlLWltYWdlcyUyRjE1NjEyMDYzMDI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTRjOWU4ZmZkYzE3ZGJhN2VkMGEzY2FjNWFlNTY5YTEx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2c1b1f65bdeaa94c3810e330965cb2fa?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UmVhY3QlRTMlODElQTdTU1IlMjglRTMlODIlQjUlRTMlODMlQkMlRTMlODMlOTAlRTMlODIlQjUlRTMlODIlQTQlRTMlODMlODklRTMlODMlQUMlRTMlODMlQjMlRTMlODMlODAlRTMlODMlQUElRTMlODMlQjMlRTMlODIlQjAlMjklRTMlODElOTclRTMlODElQTYlRTMlODElODQlRTMlODIlOEIlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01MzFjZjkxZjE4YmRkYzY3ZGI3M2I0NmVlOGI5ZDFlNA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGltcGVpd3MmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz04ZDczNGJmNTUyOTUzZmJlY2U3YjdmMjkzMDczNjgwZg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=bd506b1b581d5098cb2f1fed25a89173"
   },
-  "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY": {
-    "url": "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY",
+  "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU%2Fedit%3Fgid%3D0%23gid%3D0": {
+    "url": "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU%2Fedit%3Fgid%3D0%23gid%3D0",
     "status": "ok",
-    "fetchedAt": "2026-12-29T02:05:22.836Z"
+    "fetchedAt": "2026-12-29T03:32:49.968Z",
+    "title": "Being-ish technology radar",
+    "siteName": "Thoughtworks",
+    "manual": true
   },
   "https://reactnative.dev/blog/2023/06/21/0.72-metro-package-exports-symlinks": {
     "url": "https://reactnative.dev/blog/2023/06/21/0.72-metro-package-exports-symlinks",

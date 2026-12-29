@@ -87,11 +87,11 @@ https://www.thoughtworks.com/radar/byor
 
 Google Spread で所定のカラムとデータを作成すると、それを元に生成してくれる。試しに作ってみた。
 
-https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY
+https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU%2Fedit%3Fgid%3D0%23gid%3D0
 
-サンプルとして提供されている Google Spread は使いづらいため、テンプレートも作成してみた。コピーして使うと良い。
+これのデータは次。
 
-https://docs.google.com/spreadsheets/d/1V4cD0enRtnKwuQs_VNXT1ymONuVB5vaCym3nI4CUoKY
+https://docs.google.com/spreadsheets/d/1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU
 
 このツールはオープンソースとして提供されており、改造したり自前でホストすることが可能。
 
