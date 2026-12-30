@@ -15,6 +15,15 @@
     "description": "AGENTS.md is a simple, open format for guiding coding agents. Think of it as a README for agents.",
     "image": "https://agents.md/og.png"
   },
+  "https://agentskills.io/specification": {
+    "url": "https://agentskills.io/specification",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:45.124Z",
+    "title": "Specification - Agent Skills",
+    "description": "The complete format specification for Agent Skills.",
+    "siteName": "Agent Skills",
+    "image": "https://agent-skills.mintlify.site/_mintlify/api/og/v2?division=Documentation&title=Specification&description=The+complete+format+specification+for+Agent+Skills.&theme=418e5077c032d93534cb15c0&signature=2ed96ff2f3879977873f3107aa04ada1af0af34d3300cd211cd032306ee859fe"
+  },
   "https://app.e-oss.myna.go.jp/Application/ecOssTop/": {
     "url": "https://app.e-oss.myna.go.jp/Application/ecOssTop/",
     "status": "failed",
@@ -63,6 +72,42 @@
     "fetchedAt": "2026-12-29T02:05:13.060Z",
     "title": "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
     "description": "Large Language Models (LLMs) have demonstrated remarkable prowess in generating contextually coherent responses, yet their fixed context windows pose fundamental challenges for maintaining consistency over prolonged multi-session dialogues. We introduce Mem0, a scalable memory-centric architecture that addresses this issue by dynamically extracting, consolidating, and retrieving salient information from ongoing conversations. Building on this foundation, we further propose an enhanced variant that leverages graph-based memory representations to capture complex relational structures among conversational elements. Through comprehensive evaluations on LOCOMO benchmark, we systematically compare our approaches against six baseline categories: (i) established memory-augmented systems, (ii) retrieval-augmented generation (RAG) with varying chunk sizes and k-values, (iii) a full-context approach that processes the entire conversation history, (iv) an open-source memory solution, (v) a proprietary model system, and (vi) a dedicated memory management platform. Empirical results show that our methods consistently outperform all existing memory systems across four question categories: single-hop, temporal, multi-hop, and open-domain. Notably, Mem0 achieves 26% relative improvements in the LLM-as-a-Judge metric over OpenAI, while Mem0 with graph memory achieves around 2% higher overall score than the base configuration. Beyond accuracy gains, we also markedly reduce computational overhead compared to full-context method. In particular, Mem0 attains a 91% lower p95 latency and saves more than 90% token cost, offering a compelling balance between advanced reasoning capabilities and practical deployment constraints. Our findings highlight critical role of structured, persistent memory mechanisms for long-term conversational coherence, paving the way for more reliable and efficient LLM-driven AI agents.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://arxiv.org/abs/2510.03178": {
+    "url": "https://arxiv.org/abs/2510.03178",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:42.882Z",
+    "title": "When Names Disappear: Revealing What LLMs Actually Understand About Code",
+    "description": "Large Language Models (LLMs) achieve strong results on code tasks, but how they derive program meaning remains unclear. We argue that code communicates through two channels: structural semantics, which define formal behavior, and human-interpretable naming, which conveys intent. Removing the naming channel severely degrades intent-level tasks such as summarization, where models regress to line-by-line descriptions. Surprisingly, we also observe consistent reductions on execution tasks that should depend only on structure, revealing that current benchmarks reward memorization of naming patterns rather than genuine semantic reasoning. To disentangle these effects, we introduce a suite of semantics-preserving obfuscations and show that they expose identifier leakage across both summarization and execution. Building on these insights, we release ClassEval-Obf, an obfuscation-enhanced benchmark that systematically suppresses naming cues while preserving behavior. Our results demonstrate that ClassEval-Obf reduces inflated performance gaps, weakens memorization shortcuts, and provides a more reliable basis for assessing LLMs' code understanding and generalization.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://arxiv.org/abs/2601.07190": {
+    "url": "https://arxiv.org/abs/2601.07190",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:45.479Z",
+    "title": "Active Context Compression: Autonomous Memory Management in LLM Agents",
+    "description": "Large Language Model (LLM) agents struggle with long-horizon software engineering tasks due to \"Context Bloat.\" As interaction history grows, computational costs explode, latency increases, and reasoning capabilities degrade due to distraction by irrelevant past errors. Existing solutions often rely on passive, external summarization mechanisms that the agent cannot control. This paper proposes Focus, an agent-centric architecture inspired by the biological exploration strategies of Physarum polycephalum (slime mold). The Focus Agent autonomously decides when to consolidate key learnings into a persistent \"Knowledge\" block and actively withdraws (prunes) the raw interaction history. Using an optimized scaffold matching industry best practices (persistent bash + string-replacement editor), we evaluated Focus on N=5 context-intensive instances from SWE-bench Lite using Claude Haiku 4.5. With aggressive prompting that encourages frequent compression, Focus achieves 22.7% token reduction (14.9M -> 11.5M tokens) while maintaining identical accuracy (3/5 = 60% for both agents). Focus performed 6.0 autonomous compressions per task on average, with token savings up to 57% on individual instances. We demonstrate that capable models can autonomously self-regulate their context when given appropriate tools and prompting, opening pathways for cost-aware agentic systems without sacrificing task performance.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://arxiv.org/abs/2602.11988": {
+    "url": "https://arxiv.org/abs/2602.11988",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:48.040Z",
+    "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+    "description": "A widespread practice in software development is to tailor coding agents to repositories using context files, such as AGENTS.md. Although this practice is strongly encouraged by agent developers, there is currently no rigorous investigation into whether such context files are actually effective for real-world tasks. In this work, we study this question and evaluate coding agents' task completion performance in two complementary settings: established SWE-bench tasks from popular repositories, with LLM-generated context files, and a novel collection of issues from repositories containing developer-committed context files. Surprisingly, we find that providing context files does not generally improve task success rates, while increasing inference cost by over 20% on average. This observation holds across different LLMs, coding agents, and for both LLM-generated and developer-committed context files. Specifically, we find that while instructions in the context files are well followed by coding agents, repository overviews, although popular and recommended by model providers, are not helpful. We conclude that while context files are useful for specifying non-standard coding practices, any attempts to improve performance should be rigorously evaluated before deployment.",
+    "siteName": "arXiv.org",
+    "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+  },
+  "https://arxiv.org/abs/2603.22106": {
+    "url": "https://arxiv.org/abs/2603.22106",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:43.248Z",
+    "title": "From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI",
+    "description": "Generative AI is accelerating software development, but may quietly shift where the most significant risks lie. As AI generates code faster than teams can understand it, two under appreciated forms of debt accumulate: cognitive debt, the erosion of shared understanding across a team, and intent debt, the absence of externalized rationale that developers and AI agents need to work safely with code. This article proposes a Triple Debt Model for reasoning about software health, built around three interacting debt types: technical debt in code, cognitive debt in people, and intent debt in externalized knowledge. Cognitive debt is a team-level, project-level property reflecting the erosion of shared understanding across a software system over time, leading to increasingly inadequate shared mental models for reasoning about and safely changing the system. Intent debt refers to the absence or erosion of explicit rationale, goals, and constraints that guide how humans and agents evolve the system. We discuss how generative AI changes the relative importance of these debt types, how each can be diagnosed and mitigated, and surface points of debate for practitioners.",
     "siteName": "arXiv.org",
     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
   },
@@ -123,6 +168,14 @@
     "siteName": "being-ish blog",
     "image": "https://being-i.sh/blog/og/signing-git-commits-per-repository.png"
   },
+  "https://bitol-io.github.io/open-data-contract-standard/latest/": {
+    "url": "https://bitol-io.github.io/open-data-contract-standard/latest/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:13:05.399Z",
+    "title": "Definition: Open Data Contract Standard (ODCS) - Open Data Contract Standard",
+    "description": "Details of the Open Data Contract Standard (ODCS). Includes fundamentals, datasets, schemas, data quality, pricing, stakeholders, roles, service-level agreements and other properties.",
+    "image": "https://bitol-io.github.io/open-data-contract-standard/v3.2.0/assets/images/social/index.png"
+  },
   "https://book.impress.co.jp/books/1118101029": {
     "url": "https://book.impress.co.jp/books/1118101029",
     "status": "ok",
@@ -171,6 +224,14 @@
     "description": "Manage any agent, locally or in the cloud, from one command center. Plan, review, and ship with a team of agents.",
     "siteName": "Devin",
     "image": "https://devin.ai/assets/images/desktop/og-desktop.png"
+  },
+  "https://codescene.com/": {
+    "url": "https://codescene.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:54.011Z",
+    "title": "Scale AI Coding Safely and Mitigate Technical Debt | CodeScene",
+    "description": "Scale AI coding safely without sacrificing quality and amplifying technical debt. Translate Code Health improvements into business impact.",
+    "image": "https://codescene.com/hubfs/Featured%20image%20-%20Product.png"
   },
   "https://conan.io/": {
     "url": "https://conan.io/",
@@ -464,6 +525,15 @@
     "fetchedAt": "2026-12-29T02:04:46.180Z",
     "title": "Git - Git フック"
   },
+  "https://github.com/BerriAI/litellm": {
+    "url": "https://github.com/BerriAI/litellm",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:54.842Z",
+    "title": "GitHub - BerriAI/litellm: The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthr...",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/088c99b7a65b8f4f54621f6e4d21b8fc0819ba653577591cecd03384d966866e/BerriAI/litellm"
+  },
   "https://github.com/GoogleContainerTools/kaniko": {
     "url": "https://github.com/GoogleContainerTools/kaniko",
     "status": "ok",
@@ -546,6 +616,15 @@
     "siteName": "GitHub",
     "image": "https://opengraph.githubassets.com/9e4ad21a508dac7fdc3120ea2e1c09af2b33385ff77f8b626e0c840efadec0b3/astral-sh/ruff"
   },
+  "https://github.com/being-ish/agent-skills/tree/main/plugins/suggestion-box": {
+    "url": "https://github.com/being-ish/agent-skills/tree/main/plugins/suggestion-box",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:58.809Z",
+    "title": "agent-skills/plugins/suggestion-box at main · being-ish/agent-skills",
+    "description": "Contribute to being-ish/agent-skills development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/f144cfb25d8862d36b02f1e7469d713aa638b7c0ae9ce64adaf0f1f9b0c9ee80/being-ish/agent-skills"
+  },
   "https://github.com/cdklabs/cdk-nag": {
     "url": "https://github.com/cdklabs/cdk-nag",
     "status": "ok",
@@ -590,6 +669,15 @@
     "description": "Open-source, secure environment with real-world tools for enterprise-grade agents. - e2b-dev/E2B",
     "siteName": "GitHub",
     "image": "https://repository-images.githubusercontent.com/609539715/8ee2285e-5f8b-42ff-8347-43338e175a77"
+  },
+  "https://github.com/gastownhall/beads": {
+    "url": "https://github.com/gastownhall/beads",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:13:04.645Z",
+    "title": "GitHub - gastownhall/beads: Beads - A memory upgrade for your coding agent",
+    "description": "Beads - A memory upgrade for your coding agent. Contribute to gastownhall/beads development by creating an account on GitHub.",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/53f5c3026a0455735d2cb5efe2aa262bbd48c204d56d0bf8b161b3cef72afaf0/gastownhall/beads"
   },
   "https://github.com/google-gemini/gemini-cli#-installation": {
     "url": "https://github.com/google-gemini/gemini-cli#-installation",
@@ -692,6 +780,15 @@
     "siteName": "GitHub",
     "image": "https://repository-images.githubusercontent.com/149731937/fea149c3-2346-4bac-ae00-e2ddc3287754"
   },
+  "https://github.com/snyk/agent-scan": {
+    "url": "https://github.com/snyk/agent-scan",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:53.092Z",
+    "title": "GitHub - snyk/agent-scan: Security scanner for AI agents, MCP servers and agent skills.",
+    "description": "Security scanner for AI agents, MCP servers and agent skills. - snyk/agent-scan",
+    "siteName": "GitHub",
+    "image": "https://opengraph.githubassets.com/663f3b6d45641f228d7cd16ff742257a8048a97e4a8835c31f217a9e9e199f0f/snyk/agent-scan"
+  },
   "https://github.com/sweetpad-dev/sweetpad": {
     "url": "https://github.com/sweetpad-dev/sweetpad",
     "status": "ok",
@@ -764,6 +861,15 @@
     "description": "A high-throughput and memory-efficient inference and serving engine for LLMs - vllm-project/vllm",
     "siteName": "GitHub",
     "image": "https://opengraph.githubassets.com/313739c4b4c5aa14196933bd17354b5ed57314ddf9c2bda04f9adf06b7da939c/vllm-project/vllm"
+  },
+  "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/": {
+    "url": "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:57.291Z",
+    "title": "Quantum Threat Timeline Report 2025 - Global Risk Institute",
+    "description": "Experts in quantum computing forecast when quantum computers will be a threat to cybersecurity.",
+    "siteName": "Global Risk Institute",
+    "image": "https://globalriskinstitute.org/wp-content/uploads/2026/02/quantum_key_with_qubit.jpg"
   },
   "https://go.snyk.io/jp.html": {
     "url": "https://go.snyk.io/jp.html",
@@ -846,6 +952,15 @@
     "description": "Trace, evaluate, and improve AI agents with one open platform. Use production data to understand behavior, collaborate on fixes, and ship better quality at lower cost and latency.",
     "image": "https://langfuse.com/api/og?title=Langfuse+%E2%80%93+Open+Source+Agent+Evals+%26+Observability&description=Trace%2C+evaluate%2C+and+improve+AI+agents+with+one+open+platform.+Use+production+data+to+understand+behavior%2C+collaborate+on+fixes%2C+and+ship+better+quality+at+lower+cost+and+latency."
   },
+  "https://learn.chatgpt.com/ja-JP/docs": {
+    "url": "https://learn.chatgpt.com/ja-JP/docs",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:13:02.744Z",
+    "title": "ChatGPT | ChatGPT Learn",
+    "description": "難易度の高い仕事やソフトウェア開発に ChatGPT を活用できます。",
+    "siteName": "ChatGPT Learn",
+    "image": "https://learn.chatgpt.com/og/ja-JP/docs.png"
+  },
   "https://linearb.io/": {
     "url": "https://linearb.io/",
     "status": "ok",
@@ -882,6 +997,15 @@
     "siteName": "martinfowler.com",
     "image": "https://martinfowler.com/articles/continuousIntegration/card.png"
   },
+  "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html": {
+    "url": "https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:49.502Z",
+    "title": "Understanding Spec-Driven-Development: Kiro, spec-kit, and Tessl",
+    "description": "Notes from my colleagues on AI-assisted software delivery",
+    "siteName": "martinfowler.com",
+    "image": "https://martinfowler.com/articles/exploring-gen-ai/donkey-card.png"
+  },
   "https://martinfowler.com/articles/feature-toggles.html": {
     "url": "https://martinfowler.com/articles/feature-toggles.html",
     "status": "ok",
@@ -890,6 +1014,14 @@
     "description": "Feature Flags can be categorized into several buckets; manage each appropriately. Smart implementation can help constrain complexity.",
     "siteName": "martinfowler.com",
     "image": "https://martinfowler.com/articles/feature-toggles/overview-diagram.png"
+  },
+  "https://martinfowler.com/articles/reduce-friction-ai/feedback-flywheel.html": {
+    "url": "https://martinfowler.com/articles/reduce-friction-ai/feedback-flywheel.html",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:50.842Z",
+    "title": "Feedback Flywheel",
+    "siteName": "martinfowler.com",
+    "image": "https://martinfowler.com/logo-sq.png"
   },
   "https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864": {
     "url": "https://medium.com/@kentbeck_7670/test-commit-revert-870bbd756864",
@@ -915,6 +1047,15 @@
     "description": "Text to SVG or ASCII diagrams — in Markdown, browsers, Node.js, web workers, and terminals.",
     "image": "https://mermaid.js.org/mermaid-logo-horizontal.png"
   },
+  "https://mise.jdx.dev/": {
+    "url": "https://mise.jdx.dev/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:13:00.477Z",
+    "title": "Dev tools, env vars, and tasks in one CLI | mise-en-place",
+    "description": "Install a project's tools, set its environment variables, and run its tasks from one mise.toml that works in your shell, editor, and CI.",
+    "siteName": "mise-en-place",
+    "image": "https://mise.jdx.dev/social/18d64ec36ba0a6df.png"
+  },
   "https://news.microsoft.com/ja-jp/2023/09/12/230912-copilot-copyright-commitment-ai-legal-concerns/": {
     "url": "https://news.microsoft.com/ja-jp/2023/09/12/230912-copilot-copyright-commitment-ai-legal-concerns/",
     "status": "ok",
@@ -923,6 +1064,15 @@
     "description": "マイクロソフトの AI 支援 Copilot 機能は、私たちの働き方を変え、お客様をより効率的にし、新たなレベルの創造性を解き放っています。この革新的なツールは、新たな可能性への扉を開く一方で、新たな疑問も投げかけています。",
     "siteName": "News Center Japan",
     "image": "https://news.microsoft.com/wp-content/uploads/prod/sites/47/2023/09/2309121.jpg"
+  },
+  "https://news.yahoo.co.jp/articles/1643f26a3944aa20c151040410a3122157cb66c7": {
+    "url": "https://news.yahoo.co.jp/articles/1643f26a3944aa20c151040410a3122157cb66c7",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:47.683Z",
+    "title": "LINEヤフーが「Yahoo! JAPAN ID」のログイン方法を「パスキー」に一本化、安全性と利便性を向上（Web担当者Forum） - Yahoo!ニュース",
+    "description": "LINEヤフーは、同社が展開する「Yahoo! JAPAN」の各種サービスを利用するためのID「Yahoo! JAPAN ID」のログイン方法を「パスキー」に一本化する、と4月14日発表した。安全性",
+    "siteName": "Yahoo!ニュース",
+    "image": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20260415-00000008-webtan-000-2-view.jpg?exp=10800"
   },
   "https://next.dndkit.com/react/guides/multiple-sortable-lists": {
     "url": "https://next.dndkit.com/react/guides/multiple-sortable-lists",
@@ -967,6 +1117,15 @@
     "error": "HTTP 404 ",
     "manual": true
   },
+  "https://opencode.ai/": {
+    "url": "https://opencode.ai/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:13:03.271Z",
+    "title": "OpenCode | The open source coding agent for any model",
+    "description": "OpenCode is the open source coding agent that works where you do. Connect AI models from 200+ providers, including Claude, GPT and Gemini, or start free.",
+    "siteName": "OpenCode",
+    "image": "https://opencode.ai/files/site/og/home-98637499f6.png"
+  },
   "https://openfeature.dev/": {
     "url": "https://openfeature.dev/",
     "status": "ok",
@@ -990,6 +1149,14 @@
     "fetchedAt": "2026-12-29T02:35:49.574Z",
     "error": "fetch failed: getaddrinfo ENOTFOUND orpc.unnoq.com",
     "manual": true
+  },
+  "https://platform.claude.com/docs/en/build-with-claude/prompt-caching": {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:46.649Z",
+    "title": "Prompt caching",
+    "description": "Cache prompt prefixes with cache_control to cut costs and latency, using automatic caching or explicit breakpoints with 5-minute or 1-hour TTLs.",
+    "siteName": "Claude Platform Docs"
   },
   "https://playwright.dev/": {
     "url": "https://playwright.dev/",
@@ -1034,6 +1201,14 @@
     "siteName": "Qiita",
     "image": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGMjk2MzclMkZwcm9maWxlLWltYWdlcyUyRjE1NjEyMDYzMDI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTRjOWU4ZmZkYzE3ZGJhN2VkMGEzY2FjNWFlNTY5YTEx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D2c1b1f65bdeaa94c3810e330965cb2fa?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9UmVhY3QlRTMlODElQTdTU1IlMjglRTMlODIlQjUlRTMlODMlQkMlRTMlODMlOTAlRTMlODIlQjUlRTMlODIlQTQlRTMlODMlODklRTMlODMlQUMlRTMlODMlQjMlRTMlODMlODAlRTMlODMlQUElRTMlODMlQjMlRTMlODIlQjAlMjklRTMlODElOTclRTMlODElQTYlRTMlODElODQlRTMlODIlOEIlRTglQTklQjEmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz01MzFjZjkxZjE4YmRkYzY3ZGI3M2I0NmVlOGI5ZDFlNA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGltcGVpd3MmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz04ZDczNGJmNTUyOTUzZmJlY2U3YjdmMjkzMDczNjgwZg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=bd506b1b581d5098cb2f1fed25a89173"
   },
+  "https://quint.sh/": {
+    "url": "https://quint.sh/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:13:07.066Z",
+    "title": "Quint: stay in command by understanding what matters",
+    "description": "Quint is your structured way to adopt formal methods, helping you validate what matters most and deepen your understanding of your software with every check.",
+    "image": "https://quint.sh/og.jpg"
+  },
   "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU%2Fedit%3Fgid%3D0%23gid%3D0": {
     "url": "https://radar.thoughtworks.com/?documentId=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1w08wUrSJfeiGFZts6D6nNiZ2cgxp_xOWbPHTCCn_3eU%2Fedit%3Fgid%3D0%23gid%3D0",
     "status": "ok",
@@ -1075,6 +1250,15 @@
     "description": "Kent Beck �������� ��͡���",
     "siteName": "Ohmsha",
     "image": "https://makeshop-multi-images.akamaized.net/ohmsha/itemimages/000000004967.gif"
+  },
+  "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/": {
+    "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:51.787Z",
+    "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+    "description": "If you are a user of LLM systems that use tools (you can call them “AI agents” if you like) it is critically important that you understand the risk of …",
+    "siteName": "Simon Willison’s Weblog",
+    "image": "https://static.simonwillison.net/static/2025/lethaltrifecta.jpg"
   },
   "https://stackoverflow.com/a/9525744": {
     "url": "https://stackoverflow.com/a/9525744",
@@ -1127,6 +1311,15 @@
     "siteName": "Vercel",
     "image": "https://vercel.com/api/dynamic-og?title=CVE-2025-48068&format=changelog"
   },
+  "https://victoriametrics.com/": {
+    "url": "https://victoriametrics.com/",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:59.533Z",
+    "title": "VictoriaMetrics: Simple, Reliable & Efficient Observability",
+    "description": "Monitoring & observability for metrics, logs and traces. Fast, high-performance, open source database solutions from VictoriaMetrics.",
+    "siteName": "VictoriaMetrics",
+    "image": "https://victoriametrics.com/images/preview/homepage-feature.webp"
+  },
   "https://vulcan.io/blog/ai-hallucinations-package-risk?nab=0": {
     "url": "https://vulcan.io/blog/ai-hallucinations-package-risk?nab=0",
     "status": "ok",
@@ -1143,6 +1336,15 @@
     "fetchedAt": "2026-12-29T02:35:22.284Z",
     "error": "HTTP 404 ",
     "manual": true
+  },
+  "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents": {
+    "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+    "status": "ok",
+    "fetchedAt": "2026-12-30T07:12:44.353Z",
+    "finalUrl": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "title": "Effective context engineering for AI agents",
+    "description": "In this post, we explore strategies for effectively curating and managing their context.",
+    "image": "https://assets.claude.com/f30ee982765baffdf3c90058e6e9bafe9f1e5542.jpg"
   },
   "https://www.anthropic.com/research/bloom": {
     "url": "https://www.anthropic.com/research/bloom",

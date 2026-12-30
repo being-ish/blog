@@ -105,9 +105,9 @@ https://martinfowler.com/articles/agile-threat-modelling.html
 
 ### Hold
 
-#### [AI-accelerated shadow IT: AI が加速する シャドー IT](https://www.thoughtworks.com/radar/techniques/ai-accelerated-shadow-it)
+#### [AI-accelerated shadow IT: AI が加速する シャドウ IT](https://www.thoughtworks.com/radar/techniques/ai-accelerated-shadow-it)
 
-生成 AI によってシャドー IT 増加の可能性が上がるが、きちんと把握していきましょう、という blip 。
+生成 AI によってシャドウ IT 増加の可能性が上がるが、きちんと把握していきましょう、という blip 。
 
 https://en.wikipedia.org/wiki/Shadow_IT
 

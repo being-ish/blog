@@ -40,7 +40,7 @@ LLM をコードレビュアーとして使う際、注意点がある。次は 
 
 https://arxiv.org/abs/2410.02736
 
-とはいっても 2 年前の論文なので、現在では大体がクリアされている。 Sentiment は [Persona Selection Model](https://notes.januswel.com/treat-it-like-a-human/) によって説明されるし、 Chain-of-Thought は reasoning モデルを使えば良い。その他は大体が [Context Engineering](https://notes.januswel.com/technology-radar-vol-34/#Context_engineering:_%E3%82%B3%E3%83%B3%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0) を頑張ることでクリアもしくは軽減可能だ。
+とはいっても 2 年前の論文なので、現在では大体がクリアされている。 Sentiment は [Persona Selection Model](https://notes.januswel.com/treat-it-like-a-human/) によって説明されるし、 Chain-of-Thought は reasoning モデルを使えば良い。その他は大体が [Context Engineering](@/technology-radar-vol-34.md#Context_engineering:_コンテキストエンジニアリング) を頑張ることでクリアもしくは軽減可能だ。
 
 いまでも対処が必要なのは Position と Self-Enhancement 。
 
