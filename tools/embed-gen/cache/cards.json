@@ -144,6 +144,15 @@
     "siteName": "being-ish blog",
     "image": "https://being-i.sh/blog/og/experiential-learning.png"
   },
+  "https://being-i.sh/blog/managing-company-information-on-github": {
+    "url": "https://being-i.sh/blog/managing-company-information-on-github",
+    "status": "ok",
+    "fetchedAt": "2027-01-02T13:27:39.390Z",
+    "finalUrl": "https://being-i.sh/blog/managing-company-information-on-github/",
+    "title": "経営情報を GitHub で管理しているハナシ",
+    "siteName": "being-ish blog",
+    "image": "https://being-i.sh/blog/og/managing-company-information-on-github.png"
+  },
   "https://being-i.sh/blog/react-native-in-monorepo/": {
     "url": "https://being-i.sh/blog/react-native-in-monorepo/",
     "status": "ok",
@@ -333,12 +342,30 @@
     "siteName": "Unleash Documentation",
     "image": "https://docs.getunleash.io/api/fern-docs/og?slug=guides%2Ffeature-flag-best-practices"
   },
+  "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account": {
+    "url": "https://docs.github.com/ja/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account",
+    "status": "ok",
+    "fetchedAt": "2027-01-02T13:27:41.138Z",
+    "title": "GitHub アカウントへの新しい SSH キーの追加 - GitHubドキュメント",
+    "description": "新しい (または既存の) SSH キーを使用するように GitHub.com でアカウントを構成するには、そのキーをアカウントに追加する必要もあります。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/authentication.png"
+  },
   "https://docs.github.com/ja/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account": {
     "url": "https://docs.github.com/ja/authentication/managing-commit-signature-verification/adding-a-gpg-key-to-your-github-account",
     "status": "ok",
     "fetchedAt": "2026-12-29T02:03:32.466Z",
     "title": "GitHub アカウントへの GPG キーの追加 - GitHubドキュメント",
     "description": "新しい (または既存の) GPG キーを使用するように GitHub にアカウントを構成するには、アカウントにキーを追加する必要もあります。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/authentication.png"
+  },
+  "https://docs.github.com/ja/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits": {
+    "url": "https://docs.github.com/ja/authentication/managing-commit-signature-verification/displaying-verification-statuses-for-all-of-your-commits",
+    "status": "ok",
+    "fetchedAt": "2027-01-02T13:27:41.745Z",
+    "title": "すべてのコミットの検証ステータスを表示する - GitHubドキュメント",
+    "description": "コミット署名検証の警戒モードを有効にして、すべてのコミットとタグに署名検証ステータスのマークを付けることができます。",
     "siteName": "GitHub Docs",
     "image": "https://docs.github.com/assets/cb-345/images/social-cards/authentication.png"
   },
@@ -360,12 +387,31 @@
     "siteName": "GitHub Docs",
     "image": "https://docs.github.com/assets/cb-345/images/social-cards/copilot.png"
   },
+  "https://docs.github.com/ja/enterprise-cloud@latest/organizations/managing-organization-settings/creating-rulesets-for-repositories-in-your-organization": {
+    "url": "https://docs.github.com/ja/enterprise-cloud@latest/organizations/managing-organization-settings/creating-rulesets-for-repositories-in-your-organization",
+    "status": "ok",
+    "fetchedAt": "2027-01-02T13:27:43.203Z",
+    "title": "組織内のリポジトリのルールセットを作成する - GitHub Enterprise Cloud Docs",
+    "description": "組織内の複数のリポジトリを対象にしたルールセットを作成できます。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/organizations.png"
+  },
   "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch": {
     "url": "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch",
     "status": "ok",
     "fetchedAt": "2026-12-29T02:03:28.883Z",
     "title": "ブランチの名前を変更する - GitHubドキュメント",
     "description": "リポジトリにあるブランチの名前を変更できます。",
+    "siteName": "GitHub Docs",
+    "image": "https://docs.github.com/assets/cb-345/images/social-cards/repositories.png"
+  },
+  "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets#require-signed-commits": {
+    "url": "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets#require-signed-commits",
+    "status": "ok",
+    "fetchedAt": "2027-01-02T13:27:42.657Z",
+    "finalUrl": "https://docs.github.com/ja/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets",
+    "title": "ルールセットで使用できるルール - GitHubドキュメント",
+    "description": "リポジトリ内の特定のブランチとタグを保護するためにルールセットに追加できるルールについて説明します。",
     "siteName": "GitHub Docs",
     "image": "https://docs.github.com/assets/cb-345/images/social-cards/repositories.png"
   },
@@ -1336,6 +1382,15 @@
     "fetchedAt": "2026-12-29T02:35:22.284Z",
     "error": "HTTP 404 ",
     "manual": true
+  },
+  "https://www.1password.dev/ssh/get-started": {
+    "url": "https://www.1password.dev/ssh/get-started",
+    "status": "ok",
+    "fetchedAt": "2027-01-02T13:27:40.592Z",
+    "title": "Get started with 1Password for SSH - 1Password Developer",
+    "description": "Learn how to set up and use 1Password to generate SSH keys and authenticate SSH requests.",
+    "siteName": "1Password Developer",
+    "image": "https://ab-634991b8.mintlify.site/_mintlify/api/og/v2?division=SSH+%26+Git&title=Get+started+with+1Password+for+SSH&description=Generate+or+import+an+SSH+key+in+1Password%2C+turn+on+the+1Password+SSH+Agent%2C+and+authenticate+Git+and+SSH+connections+with+your+fingerprint.&theme=7f746d8f814bc130146aa517&signature=b6a7db6dedb9c634b93fc2053f7f2f4cd4225efcc7959b0d2be4302b11bcea2c"
   },
   "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents": {
     "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
